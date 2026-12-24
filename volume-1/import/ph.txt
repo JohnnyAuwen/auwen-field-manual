@@ -1,0 +1,387 @@
+
+@page PH-01 | EXPOSURE TRIANGLE | 
+The only decision procedure you need in the field.
+
+## THE RULE
+> One stop is a doubling or halving of light. Aperture, shutter, and ISO trade against each other in stops. A correct exposure is any combination of the three that sums to the meter reading.
+
+## THE THREE DIALS
+| 33 | APERTURE → how much is sharp  ·  SHUTTER → what
+| 38 | freezes or blurs  ·  ISO → how much noise you
+| 125 | accept
+**Pick the constraint first.** Everything else follows.
+**1**. **Motion?** Subject moving → set the shutter speed first. Handheld rule: shutter ≥ 1 ⁄ (focal length × crop factor). Fast action: 1/500 or faster.
+**2**. **Depth?** Subject must be sharp front-to-back → set the aperture first (f/8–f/11). Blurred background → open up (f/1.4–f/2.8).
+**3**. **Neither?** Set the ISO to the lowest native value (100–200) and balance the other two freely.
+**4**. **ISO is the gap-filler.** Raise it last, and only as far as the picture needs. Modern sensors forgive two to three stops; grain beats blur.
+
+## IN BRIEF
+> Wide aperture, slow shutter, high ISO each cost you something: **depth,**
+> **motion, noise.** Pick what the picture cannot afford to lose, and spend the other two.
+~ Exposure compensation (+/−EV) is the quick lever: too dark, add a stop (+1 EV); too bright, take one away. On the Pentax MZ it is the ± button near the shutter release.
+@see PH-02, PH-03, PH-06
+
+@page PH-02 | SUNNY 16 | 
+A meter you cannot leave at home: the sun.
+
+## WHY IT WORKS
+> Sunlight at the earth’s surface is nearly constant — the sun is a fixed- output lamp 150 million km away, so clouds are the only dimmer. Full sun reads about EV 15 at ISO 100, and f/16 with the shutter at 1/ISO is exactly that.
+**The rule:** bright sun, aperture f/16, shutter speed = 1 ⁄ film speed.
+
+## LIGHT
+
+## F-STOP
+
+## EXAMPLE @ ISO 100
+| 23 | Bright sun
+| 128 | f/16
+| 164 | 1/125 s
+| 23 | Slight overcast
+| 128 | f/11
+| 164 | 1/125 s
+| 23 | Overcast
+| 128 | f/8
+| 164 | 1/125 s
+| 23 | Heavy overcast
+| 128 | f/5.6
+| 164 | 1/125 s
+| 23 | Sunset / open shade
+| 128 | f/4
+| 164 | 1/125 s
+| 34 | EX  ISO 400 film, sunny day → shutter 1/400 (nearest click 1/500),
+> aperture **f/16**.
+
+## MOONLIT VARIANT — THE LOONEY 11
+> Full moon, clear sky: shutter at 1/ISO, aperture **f/11**. The moon is sunlit rock one stop dimmer than daylight after the trip through the atmosphere. Quarter moon: open two more stops (f/5.6).
+~ This is why old street photographers carried no meter. It also explains exposure compensation on snow: the meter aims for gray, so snow needs +1 to +2 EV or it renders dingy. See PH-06.
+@see PH-01, PH-03, PH-06
+
+@page PH-03 | F-STOPS &amp; SHUTTER SPEEDS | 
+Every number on the dial, and why they are what they are.
+
+## WHY ×1.4 PER STOP
+> The f-number is focal length divided by aperture diameter. Doubling the light means doubling the **area** of the opening — and area grows with the square of the diameter. So each stop multiplies the diameter by √2 ≈ 1.414. That is the whole mystery: 1, 1.4, 2, 2.8, 4 … are powers of √2.
+
+## STOP MATH
+| 35 | f-stop sequence = (√2)n  ·  shutter sequence =
+| 58 | ×2 or ÷2  ·  ISO sequence = ×2 or ÷2
+~ **FULL STOPS**
+
+## APERTURE
+
+## SEQUENCE
+| 23 | Full
+| 59 | 1 · 1.4 · 2 · 2.8 · 4 · 5.6 · 8 · 11 · 16 · 22 · 32
+| 23 | stops
+| 23 | Half
+| 59 | 1 · 1.2 · 1.4 · 1.7 · 2 · 2.4 · 2.8 · 3.4 · 4 · 4.8 ·
+| 23 | stops
+| 59 | 5.6 · 6.7 · 8 · 9.5 · 11 · 13 · 16 · 19 · 22 · 27 ·
+| 59 | 32
+| 23 | Third
+| 59 | 1 · 1.1 · 1.2 · 1.4 · 1.6 · 1.8 · 2 · 2.2 · 2.5 · 2.8
+| 23 | stops
+| 59 | · 3.2 · 3.5 · 4 · 4.5 · 5 · 5.6 · 6.3 · 7.1 · 8 · 9 ·
+| 59 | 10 · 11 · 13 · 14 · 16 · 18 · 20 · 22 · 25 · 29 · 32
+
+## SHUTTER
+
+## SEQUENCE
+(s)
+| 23 | Full
+| 57 | 1 · 1/2 · 1/4 · 1/8 · 1/15 · 1/30 · 1/60 · 1/125 ·
+| 23 | stops
+| 57 | 1/250 · 1/500 · 1/1000 · 1/2000 · 1/4000
+| 23 | ISO
+| 57 | 100 · 200 · 400 · 800 · 1600 · 3200 · 6400 · 12800
+
+## IN BRIEF
+> One click one third-stop on most modern cameras; the Pentax MZ era used half-stop clicks. To trade a stop: move one dial one way, the other the opposite way. **f/8 at 1/250 = f/5.6 at 1/500 = f/11 at 1/125.**
+@see PH-01, PH-02, PH-08
+
+@page PH-04 | DEPTH OF FIELD | 
+What is sharp, and the three levers that move it.
+
+## THE LEVERAGE ORDER
+> 1. **Aperture** — the big lever. f/16 deep, f/1.4 paper-thin. 2. **Focus distance** — the nearer you focus, the shallower the zone. Macro at any aperture is razor-thin. 3. **Focal length** — longer lenses compress the zone, but mostly this rides along with distance. Sensor size matters only through the circle of confusion.
+
+## HYPERFOCAL DISTANCE
+| 103 | H = f² ⁄ (N · c)
+| 44 | f = focal length (mm) · N = f-number · c =
+| 96 | circle of confusion
+| 35 | c: full-frame 35 mm film 0.03 mm · APS-C 0.019
+| 87 | mm · Micro 4/3 0.015 mm
+| 34 | EX  35 mm lens at f/8 on full frame → H = 35² ⁄ (8 × 0.03) ≈ 5.1 m.
+**1**. Focus at the hyperfocal distance H.
+**2**. Everything from **H ⁄ 2** to **infinity** is acceptably sharp. No focusing needed while shooting.
+**3**. The zone is not symmetric: about **one third** of it lies in front of the focus point, **two thirds** behind. When in doubt, focus a touch past your subject, not short of it.
+
+!! DIFFRACTION Stopping down past f/11 on 35 mm (f/8 on APS-C, f/5.6 on Micro 4/3) starts softening the whole image. The deepest zone is not the sharpest picture: f/8–f/11 is the sweet spot for landscapes, not f/22.
+@see PH-10, PH-05
+
+@page PH-05 | FOCAL LENGTH &amp; CROP | 
+Equivalences for the X-T5 (1.5&times;) against full frame.
+
+## WHY CROPS EXIST
+> A ‘50 mm lens’ is always a 50 mm lens — the crop factor only describes how much of its image circle a smaller sensor keeps. The field of view narrows as if the lens were longer: **effective focal length = marked**
+> **length × crop factor.** Nothing about the glass changes. FF mm
+
+## AOV°
+
+## ×1.5 X-T5
+
+## ×1.6 CANON
+
+## ×2.0 MFT
+
+## ×2.7 1-IN
+| 23 | 24
+| 53 | 84
+| 77 | 36
+| 120 | 38
+| 172 | 48
+| 213 | 65
+| 23 | 28
+| 53 | 75
+| 77 | 42
+| 120 | 45
+| 172 | 56
+| 213 | 76
+| 23 | 35
+| 53 | 64
+| 77 | 52
+| 120 | 56
+| 172 | 70
+| 213 | 95
+| 23 | 50
+| 53 | 47
+| 77 | 75
+| 120 | 80
+| 172 | 100
+| 213 | 135
+| 23 | 85
+| 53 | 29
+| 77 | 128
+| 120 | 136
+| 172 | 170
+| 213 | 230
+| 23 | 200
+| 53 | 12
+| 77 | 300
+| 120 | 320
+| 172 | 400
+| 213 | 540
+
+## WHAT EACH RANGE IS FOR
+> **<35** — environment, architecture, the scene around the subject. **40–60** — normal: how your eyes see. **85–135** — portrait: flattering compression, working distance. **200+** — reach: wildlife, sport, details across the street.
+~ Angle of view is diagonal on full frame (43.3 mm). On the Pentax MZ film bodies every lens is full frame — what it says on the barrel is what you get. Note the 35 mm on the X-T5 becomes a 52 mm equivalent: a ‘normal’ lens in disguise.
+@see PH-04, PH-01, CV-01
+
+@page PH-06 | METERING | 
+Why the camera lies about exposure, and how to catch it.
+
+## WHY 18% GRAY
+> A reflected-light meter cannot know whether it is looking at snow or coal — so it assumes the world averages out to middle gray, about 18% reflectance. Point it at a bride and it underexposes her; point it at a black cat and it overexposes. The meter is not wrong. It is just guessing the average.
+
+## MODE
+
+## SEES
+
+## LIES WHEN
+| 23 | Evaluative /
+| 81 | Whole frame,
+| 136 | Backlit subjects, snow, night —
+| 23 | Matrix
+| 81 | weighted
+| 136 | anything far from average
+| 23 | Center-weightedCenter 60–80%
+| 136 | Subject off-center, bright sky
+| 136 | in the middle
+| 23 | Spot (1–5°)
+| 81 | A tiny circle
+| 136 | Metering anything that is not a
+| 136 | midtone
+**Meter off a known midtone.** Grass, weathered asphalt, and a clear blue sky all sit near 18%. Your palm does not: light skin reflects about one stop more light than middle gray. Darker skin reflects less — the offset is personal.
+~ **Recalibrate once:** meter your palm against a gray card (or a known midtone) in the same light, note your offset, and use that number forever. The one-stop figure above is for light skin; everyone else measures once and knows.
+**1**. Fill the frame (or the spot circle) with your palm, in the same light as the subject.
+**2**. Note the meter reading, then **open up one stop** — slower shutter or wider aperture. The palm lies by exactly one stop.
+**3**. Lock it (AE lock or manual mode) and recompose. This is incident- style metering with body parts.
+
+## IN BRIEF
+> Bright scene fooling the meter → dial in **+** compensation. Dark scene → dial in **−**. The meter wants gray; you tell it how far from gray the world is.
+@see PH-01, PH-02, PH-07
+
+@page PH-07 | WHITE BALANCE | 
+Color temperature, and when it is worth touching.
+
+## WHY KELVIN
+> Hotter objects glow bluer, cooler objects glow redder — the Kelvin scale is literally the temperature a black body would need to glow that color. The camera’s job is to subtract the light’s color cast so white paper looks white under any bulb. Low number = warm/orange light. High number = cool/blue light.
+
+## SOURCE
+
+## KELVIN
+
+## CAMERA SETTING
+| 23 | Candle
+| 136 | 1900
+| 183 | Tungsten
+| 23 | Tungsten / incandescent
+| 136 | 2700–3200
+| 183 | Tungsten
+| 23 | Halogen
+| 136 | 3200
+| 183 | Tungsten
+| 23 | Fluorescent
+| 136 | 4000–4500
+| 183 | Fluorescent
+| 23 | Flash / daylight
+| 136 | 5500
+| 183 | Daylight
+| 23 | Overcast
+| 136 | 6500
+| 183 | Cloudy
+| 23 | Open shade
+| 136 | 7500
+| 183 | Shade
+**1**. **Shooting RAW?** Ignore white balance in the field. It is fully adjustable later with zero quality loss — one less thing to fumble with.
+**2**. **Shooting JPEG or video?** Set it in camera, because the cast gets baked in. When in doubt, shoot a gray card or a sheet of white paper in the scene’s light.
+**3**. **Auto WB** is fine for one light source. It guesses — usually well, never perfectly.
+
+!! MIXED LIGHTING Two different sources = two different white balances = one of them will be wrong. Tungsten lamps plus window daylight, or flash over a candlelit room. Pick the source that matters and let the other go theatrical — or gel the flash to match the room.
+@see PH-06, PH-08, PH-09
+
+@page PH-08 | FLASH | 
+Guide numbers, sync speeds, and fill flash that does not look like flash.
+
+## GUIDE NUMBER
+| 51 | GN = distance × f-number   (at ISO 100)
+| 33 | aperture = GN ⁄ distance  ·  GN doubles with ×4
+| 132 | ISO
+
+## WHY IT WORKS
+> A flash is a fixed burst of light, so brightness falls with the square of the distance (inverse square law: twice as far = one quarter the light). The guide number folds that law into one division: it tells you which aperture puts a correct exposure on a subject at a given distance.
+| 34 | EX  Speedlight GN 40 m (ISO 100, 50 mm zoom). Subject at 10 m → f-
+> number = 40 ⁄ 10 = **f/4**.
+| 34 | EX  Same flash, subject at 5 m, you want f/8 → needed GN = 5 × 8 = 40.
+> The flash just barely makes it — move closer or open up.
+
+!! SYNC SPEED Focal-plane shutters (X-T5, Pentax MZ) expose the frame through a moving slit. Faster than the sync speed — usually **1/200–1/250 s** — the slit is narrower than the frame when the flash fires, and you get a black band. Need faster? Enable high-speed sync (FP mode) and accept the power loss, or slow the shutter down. **Fill flash procedure:** expose for the ambient light as if the flash did not exist, then add flash at **−1 to −2 EV** flash compensation. The flash lifts the shadows; the sun still looks like the sun. Direct flash at full power is the mugshot look — bounce it off a ceiling or wall whenever one exists.
+
+## IN BRIEF
+> Flash exposure is set by **aperture and distance**, not shutter speed — the shutter only controls how much ambient leaks in. Indoors with no ambient, you can drag the shutter to 1/60 and nothing about the flash exposure changes.
+@see PH-03, PH-07, PH-09
+
+@page PH-09 | FILM | 
+What to load, when to push it, and when the meter stops telling the truth.
+
+## STOCK
+
+## WHAT IT IS FOR
+| 23 | Portra 160 /
+| 70 | Fine grain, warm honest skin tones. The portrait
+| 23 | 400
+| 70 | and wedding default.
+| 23 | Ektar 100
+| 70 | Finest grain of any color negative, saturated and
+| 70 | contrasty. Landscapes that want to glow.
+| 23 | Cinestill
+| 70 | Tungsten-balanced movie stock. Halation glow
+| 23 | 800T
+| 70 | around highlights; night neon and street lamps.
+| 23 | HP5 Plus 400The B&W workhorse. Forgiving latitude, pushes to
+| 70 | 1600 gracefully.
+| 23 | Tri-X 400
+| 70 | Contrasty classic B&W grain. Street, documentary,
+| 70 | available darkness.
+
+## PUSH & PULL
+> **Push:** underexpose in camera (rate 400 film at 800 = +1 stop push) and overdevelop to compensate. You gain speed and contrast, and pay in grain and shadow detail. **Pull:** the reverse — overexpose, underdevelop; tames contrast on harsh days. Tell the lab. They develop by time, not by mind- reading.
+
+!! RECIPROCITY FAILURE Past about one second, film stops behaving linearly: the meter’s time gives underexposure. **Rule of thumb for B&W:** metered 1 s → expose 2 s; metered 10 s → expose ~50 s. Color negative is a little better; slide film is much worse. This is why night exposures are bracketed, not trusted.
+~ DX coding sets the ISO automatically on the Pentax MZ bodies — pushing means overriding the DX setting or dialing in exposure compensation and noting the push for the lab. The X-T5’s film simulations do not push anything; that is a different kind of pretend.
+@see PH-08, PH-02, PH-03
+
+@page PH-10 | FOCUS &amp; ZONE | 
+Scale focusing for street shooting: never miss the moment.
+
+## WHY ZONE FOCUS
+> Autofocus hunts in the dark and misses the decisive half-second. Zone focusing trades a little depth-of-field for total certainty: pre-set a zone of sharpness, then shoot without focusing at all. The Pentax MZ lenses have distance scales for exactly this; the X-T5 needs the focus ring set manually and left alone.
+**1**. Set **f/8** (f/5.6 in dim light, f/11 in harsh sun).
+**2**. Set the focus distance to the **hyperfocal distance** for your lens — or to a table distance below.
+**3**. Everything inside the zone is sharp. Shoot. Do not touch the focus ring. LENS @ f/8
+
+## FOCUS
+
+## SHARP ZONE
+| 23 | 28 mm
+| 95 | 1.5 m
+| 168 | 1.0 – 2.7 m
+| 23 | 28 mm
+| 95 | 2 m
+| 168 | 1.3 – 5.0 m
+| 23 | 28 mm
+| 95 | H ≈ 3.3 m
+| 168 | 1.7 m – ∞
+| 23 | 35 mm
+| 95 | 2 m
+| 168 | 1.5 – 3.2 m
+| 23 | 35 mm
+| 95 | 3 m
+| 168 | 1.9 – 7.1 m
+| 23 | 35 mm
+| 95 | H ≈ 5.1 m
+| 168 | 2.6 m – ∞
+| 23 | 50 mm
+| 95 | 3 m
+| 168 | 2.3 – 4.2 m
+| 23 | 50 mm
+| 95 | 5 m
+| 168 | 3.4 – 9.5 m
+| 23 | 50 mm
+| 95 | 10 m
+| 168 | 5.1 m – ∞
+~ Zones computed for full-frame 35 mm (c = 0.03 mm) — correct for the Pentax MZ bodies. On the APS-C X-T5 the same settings are slightly **more** forgiving, roughly one stop deeper. Tape the focus ring once set; pockets and straps move it.
+@see PH-04, PH-05, PH-11
+
+@page PH-11 | COMPOSITION FIELD NOTES | 
+The few rules that survive contact with reality.
+
+## IN BRIEF
+> The background **is** the subject half the time. Shoot the light, not the thing.
+**1**. **Get closer.** Then get closer again. If your pictures are not good enough, you are not close enough — Capa said it, and the contact sheets agree.
+**2**. **Check the edges.** Before you press the shutter, run your eyes around the frame’s border. Poles growing out of heads, trash, half- strangers — the viewfinder shows them, your brain edits them out.
+**3**. **One subject, one picture.** If you cannot say what the photograph is of in five words, you are standing too far away or pointing at two things.
+**4**. **Horizons:** level, or deliberately not. A two-degree tilt reads as a mistake; a twenty-degree tilt reads as a decision.
+**5**. **Foreground is the price of admission** in landscapes. A wide shot of mountains is a postcard; a rock in the near grass makes it a photograph.
+**6**. **Shoot into the ugly light.** Backlight, dusk, rain, neon — the hours everyone packs up are the hours worth having.
+**7**. **Odd numbers beat even.** Three of a thing composes itself; four splits the frame into pairs and argues with itself.
+**8**. **Work the scene.** Five frames from one spot is a snapshot; five frames from five spots is an edit. Move your feet before you move the zoom.
+**9**. **One camera, one lens.** Constraints are a compositional tool. The 35 mm on the MZ or the 23 mm on the X-T5 will teach you more in a week than a bag of glass. Rules are scaffolding: learn them, then notice when the picture wants you to break one. The only compositional sin is a boring frame you could have fixed by moving.
+@see PH-05, PH-10, PH-06
+
+@page PH-12 | FILM RECIPROCITY | 
+Long exposures lie. The film needs more than the meter says. film no correction to then add
+| 23 | Portra 400
+| 65 | ~1 s
+| 119 | +1/2 stop at 10 s, +1 at 100 s
+| 23 | Ektar 100
+| 65 | ~1 s
+| 119 | +1/2 stop at 10 s
+| 23 | Tri-X 400
+| 65 | ~1 s
+| 119 | +1 stop at 10 s, +2 at 100 s
+| 23 | HP5 Plus
+| 65 | ~1 s
+| 119 | +1 stop at 10 s
+| 23 | Delta 100
+| 65 | ~1 s
+| 119 | +1/2 stop at 10 s
+| 23 | Velvia 50
+| 65 | ~4 s
+| 119 | +1/2 stop, magenta filter helps
+| 23 | Acros II
+| 65 | ~120 s
+| 119 | the exception — barely any failure
+~ **Reciprocity failure:** film gets lazy at long exposures — the metered 10 s needs extra. Color shifts too (usually magenta/green); the table's corrections are starting points, not lab guarantees. Bracket one stop over when it matters.
+~ **Digital note:** sensors don't do this. This page is for the film bodies.
+@see PH-01, PH-09

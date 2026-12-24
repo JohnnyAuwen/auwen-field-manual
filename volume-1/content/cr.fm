@@ -1,0 +1,525 @@
+@page CR-00 | MAKING THINGS | Rope, tools, materials, power, chemistry: the second floor of the tech tree.
+@jp 工作
+@opt kind=opener
+@opt joke=A towel is a rope you haven't twisted yet.
+@raw <div class="opener-num">CR</div>
+Alive, warm, watered and fed? Then everything else is making things. Cordage first, because rope turns sticks into shelters, rafts and traps; then edges and wood, levers, metal, power, and the few reactions (lye, lime, vinegar, charcoal) on which most of history was built.
+|# CORDAGE
+|h material | behaviour | best for
+| nylon | stretchy (absorbs shock); ≈ 10–15 % weaker wet | climbing, towing, anchors
+| polyester | low stretch; unchanged wet; sun-resistant | guy-lines, halyards: best all-round
+| polypropylene | floats; slippery; {r:rots in sunlight} | cheap, temporary, water rescue lines
+| UHMWPE (Dyneema) | strongest per weight; knots slip; melts ≈ 145 °C | light, strong lines; tie with care
+| manila, sisal, hemp | grips knots; shrinks wet; rots if stored damp | lashings, traditional work
+| 550 paracord | ≥ 250 kg (550 lb); 7 inner strands to unpick for thread | everything, by the metre
+~ Working load ≈ breaking strength ÷ 5 for gear, ÷ 10 or more for anything that holds a person. A knot leaves ½–¾ of a rope's strength†. (Cordage Institute; MIL-C-5040H.)
+|# ROPE WORDS
+| standing part | the long, idle part | working end | the end you tie with
+| bight | U-fold; ends don't cross | loop | ends cross
+| turn | one pass round an object | round turn | 1½ wraps (two passes)
+| hitch | ties rope to a thing | bend | ties rope to rope
+| dress · set | arrange neat, no twists · pull every strand tight | stopper | knot at an end so it can't run
+@see CR-01, CR-04, CR-05
+
+@page CR-01 | KNOTS I: STOPPERS · BINDING · BENDS | Dress it, set it, test it. An undressed knot is a rumour.
+@jp 結び
+@opt index=knots;overhand;figure-eight;reef knot;square knot;granny knot;sheet bend;fisherman's knot;figure-8 bend;Flemish bend
+@fig knotsA
+@see CR-02, CR-04
+
+@page CR-02 | KNOTS II: LOOPS · HITCHES | A loop that won't slip, a hitch that won't let go.
+@opt index=knots;bowline;bowline on a bight;running bowline;clove hitch;round turn and two half hitches;half hitch
+@fig knotsB
+@see CR-01, CR-03
+
+@page CR-03 | KNOTS III: HITCHES · ENDS · SPLICES | Grip a pole, drop a load, shorten a line, finish an end.
+@opt index=knots;timber hitch;rolling hitch;taut-line hitch;slipped hitch;lark's head;cow hitch;cat's paw;sheepshank;whipping;eye splice
+@fig knotsC
+@see CR-02, CR-04
+
+@page CR-04 | LASHINGS & MODERN KNOTS | Three wraps, two fraps, and a clove hitch at each end.
+@opt index=lashing;square lashing;diagonal lashing;shear lashing;tripod lashing;prusik;trucker's hitch;alpine butterfly;constrictor knot;water knot;double fisherman's;figure-8 loop
+@fig lashing
+|# LASHINGS
+|h lashing | joins | how
+| square | spars crossing at 90° | clove on the upright; 3–4 wraps; 2–3 fraps; clove on the crossbar
+| diagonal | spars that spring apart | timber hitch round both; 3–4 wraps each diagonal; frap; clove hitch
+| shear | two spars side by side (A-frame) | clove; 8–10 loose wraps; 2 fraps; clove; open the legs
+| tripod | three spars | clove; loose figure-8 weave through all three; fraps; spread
+|# KNOTS WORTH KNOWING (NO PICTURE NEEDED)
+|h knot | use | how
+| figure-8 loop | climbing tie-in | figure-8 in a doubled rope, or rethreaded round the anchor
+| alpine butterfly | mid-line loop; isolates a frayed bit | two twists in a bight; fold the top loop down through the lower eye
+| prusik | climb or haul a rope | loop of thinner cord (≈ ⅔ Ø) wrapped 3× round the rope through itself; grips when loaded
+| trucker's hitch | tighten loads, ridgelines | slipped loop in the standing part; end round the anchor, back through the loop; pull; two half hitches
+| constrictor | sacks, hoses, bundles | clove hitch, end tucked under the crossing; cut to undo
+| double fisherman's | join two ropes; close prusik loops | two-turn overhand of each end round the other
+@see CR-01, CR-07
+
+@page CR-05 | TOOLS, EDGES & FELLING | Sharp is safe. A blunt edge slips into you instead of the wood.
+@opt index=sharpening;knife;axe;saw;edge angle;whetstone;felling a tree;chainsaw;tool kit
+|# EDGE ANGLES (PER SIDE · TYPICAL)
+|h tool | angle | why
+| razor, scalpel | 10–12° | soft material, gentle use
+| kitchen knife | 15–20° | slicing
+| outdoor knife | 20–25° | wood, bone, abuse
+| chisel, plane iron | 25° + 30° micro-bevel (single side) | paring vs chopping
+| felling axe | 25–30° | bites deep
+| splitting maul | 35–40° | wedges apart
+|# SHARPENING SEQUENCE
+| 1 coarse 200–400 grit | only to repair chips or set a new angle
+| 2 medium 800–1 000 | raise a burr along the whole edge, then the other side
+| 3 fine 3 000–6 000 | polish; alternate single strokes
+| 4 strop | leather + compound, edge trailing; 10–20 passes a side
+~ Marker trick: colour the bevel, take three strokes, look where the ink is gone. No stone: back of a ceramic mug, smooth river stone, sandpaper on a board.
+### FELLING A TREE (only when you must)
+1. Check the lean, wind, dead limbs, and **two escape routes at 45° behind** the fall line.
+2. **Face cut** (notch) on the fall side, ⅕–¼ of the diameter deep.
+3. **Back cut** from the other side, level with or slightly above the notch apex; stop to leave a **hinge** ≈ 10 % of the diameter. Never cut through the hinge.
+4. As it moves: tools down, walk the escape route, watch the crown.
+!! CHAINSAW & AXE
+> Chainsaw kickback comes from the **upper quarter of the bar tip**: never cut with it. Chaps, helmet, eye and ear protection, steel boots. Axe: clear a full arc overhead and around; cut with the log between you and your feet; kneel to limb.
+|# FIRST TOOL KIT FOR A NEW WORLD
+| axe · bow saw · fixed-blade knife · file + whetstone · hand drill or brace · chisel · hammer · pliers · shovel · pry bar · awl + needles · cord · duct tape · this book
+~ Rip teeth (chisel tips) cut along the grain, crosscut teeth (knife points) across. Pull saws cut on the pull, so the blade can be thin.
+@see CR-06, CR-07
+
+@page CR-06 | WOOD | Know which tree you're cutting, and what it will be good for.
+@opt index=wood;timber;specific gravity;firewood;seasoning;bow wood;tool handles;rot resistance
+|# SPECIES (specific gravity at 12 % moisture · USDA Wood Handbook)
+|. num
+|h wood | SG | best for | notes
+| balsa | >0.16 | floats, models | fragile
+| western red cedar | >0.32 | shingles, boats, bow-drill sets | rot-resistant, aromatic
+| eastern white pine | >0.35 | building, carving | soft, easy
+| basswood (lime) | >0.37 | carving, bow drill, bast cord | inner bark makes rope
+| willow | >0.39 | baskets, bow drill | splits, bends green
+| Douglas-fir | >0.48 | beams, poles | strong for its weight
+| black walnut | >0.55 | stocks, furniture | stable
+| white ash | >0.60 | tool handles, bows, oars | shock-tough
+| yellow birch | >0.62 | spoons, bowls | bark: tinder, containers
+| sugar maple | >0.63 | mallets, floors | hard, fine
+| northern red oak | >0.63 | frames, firewood | open pores: not watertight
+| white oak | >0.68 | barrels, boats, posts | closed pores, rot-resistant
+| black locust | >0.69 | fence posts, pegs | lasts decades in soil
+| shagbark hickory | >0.72 | axe handles, bows, smoking | toughest common wood
+~ Higher SG = more heat per log and more effort to cut. All dry wood gives ≈ 18–20 MJ per kg; water is the enemy.
+|# TELLING TREES APART
+| opposite branching | maple, ash, dogwood, horse chestnut ("MAD Horse"); almost everything else alternates
+| needles in bundles | pine (2, 3 or 5 per sheath); single, square, rolls between fingers: spruce; flat, soft, upright cones: fir
+| flat needles, two white lines | hemlock (the tree, harmless). {r:Flat needles, red berry-like cups, no cones: yew, poisonous}
+| papery peeling bark | birch: bark burns wet, sap drinkable in spring
+| lobed leaves, acorns | oak: leach acorns before eating (SV-09)
+| compound leaves, shaggy bark | hickory (shagbark): nuts, handles, smoking
+|# DRYING (SEASONING)
+| firewood | split, stacked off the ground, top covered, sides open: 6–12 months; ready below 20 % moisture (cracked ends, hollow knock)
+| lumber | ≈ 1 year per 25 mm thickness, air-dried; stickers between boards
+| green wood | carve and bend it green; it shrinks ≈ 5–10 % across the grain as it dries
+@see CR-05, SV-06
+
+@page CR-07 | SIMPLE MACHINES & HEAVY THINGS | Give me a place to stand and a long enough lever. Also a pulley.
+@opt index=lever;pulley;mechanical advantage;inclined plane;wheel and axle;screw;wedge;friction;moving heavy loads;windlass
+|# THE SIX SIMPLE MACHINES
+|h machine | mechanical advantage (ideal) | example
+| lever | effort arm ÷ load arm | crowbar, wheelbarrow, oar
+| wheel & axle | wheel radius ÷ axle radius | windlass, winch, steering wheel
+| pulley system | number of rope parts holding the load | block and tackle
+| inclined plane | length ÷ height | ramp, roller skids
+| wedge | length ÷ thickness | axe, splitting wedge
+| screw | 2π × handle radius ÷ pitch | jack, vice, press
+|# PULLEY SYSTEMS (real rope, real friction)
+|h system | ideal | real (≈)
+| 1 fixed pulley | 1 : 1 | changes direction only
+| 1 moving pulley | 2 : 1 | 1.8 : 1
+| Z-drag | 3 : 1 | 2–2.5 : 1
+| trucker's hitch | 3 : 1 | ≈ 2 : 1
+| 4-part block & tackle | 4 : 1 | 3 : 1
+~ Each pulley loses ≈ 5–10 % to friction; a rope over a carabiner or branch loses ≈ 50 %. Distance traded for force: 3 : 1 means pulling 3 m of rope to lift 1 m.
+|# FRICTION COEFFICIENTS (dry, approx.)
+| wood on wood 0.25–0.5 · steel on steel 0.5–0.8 · rubber on concrete 0.6–0.85 · ice on ice 0.02–0.1 · greased 0.05–0.15
+### MOVING A STONE BY HAND
+1. **Lever and crib:** lift one edge a little with a pole, block it, move the fulcrum closer, repeat.
+2. **Rollers:** three or more logs; move the back one to the front; steer with a lever.
+3. **Sledge on skids:** wet or greased timber rails halve the force.
+4. **Spanish windlass:** rope round load and anchor, a stick through the middle twisted: huge force, short distance.
+~ A fit adult sustains ≈ 200–300 N (20–30 kgf) of pull for long periods. Ten people on a 3 : 1 system move about two tonnes on rollers.
+~ Lever classes: 1st, fulcrum in the middle (crowbar, seesaw); 2nd, load in the middle (wheelbarrow, nutcracker); 3rd, effort in the middle (tongs, forearm): trades force for speed.
+@see CR-04, MA-09
+
+@page CR-08 | METALS, HEAT & MASONRY | Fire turns rocks into tools, and limestone into buildings.
+@opt index=metals;melting point;steel;hardening;tempering colours;annealing;bronze;concrete;mortar;brick;adobe
+|# METALS
+|. num
+|h metal | melts °C | density g/cm³ | notes
+| tin | >232 | >7.3 | solder, bronze
+| lead | >327 | >11.3 | {r:toxic}: no cookware
+| zinc | >420 | >7.1 | galvanizing; {r:fumes cause fever}
+| aluminium | >660 | >2.7 | cans melt in a forge
+| bronze (Cu + ≈ 12 % Sn) | >950 | >8.8 | casts well; bells, bearings
+| brass (Cu + Zn) | >930 | >8.5 | fittings; machines easily
+| copper | >1 085 | >9.0 | wire, pipes, pots
+| cast iron (2–4 % C) | >1 200 | >7.2 | brittle; pots, stoves
+| steel (0.1–1.5 % C) | >1 450 | >7.85 | hardenable above ≈ 0.4 % C
+| iron | >1 538 | >7.87 | wrought iron forge-welds
+### HARDENING CARBON STEEL
+1. Heat evenly until a magnet no longer sticks (≈ 770 °C), then a little more.
+2. Quench point-first in warm oil (brine is harsher and may crack it).
+3. It is now glass-hard and brittle: polish a patch bright, then **temper**.
+|# TEMPER COLOURS ON BRIGHT STEEL
+|h colour | °C | for
+| pale straw | 220 | razors, scrapers
+| straw | 230–240 | knives, chisels, drills
+| brown | 250–260 | axes, punches
+| purple | 270–280 | hammers, cold chisels
+| blue | 290–300 | springs, saws (grey 330+: too soft)
+~ Glow: dull red ≈ 600 °C · cherry 750 · orange 900 · yellow 1 000 · white 1 200+. **Anneal:** red-hot, cool in ash.
+|# MASONRY
+| concrete | 1 cement : 2 sand : 3 gravel, just wet enough to hold shape; keep damp 7 d
+| mortar | 1 cement : 1 lime : 6 sand, or 1 lime putty : 3 sand
+| adobe | clay subsoil (15–30 % clay) + sand + straw; sun-dry 2–4 wk
+| fired brick | kiln 900–1 100 °C · stoneware 1 200–1 300 °C
+@see CR-14, CR-16, MA-13
+
+@page CR-09 | FASTENERS & THREADS | The engineer's drawer: what fits and how tight.
+@opt index=torque;metric threads;UNC;tap drill;bolt grade;nail sizes;penny nails
+@cols
+|# ISO METRIC COARSE
+|. num
+|h thread | pitch | tap drill
+| M2 | >0.40 | >1.6
+| M2.5 | >0.45 | >2.0
+| M3 | >0.50 | >2.5
+| M4 | >0.70 | >3.3
+| M5 | >0.80 | >4.2
+| M6 | >1.00 | >5.0
+| M8 | >1.25 | >6.8
+| M10 | >1.50 | >8.5
+| M12 | >1.75 | >10.2
+| M16 | >2.00 | >14.0
+| M20 | >2.50 | >17.5
+| M24 | >3.00 | >21.0
+@col
+|# UNIFIED COARSE (UNC)
+|. num
+|h thread | tap drill
+| #4-40 | #43
+| #6-32 | #36
+| #8-32 | #29
+| #10-24 | #25
+| ¼-20 | #7
+| 5⁄16-18 | F
+| ⅜-16 | 5⁄16
+| ½-13 | 27⁄64
+| ⅝-11 | 17⁄32
+| ¾-10 | 21⁄32
+@endcols
+~ Tap drill = diameter − pitch (≈ 75 % thread). Torque: 1 lbf·ft = 1.3558 N·m; 1 N·m = 0.7376 lbf·ft; 1 kgf·m = 9.807 N·m.
+|# NAILS (US "PENNY")
+|. num
+| 2d | >25 mm | 4d | >38 mm | 6d | >51 mm | 8d | >64 mm
+| 10d | >76 mm | 12d | >83 mm | 16d | >89 mm | 20d | >102 mm
+~ 2d = 1 in, then +¼ in per penny to 10d (3 in). Nail length ≈ 3× the thickness of the board it holds.
+|# BOLT GRADES
+|h mark | grade | tensile MPa | use
+| plain head | SAE 2 | ≈ 510 | light duty
+| 3 radial lines | SAE 5 | ≈ 830 | cars, machinery
+| 6 radial lines | SAE 8 | ≈ 1 030 | suspension, high stress
+| 8.8 | ISO | 800 | general metric
+| 10.9 | ISO | 1 000 | high strength
+| 12.9 | ISO | 1 200 | socket caps, tooling
+~ ISO class X.Y: tensile = X × 100 MPa; yield = X × Y × 10 MPa. Never mix grades on a load path; never reuse torque-to-yield (stretch) bolts.
+|# SPANNER SIZE · METRIC HEX BOLT (ISO; DIN where different)
+| M3 5.5 · M4 7 · M5 8 · M6 10 · M8 13 · M10 16 (DIN 17) · M12 18 (DIN 19) · M14 21 (DIN 22) · M16 24 · M20 30 · M24 36 mm
+@see CR-10, CR-05
+
+@page CR-10 | WIRE, AMPACITY & DC WIRING | The fuse protects the wire. The wire protects the house.
+@opt index=AWG;wire gauge;ampacity;voltage drop;fuse;12 V wiring;wire colours;GFCI;RCD
+|# COPPER WIRE
+|. num
+|h AWG | Ø mm | mm² | Ω/km | A 60 °C | A 75 °C
+| 18 | >1.02 | >0.82 | >20.9 | >· | >·
+| 16 | >1.29 | >1.31 | >13.2 | >· | >·
+| 14 | >1.63 | >2.08 | >8.28 | >15 | >20
+| 12 | >2.05 | >3.31 | >5.21 | >20 | >25
+| 10 | >2.59 | >5.26 | >3.28 | >30 | >35
+| 8 | >3.26 | >8.37 | >2.06 | >40 | >50
+| 6 | >4.12 | >13.3 | >1.30 | >55 | >65
+| 4 | >5.19 | >21.2 | >0.815 | >70 | >85
+| 2 | >6.54 | >33.6 | >0.513 | >95 | >115
+| 1/0 | >8.25 | >53.5 | >0.322 | >125 | >150
+| 2/0 | >9.27 | >67.4 | >0.256 | >145 | >175
+| 4/0 | >11.7 | >107 | >0.161 | >195 | >230
+~ Ampacity: US NEC Table 310.16, ≤ 3 current-carrying conductors in conduit or cable, 30 °C ambient; small wire is further limited by overcurrent rules (14 AWG → 15 A, 12 → 20 A, 10 → 30 A). AWG: −3 gauges = double the area. Free air and single-core DC runs carry more; bundles and heat carry less.
+## VOLTAGE DROP (DC)
+> **Drop V = I × Ω/km × 2 × length km.** Keep it ≤ 3 % (0.36 V on 12 V). Example: 10 A over 5 m of 12 AWG = 10 × 5.21 × 0.010 = **0.52 V (4.3 %)** → use 10 AWG.
+### 12 V RULES
+1. **Fuse at the battery** positive, sized to the wire, within 18 cm (7 in).
+2. Crimp, then solder or heat-shrink; vibration breaks bare solder joints.
+3. Red +, black − for DC. Never ground through a boat's hull fittings.
+|# AC WIRE COLOURS
+|h | live | neutral | earth
+| US / Canada | black (red) | white | green or bare
+| EU / IEC | brown | blue | green-yellow
+| UK (old) | red | black | green
+!! MAINS KILLS
+> 30 mA through the chest can stop the heart. Switch off and lock out at the panel, test with a known-good tester, use a 30 mA RCD/GFCI. Never backfeed a house from a generator (CR-13).
+@see CR-11, CR-13, MA-11
+
+@page CR-11 | BATTERIES | Watt-hours are the money. Amp-hours are the money in a foreign currency.
+@opt index=battery;lead-acid;LiFePO4;lithium-ion;NiMH;state of charge;amp-hours;watt-hours;jump-start;AA;18650
+|# CHEMISTRIES
+|h type | V/cell | Wh/kg | cycles | notes
+| lead-acid, AGM | 2.0 | 30–40 | 300–1 000 (50 % DoD) | cheap, heavy; hates sitting flat
+| LiFePO4 (LFP) | 3.2 | 90–160 | 2 000–6 000 | safest lithium; {r:no charging below 0 °C}
+| Li-ion (NMC, 18650) | 3.6–3.7 | 150–250 | 500–1 500 | {r:fire if crushed, punctured, overcharged}
+| NiMH | 1.2 | 60–120 | 500–1 000 | AA/AAA rechargeables; low self-discharge types
+| alkaline (primary) | 1.5 | 100–150 | 1 | leaks; weak at high drain
+| lithium AA (Li-FeS₂) | 1.5 | ≈ 300 | 1 | cold-proof, 20-year shelf life
+|# CAPACITY OF COMMON CELLS (approx.)
+|. num
+| AA alkaline | >2 000–3 000 mAh | AA NiMH | >1 900–2 500 mAh
+| AAA alkaline | >1 000–1 200 mAh | 18650 Li-ion | >2 500–3 500 mAh
+| 9 V alkaline | >≈ 500 mAh | CR2032 | >≈ 225 mAh
+|# 12 V LEAD-ACID: STATE OF CHARGE (resting 2 h+, 25 °C)†
+|. num
+|h volts | >12.7 | >12.5 | >12.2 | >12.0 | >11.9
+| charge | >100 % | >75 % | >50 % | >25 % | >0 %
+~ Recharge lead-acid soon below 50 %. Absorb/float: lead-acid 14.4–14.8 / 13.5–13.8 V; LFP 14.2–14.6 / ≤ 13.6 V.
+|# SELF-DISCHARGE PER MONTH (approx., 20 °C)†
+| lead-acid 3–5 % · NiMH 20–30 % (low-self-discharge types ≈ 1–2 %) · Li-ion 2–3 % · alkaline and lithium AA ≈ 2–3 % a year
+|# ARITHMETIC
+| watt-hours | Wh = V × Ah · a 100 Ah 12 V battery = 1 200 Wh
+| runtime | hours ≈ Wh × usable fraction × 0.85 (inverter) ÷ load W
+| usable | lead-acid 50 % · LFP 80–90 %
+| series · parallel | series adds V · parallel adds Ah; match cells
+|# JUMP-STARTING A CAR
+| 1–4 | red: dead + then good + · black: good − then bare metal on the dead engine, away from the battery
+| 5 | start the good car, wait 2 min, start the dead one; remove in reverse order
+@see CR-12, CR-10
+
+@page CR-12 | SOLAR & OFF-GRID SIZING | Sun hours times panel watts, minus everything that goes wrong.
+@opt index=solar panel;peak sun hours;off-grid;solar sizing;charge controller;MPPT;PWM;tilt;inverter
+|# SIZING IN FOUR LINES
+| 1 load | add up Wh per day (table below)
+| 2 panel | W = daily Wh ÷ (peak sun hours × 0.75)
+| 3 battery | Wh = daily Wh × days of autonomy ÷ usable fraction (0.5 lead, 0.8 LFP)
+| 4 controller | A = panel W ÷ battery V × 1.25; MPPT gains 10–30 % over PWM
+~ Example: 600 Wh/day, 4 sun hours → 600 ÷ 3 = 200 W of panels; 2 days on LFP → 1 500 Wh = 125 Ah at 12 V.
+|# PEAK SUN HOURS (kWh/m² per day, tilted panel)†
+|h latitude | summer | winter
+| 0–20° | 5–6 | 4–6
+| 30° | 6–7 | 3–4.5
+| 40° | 5.5–6.5 | 2–3
+| 50° | 4.5–5.5 | 0.7–1.5
+| 60° | 4–5 | < 0.5
+~ Rough, clear-sky averages; cloudy climates are lower. Look up your site (NREL PVWatts, PVGIS) when you still can.
+|# TYPICAL LOADS
+|h device | power | per day
+| LED bulb | 5–10 W | 30–60 Wh (6 h)
+| phone charge | · | 10–20 Wh
+| laptop | 30–90 W | 100–300 Wh
+| router + ONT | 10–20 W | 240–480 Wh
+| satellite internet dish | 50–100 W | 1.2–2.4 kWh
+| fridge (efficient) | 100–150 W running | 0.8–1.5 kWh
+| chest freezer | 60–100 W running | 0.5–1 kWh
+| CPAP (no humidifier) | 30–60 W | 0.3–0.5 kWh
+| 2 m / 70 cm radio | RX 0.5 A · TX 10 A at 12 V | 20–60 Wh
+|# PLACEMENT
+| face | the equator (south in the N. hemisphere)
+| tilt | ≈ latitude; +15° in winter, −15° in summer
+| shade | one shaded cell can cut a string's output by half or more
+| cold | panel voltage rises in cold: check controller maximum
+~ Voltage drop: keep DC runs ≤ 3 %. At 12 V that means short, thick cable; 24 V or 48 V halves or quarters the current for the same power, and cuts losses fourfold or sixteenfold.
+@see CR-11, CR-13
+
+@page CR-13 | GENERATORS, FUEL & CARBON MONOXIDE | The engine makes power and poison. Keep the poison outside.
+@opt index=generator;carbon monoxide;CO;fuel storage;gasoline;diesel;propane;transfer switch;backfeed;starting watts
+!! CO KILLS SILENTLY
+> Run generators **outdoors only, ≥ 6 m (20 ft) from doors, windows and vents** (CDC), exhaust pointing away. Never in a garage, porch, tent, basement or camper, even with the door open. Fit battery CO alarms on every floor.
+|# CARBON MONOXIDE IN AIR (healthy adult, approx.)†
+|. num
+|h ppm | effect
+| >50 | US OSHA 8-hour workplace limit
+| >200 | headache, tiredness, nausea in 2–3 h
+| >400 | frontal headache in 1–2 h; {r:life-threatening after 3 h}
+| >800 | dizziness, nausea, convulsions in 45 min; unconscious in 2 h
+| >1 600 | headache in 20 min; {r:death within 1 h}
+| >6 400 | headache in 1–2 min; {r:death in 10–15 min}
+~ Flu without fever, in everyone in the house at once. Fresh air, then oxygen and medical help (EM-01). Pets and children show it first.
+|# SIZING A GENERATOR
+|h appliance | running W | starting W
+| fridge | 150–200 | 600–1 200
+| sump pump | 800–1 000 | 1 500–2 000
+| well pump (½–1 hp) | 1 000–2 000 | 2 000–4 000
+| furnace fan | 300–800 | 1 000–2 000
+| window AC | 1 000 | 2 000–3 000
+| microwave | 1 000–1 500 | ·
+| space heater, kettle | 1 500 | ·
+~ Rated W ≥ all running W + the largest single starting surge. Inverter generators suit electronics.
+|# FUEL STORAGE
+|h fuel | keeps | notes
+| gasoline | 3–6 months; 1–2 yr stabilized | ethanol blends absorb water
+| diesel | 6–12 months; more with biocide | algae ("diesel bug") in warm tanks
+| propane | indefinitely | cylinders outdoors, upright
+!! NEVER BACKFEED
+> Plugging a generator into a wall socket energizes the street wires and can kill line workers. Use a transfer switch or an interlock fitted by an electrician, or extension cords to appliances. Refuel only cold.
+@see CR-12, EM-01, SV-06
+
+@page CR-14 | CHEMISTRY I: LYE, SOAP, LIME, VINEGAR | Four reactions that cleaned, built and preserved the world.
+@opt index=lye;potash;soap making;saponification;SAP value;lime;quicklime;slaked lime;whitewash;nixtamalization;vinegar;fermentation
+### LYE FROM ASH
+1. Hardwood ash (white, fine; no coal or treated wood) in a barrel with a straw-and-gravel filter over a spout.
+2. Pour rainwater through slowly; recycle the liquid until it is strong: a fresh egg floats with a coin-sized patch showing†.
+3. This is **potassium hydroxide**: it makes soft soap. Bought **sodium hydroxide** makes bars.
+|# SOAP · NaOH (g) PER 100 g OF FAT (SAP)
+|. num
+|h fat | NaOH g | fat | NaOH g
+| tallow (beef) | >14.3 | olive oil | >13.4
+| lard | >13.8 | sunflower oil | >13.4
+| coconut oil | >18.3 | palm oil | >14.1
+~ KOH = NaOH × 1.40. Use 5 % less lye than calculated (superfat). Water ≈ 33 % of the fat weight. **Lye into water, never water into lye.** Mix at ≈ 40 °C, stir until it thickens like custard (trace), mould, cure 4–6 weeks.
+!! LYE & LIME BURN
+> Goggles and gloves. Skin: flush with running water 15–20 min. Eyes: flush 20 min, holding lids open, then medical help. Vinegar is not for eyes. Lye eats aluminium and makes hydrogen: steel, glass or plastic only.
+|# THE LIME CYCLE
+| limestone CaCO₃ | heat ≈ 900 °C in a kiln 8–12 h → **quicklime** CaO + CO₂
+| quicklime + water | → **slaked lime** Ca(OH)₂ (hot, spits: add lime to water, slowly)
+| slaked lime + air | → CaCO₃ again: mortar, plaster and whitewash harden by breathing in CO₂
+| uses | mortar, whitewash (mild disinfectant), latrine cover, soil sweetener, tanning, nixtamalizing maize
+| nixtamal | simmer dry maize with ≈ 1–2 % slaked lime by weight, 30–60 min, soak overnight, rinse: frees niacin (prevents pellagra), makes masa
+|# VINEGAR
+| 1 | sugar or fruit juice + yeast → alcohol (airlock, 1–3 weeks)
+| 2 | alcohol + air + vinegar "mother" (*Acetobacter*), cloth cover, 20–30 °C → vinegar in 3–8 weeks
+| 3 | homemade acidity is unknown: fine for cleaning and salads; for canning use labelled ≥ 5 %
+@see CR-15, SV-13, SV-08
+
+@page CR-15 | CHEMISTRY II: DISINFECT, DISTIL, DON'T MIX | The useful reactions, and the ones that gas you in your own bathroom.
+@opt index=disinfection;bleach dilution;chlorine solution;alcohol hand rub;distillation;methanol;indicator;chemical safety;do not mix
+|# CHLORINE SOLUTIONS FROM HOUSEHOLD BLEACH (5–6 %) · WHO/CDC
+|h strength | mix | for
+| 0.05 % (≈ 500 ppm) | 1 part bleach + 100 water | hands (if no soap), skin, dishes, laundry soak 30 min
+| 0.1 % | 1 + 50 | surfaces, toilets, door handles; 10 min wet
+| 0.5 % (≈ 5 000 ppm) | 1 + 10 | blood, vomit, faeces spills; bodies; corpse handling
+~ Mix fresh daily, in plastic, in cold water. Clean dirt off first: chlorine is used up by organic matter. Rinse metal afterwards.
+|# OTHER DISINFECTANTS
+| alcohol 60–90 % | hands, skin, small tools; 70 % kills best; ineffective on spores and when dirty
+| hydrogen peroxide 3 % | surfaces; poor for wound care (damages tissue)
+| boiling | cloths, instruments: 10 min
+| sunlight | bedding, clothes: a full day turned once
+|# NEVER MIX
+|h mixture | makes
+| {r:bleach + ammonia} (some glass cleaners, urine) | chloramine gas
+| {r:bleach + acid} (vinegar, toilet cleaner, rust remover) | chlorine gas
+| {r:bleach + alcohol} | chloroform and other toxics
+| {r:hydrogen peroxide + vinegar} | peracetic acid: corrosive
+| {r:lye + aluminium} | hydrogen gas: explosive
+|# DISTILLATION
+| water | boil, condense the steam on a cool lid or coil, collect: removes salt, metals, microbes. Solar still: SV-04
+| boiling points | acetone 56 °C · {r:methanol 65 °C} · ethanol 78 °C · water 100 °C
+| spirits | discard the first runnings (methanol, acetone). Distilling spirits without a licence is illegal in many countries, the USA included.
+|# RED-CABBAGE pH INDICATOR
+| boil chopped red cabbage 10 min, strain | red = acid (vinegar) · purple = neutral · blue-green = base (soap) · yellow = strong base (lye)
+@see CR-14, CR-16, SV-14
+
+@page CR-16 | CHARCOAL | Wood with the water and smoke cooked out. The fuel that made metal possible.
+@jp 炭
+@opt index=charcoal;pyrolysis;biochar;activated charcoal;smelting
+Charcoal burns hotter (> 1 100 °C with a forced draft; an open wood fire runs ≈ 600–900 °C), smokeless, and weighs a quarter as much. It is how humans first got fires hot enough to smelt copper and iron, and it is a filter, a pigment, a medicine-adjacent adsorbent and a soil improver. Make it by heating wood **without enough air to burn**.
+@fig charcoal
+1. **Dig a pit** (or use a sealed steel can with a small vent hole: the retort method).
+2. **Pack dry hardwood**, split to wrist thickness, tightly, with kindling at the bottom.
+3. **Light it**, let it burn hard until the flames are well established at the top.
+4. **Choke it:** cover with green leaves, then 10 cm of soil, leaving small vents. Smoke turns from white (water) to yellow (tars) to **thin blue** (done).
+5. **Seal completely** and wait until cold, 12–24 h. Open too early and it flares back to ash.
+|# YIELD & USE
+| yield by weight | ≈ 10–25 % of dry wood (pit low, retort high)
+| good charcoal | black through, rings like glass, light
+| water filter | layers: cloth / sand / crushed charcoal / gravel; still boil after
+| forge | charcoal + a bellows/blowpipe draft reaches iron-working heat
+~ Activated charcoal (medical) is charcoal treated with steam or acid for huge surface area. Campfire charcoal is not a poison treatment.
+? First principles: wood → fire → charcoal → copper → bronze → iron. You are eight pages from the Iron Age (CR-08).
+@see SV-06, SV-05, CR-08
+
+
+@page CR-17 | SEWING & CLOTHING REPAIR | Clothes are shelter you wear. Keep them working.
+@jp 裁縫
+@opt index=sewing;stitches;darning;patching;buttons;zipper repair;fibre burn test;thread;needles;waterproofing
+|# STITCHES
+| running | in-out, 3–4 mm · tacking, gathering, quick seams
+| back stitch | each goes back to the end of the last · load seams (≈ machine)
+| whip / overcast | diagonal over the raw edge · stop fraying, join edges
+| blanket | looped and locked along an edge · blankets, buttonholes
+| ladder / slip | inside each fold in turn, pull tight · invisible seam repair
+| saddle | two needles, same hole, opposite sides · leather: never unravels
+| lock (awl) | spool loop caught by the free end · canvas, boots, packs
+|# NEEDLES & THREAD
+| **Needles:** sharps (general) · betweens (short) · darners (long eye) · glovers (3-sided, leather) · sail (with a palm). **Thread:** polyester (strong, rot-proof) · **bonded nylon** (packs, tents, leather) · cotton (burns cleanly) · in a pinch dental floss, fishing line, cord strands. Thread one arm's length at most; double it for buttons.
+|# REPAIRS
+1. **Button:** 4–6 passes per hole over a matchstick; remove it, wind 5× round the shank, finish behind.
+2. **Patch:** 2 cm bigger all round, corners rounded, edges turned under; knees: patch **inside**.
+3. **Darn:** run stitches across the hole from 1 cm outside it, then weave across them over-under.
+4. **Zipper:** teeth part behind the slider → squeeze its plates gently with pliers; stiff → graphite or wax.
+5. **Tear:** round-cornered tape both sides; stitch each end. **Canvas:** rub in beeswax, melt it in.
+|# BURN TEST · WHAT IS IT MADE OF? (SNIP, TWEEZERS, OVER A SINK)
+| cotton, linen, rayon | fast, afterglow · paper | soft grey ash
+| wool, silk | slow, self-extinguishes · hair | crushable black bead
+| polyester | melts, drips · sweet | hard black bead
+| nylon | melts, drips · celery | hard tan bead
+| acrylic | flares, melts · acrid | hard lumpy bead
+[]
+> **Wet and cold:** wool and synthetics keep some warmth; wet cotton pulls heat out ("cotton kills", SV-03). Synthetics melt onto skin near fire; wool only chars.
+~ *Reader's Digest Complete Guide to Sewing*; US Army FM 21-76; Hollen & Saddler, *Textiles* (burn test).
+@see SV-03, CR-04
+
+@page CR-18 | ENGINES & VEHICLES | Fuel, spark, air, compression: a dead engine lacks one.
+@jp 機関
+@opt index=small engine repair;no-start diagnosis;two-stroke mix;spark plug;car battery voltage;jump start;fuel storage;warning lights;fluids;overheating;flat tyre
+|# WON'T START · CHECK IN THIS ORDER
+| **fuel** | fresh, valve on, choke? Wet plug = fuel arrives. Drain fuel > 30 days old; clean jets
+| **spark** | plug on its lead, body on metal, crank: blue spark? Clean, gap, replace; kill switch
+| **air** | filter clogged, choke stuck? Tap or wash the filter
+| **compression** | cord springs back hard? If not: valves, rings, head (workshop)
+|# TWO-STROKE MIX · OIL PER LITRE OF PETROL
+|h ratio | 25:1 | 32:1 | 40:1 | 50:1 | 100:1
+| per 1 L | 40 mL | 31 mL | 25 mL | 20 mL | 10 mL
+[]
+> Use the ratio on the tool. Too little oil seizes it; too much smokes and fouls plugs. Never mix in a four-stroke.
+|# 12 V LEAD-ACID BATTERY (RESTING)
+| 12.7 V full · 12.4 V 75 % · 12.2 V 50 % · 12.0 V 25 % · **11.9 V flat** · engine running 13.8–14.7 V = charging
+|# JUMP START
+1. Both off. Red **+** dead, red **+** good, black **−** good, black **−** bare engine metal of the dead car (not its battery: hydrogen).
+2. Run the good car 2–3 min, then start. Remove in reverse. Three 10 s tries fail → starter, not battery.
+|# WHAT LEAKED
+| **black-brown, slick:** engine oil (**milky = coolant in it, head gasket**) · **green, orange, pink, sweet:** coolant, poisonous, tempting to children and dogs · **red, thin:** transmission or steering · **yellow-brown, slippery:** brake fluid, no brakes soon · **clear, no smell:** A/C water, normal
+|# ON THE ROAD · FUEL
+| **Fuel keeps:** petrol 3–6 months (1–2 yr stabilised, full sealed can) · diesel ≈ 1 yr (keep full: "diesel bug") · kerosene years · propane indefinitely. **Red light = stop now** (oil pressure, temperature, brakes, charging) · amber = soon · green/blue = info. Overheated: off, wait 30 min, **never open a hot radiator cap**. **Flat:** loosen nuts ½ turn on the ground, jack at the mark, tighten in a star, recheck after 50 km. Plug kits fix tread, never sidewalls.
+~ Briggs & Stratton and Stihl service guides; Battery Council International; AAA/RAC jump-start procedure; US EIA fuel notes.
+@see CR-13, CR-11
+
+@page CR-19 | HAZARD SIGNS | What burns, poisons or explodes. Read it from upwind.
+@jp 危険
+@opt index=GHS pictograms;hazmat placards;UN numbers;dangerous goods classes;NFPA 704;fire diamond;fire extinguisher classes;PASS;ERG
+|# GHS PICTOGRAMS · RED DIAMOND, BLACK SYMBOL
+| **flame** flammable · **flame over circle** oxidiser, feeds fire · **exploding bomb** explosive · **gas cylinder** gas under pressure · **corrosion** (drips on hand and metal) burns skin, eyes, metal · **skull & crossbones** acutely toxic · **exclamation mark** irritant, sensitiser · **health hazard** (burst chest) cancer, organ damage · **dead tree & fish** toxic to water life
+|# TRANSPORT CLASSES · UN / ADR / DOT PLACARD COLOUR
+| **1** explosive: orange · **2.1** flammable gas: red · **2.2** non-flammable gas: green · **2.3** toxic gas: white · **3** flammable liquid: red · **4.1** flammable solid: red-white stripes · **4.2** spontaneously combustible: white over red · **4.3** dangerous when wet: blue · **5.1** oxidiser: yellow · **5.2** organic peroxide: red over yellow · **6.1** toxic, **6.2** infectious: white · **7** radioactive: yellow over white · **8** corrosive: white over black · **9** miscellaneous, e.g. lithium cells: black stripes on white
+|# UN NUMBERS YOU WILL MEET
+|h UN | substance | UN | substance
+| 1005 | ammonia, anhydrous | 1203 | petrol / gasoline
+| 1017 | chlorine | 1223 | kerosene
+| 1072 | oxygen, compressed | 1789 | hydrochloric acid
+| 1075 | LPG (propane, butane) | 1830 | sulphuric acid
+| 1202 · 1863 | diesel · jet fuel | 1823/24 | sodium hydroxide
+|# NFPA 704 FIRE DIAMOND
+| **blue** left health · **red** top flammability · **yellow** right instability · **white** bottom special: **W** reacts with water, **OX** oxidiser, **SA** asphyxiant. 0 none … **4 severe**.
+|# FIRE EXTINGUISHERS
+|h fire | US | EU | use
+| wood, paper, cloth | A | A | water, foam, powder
+| flammable liquid | B | B | foam, CO₂, powder; {r:no water}
+| gas | — | C | shut the gas off; powder
+| electrical | C | (E) | power off; CO₂, powder
+| metal (Mg, Na, Li) | D | D | special powder, dry sand
+| cooking oil | K | F | lid, fire blanket, wet chemical; {r:no water}
+[]
+> **PASS:** Pull · Aim at the base · Squeeze · Sweep. Not out in 10 s or smoke reaches you: get out. **Spill:** stay upwind, uphill, upstream, ≥ 100 m from an unknown placard; report the UN number.
+~ UN GHS Rev. 10; UN Model Regs/ADR; ERG 2024; NFPA 704, 10; EN 2.
+@see CR-15, CR-13, SV-16

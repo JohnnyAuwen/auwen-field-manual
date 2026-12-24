@@ -1,0 +1,626 @@
+@page NT-00 | NETWORK & IT | Bits, then wires, then addresses, then the commands that fix it at 3 a.m.
+@jp 網
+@opt kind=opener
+@opt joke=There are 10 kinds of people. You know the rest.
+@raw <div class="opener-num">NT</div>
+First principles: a computer only knows two states. Group eight of them into a byte, number the bytes, put a header on them and send them down a wire: that is networking. This section goes bits → sizes → cables → radio → addresses → ports → protocols → text encodings → the commands.
+|# BASES 0–31
+|. mono
+|h dec | hex | bin | oct | dec | hex | bin
+| >0 | 0 | 0000 | 0 | >16 | 10 | 10000
+| >1 | 1 | 0001 | 1 | >17 | 11 | 10001
+| >2 | 2 | 0010 | 2 | >18 | 12 | 10010
+| >3 | 3 | 0011 | 3 | >19 | 13 | 10011
+| >4 | 4 | 0100 | 4 | >20 | 14 | 10100
+| >5 | 5 | 0101 | 5 | >21 | 15 | 10101
+| >6 | 6 | 0110 | 6 | >22 | 16 | 10110
+| >7 | 7 | 0111 | 7 | >23 | 17 | 10111
+| >8 | 8 | 1000 | 10 | >24 | 18 | 11000
+| >9 | 9 | 1001 | 11 | >25 | 19 | 11001
+| >10 | A | 1010 | 12 | >26 | 1A | 11010
+| >11 | B | 1011 | 13 | >27 | 1B | 11011
+| >12 | C | 1100 | 14 | >28 | 1C | 11100
+| >13 | D | 1101 | 15 | >29 | 1D | 11101
+| >14 | E | 1110 | 16 | >30 | 1E | 11110
+| >15 | F | 1111 | 17 | >31 | 1F | 11111
+~ Hex digit = 4 bits (a nibble); 2 hex digits = 1 byte. 0xFF = 255. Two's complement: −x = invert bits + 1.
+|# LOGIC GATES
+|. mono
+|h gate | 0·0 | 0·1 | 1·0 | 1·1
+| AND | >0 | >0 | >0 | >1
+| OR | >0 | >1 | >1 | >1
+| XOR | >0 | >1 | >1 | >0
+@see NT-01, MA-03
+
+@page NT-01 | DATA SIZES & TRANSFER TIMES | A gigabyte is 10⁹ or 2³⁰ bytes; the box uses the smaller.
+@opt index=data sizes;bytes;kibibyte;transfer time;bandwidth
+|# UNITS
+|h SI (disks, networks) | bytes | IEC (RAM, OS) | bytes
+| kB | 10³ | KiB | 2¹⁰ = 1 024
+| MB | 10⁶ | MiB | 2²⁰ = 1 048 576
+| GB | 10⁹ | GiB | 2³⁰ ≈ 1.074 × 10⁹
+| TB | 10¹² | TiB | 2⁴⁰ ≈ 1.100 × 10¹²
+| PB | 10¹⁵ | PiB | 2⁵⁰ ≈ 1.126 × 10¹⁵
+~ Network speeds are in **bits** per second: 100 Mbit/s ≈ 12.5 MB/s. A "1 TB" disk shows as 931 GiB. b = bit, B = byte.
+|# TRANSFER TIME AT FULL LINE RATE (REAL ≈ 80–90 %)
+|. num
+|h size | 1 Mb | 10 Mb | 50 Mb | 100 Mb | 500 Mb | 1 Gb | 10 Gb
+| 1 MB | >8 s | >< 1 s | >< 1 s | >< 1 s | >< 1 s | >< 1 s | >< 1 s
+| 25 MB photo set | >3 min | >20 s | >4 s | >2 s | >< 1 s | >< 1 s | >< 1 s
+| 100 MB | >13 min | >1 min | >16 s | >8 s | >2 s | >< 1 s | >< 1 s
+| 1 GB | >2.2 h | >13 min | >3 min | >1 min | >16 s | >8 s | >< 1 s
+| 4.7 GB DVD | >10.4 h | >1.0 h | >13 min | >6 min | >1 min | >38 s | >4 s
+| 25 GB | >2.3 d | >5.6 h | >1.1 h | >33 min | >7 min | >3 min | >20 s
+| 100 GB | >9.3 d | >22.2 h | >4.4 h | >2.2 h | >27 min | >13 min | >1 min
+| 1 TB | >92.6 d | >9.3 d | >1.9 d | >22.2 h | >4.4 h | >2.2 h | >13 min
+|# TYPICAL LINKS
+|h link | down / up (typ.)
+| 4G LTE | 10–50 / 5–20 Mbit/s
+| 5G (sub-6) | 100–900 / 20–100 Mbit/s
+| Starlink (2025–26) | ≈ 50–250 / 10–30 Mbit/s
+| Wi-Fi 6 (real) | 300–1 000 Mbit/s
+| Gigabit Ethernet | ≈ 940 Mbit/s TCP payload
+| Bluetooth 5 · LoRa | ≈ 1–2 Mbit/s · 0.3–50 kbit/s
+| USB 2 · USB 3.2 Gen 1 | 480 Mbit/s · 5 Gbit/s
+| HDD · SATA SSD · NVMe | ≈ 150–250 MB/s · ≈ 550 MB/s · 3–7 GB/s
+|# WHAT AN HOUR COSTS (bit rate × 3 600 s ÷ 8)
+|h stream | rate | per hour
+| voice (Opus) · music | 24 · 128 kbit/s | >10.8 · 57.6 MB
+| HD video (Netflix advice) | 5 Mbit/s | >2.25 GB
+| 4K video (Netflix advice) | 15 Mbit/s | >6.75 GB
+@see NT-00, NT-07
+
+@page NT-02 | IPv4 SUBNETS (CIDR) | Every prefix, one line each. Usable hosts = 2^(32 − n) − 2.
+@opt index=subnet;CIDR;netmask;IPv4;wildcard mask
+|. mono
+|h prefix | netmask | wildcard | addresses | hosts
+| /0 | 0.0.0.0 | 255.255.255.255 | >4 294 967 296 | >4 294 967 294
+| /1 | 128.0.0.0 | 127.255.255.255 | >2 147 483 648 | >2 147 483 646
+| /2 | 192.0.0.0 | 63.255.255.255 | >1 073 741 824 | >1 073 741 822
+| /3 | 224.0.0.0 | 31.255.255.255 | >536 870 912 | >536 870 910
+| /4 | 240.0.0.0 | 15.255.255.255 | >268 435 456 | >268 435 454
+| /5 | 248.0.0.0 | 7.255.255.255 | >134 217 728 | >134 217 726
+| /6 | 252.0.0.0 | 3.255.255.255 | >67 108 864 | >67 108 862
+| /7 | 254.0.0.0 | 1.255.255.255 | >33 554 432 | >33 554 430
+| /8 | 255.0.0.0 | 0.255.255.255 | >16 777 216 | >16 777 214
+| /9 | 255.128.0.0 | 0.127.255.255 | >8 388 608 | >8 388 606
+| /10 | 255.192.0.0 | 0.63.255.255 | >4 194 304 | >4 194 302
+| /11 | 255.224.0.0 | 0.31.255.255 | >2 097 152 | >2 097 150
+| /12 | 255.240.0.0 | 0.15.255.255 | >1 048 576 | >1 048 574
+| /13 | 255.248.0.0 | 0.7.255.255 | >524 288 | >524 286
+| /14 | 255.252.0.0 | 0.3.255.255 | >262 144 | >262 142
+| /15 | 255.254.0.0 | 0.1.255.255 | >131 072 | >131 070
+| /16 | 255.255.0.0 | 0.0.255.255 | >65 536 | >65 534
+| /17 | 255.255.128.0 | 0.0.127.255 | >32 768 | >32 766
+| /18 | 255.255.192.0 | 0.0.63.255 | >16 384 | >16 382
+| /19 | 255.255.224.0 | 0.0.31.255 | >8 192 | >8 190
+| /20 | 255.255.240.0 | 0.0.15.255 | >4 096 | >4 094
+| /21 | 255.255.248.0 | 0.0.7.255 | >2 048 | >2 046
+| /22 | 255.255.252.0 | 0.0.3.255 | >1 024 | >1 022
+| /23 | 255.255.254.0 | 0.0.1.255 | >512 | >510
+| /24 | 255.255.255.0 | 0.0.0.255 | >256 | >254
+| /25 | 255.255.255.128 | 0.0.0.127 | >128 | >126
+| /26 | 255.255.255.192 | 0.0.0.63 | >64 | >62
+| /27 | 255.255.255.224 | 0.0.0.31 | >32 | >30
+| /28 | 255.255.255.240 | 0.0.0.15 | >16 | >14
+| /29 | 255.255.255.248 | 0.0.0.7 | >8 | >6
+| /30 | 255.255.255.252 | 0.0.0.3 | >4 | >2
+| /31 | 255.255.255.254 | 0.0.0.1 | >2 | >2
+| /32 | 255.255.255.255 | 0.0.0.0 | >1 | >1
+~ /31 point-to-point: 2 usable (RFC 3021). Block size = 256 − mask octet.
+~ A /24 = 2 × /25 · 4 × /26 · 8 × /27 · 16 × /28. A /n holds 2^(m − n) subnets of /m.
+~ Supernet: two adjacent /24s, even third octet first, make a /23 (10.0.4.0/23 = 10.0.4.0–10.0.5.255).
+@see NT-03
+
+@page NT-03 | SPECIAL ADDRESSES · IPv6 | The ranges that never route, the ones that mean "me", and the ones you should never see.
+@opt index=private IP;RFC 1918;IPv6;loopback;link-local;CGNAT;DNS resolvers
+|# IPv4 SPECIAL-PURPOSE (IANA)
+|. code
+|h range | use
+| 10.0.0.0/8 | private (RFC 1918)
+| 172.16.0.0/12 | private: 172.16–172.31
+| 192.168.0.0/16 | private
+| 100.64.0.0/10 | carrier-grade NAT (RFC 6598)
+| 127.0.0.0/8 | loopback (127.0.0.1)
+| 169.254.0.0/16 | link-local: DHCP failed
+| 224.0.0.0/4 | multicast
+| 255.255.255.255/32 | limited broadcast
+| 192.0.2.0/24 etc. | documentation (RFC 5737)
+| 198.18.0.0/15 | benchmarking
+|# IPv6
+|. code
+|h prefix | use
+| ::1/128 | loopback
+| fe80::/10 | link-local (every interface)
+| fc00::/7 (fd00::/8) | unique local (private)
+| 2000::/3 | global unicast
+| ff00::/8 | multicast (ff02::1 all nodes)
+| 2001:db8::/32 | documentation
+| 64:ff9b::/96 | NAT64
+| /64 | one LAN · /48 or /56 per site
+|# PUBLIC DNS RESOLVERS
+|. code
+|h  | IPv4 | IPv6
+| Cloudflare | 1.1.1.1 · 1.0.0.1 | 2606:4700:4700::1111
+| Google | 8.8.8.8 · 8.8.4.4 | 2001:4860:4860::8888
+| Quad9 | 9.9.9.9 | 2620:fe::fe
+~ IPv6: 8 groups of 16 bits; drop leading zeros; one run of zero groups becomes ::.
+|# MAC ADDRESSES (48 bits)
+|. code
+| first 3 bytes | OUI: the maker (look up “OUI” + bytes)
+| first byte, bit 0x02 | set = locally administered (phones' random MACs)
+| first byte, bit 0x01 | set = multicast
+| ff:ff:ff:ff:ff:ff | broadcast
+| 01:00:5e:… · 33:33:… | IPv4 · IPv6 multicast
+~ Home router? Try 192.168.1.1, 192.168.0.1 or 10.0.0.1.
+@see NT-02, NT-05
+
+@page NT-04 | PORTS | Well-known and worth knowing. 0–1023 system, 1024–49151 registered, above that ephemeral.
+@opt index=ports;TCP;UDP;SSH;HTTPS;DNS;RDP
+@cols
+|. code
+|h port | proto | service
+| >20 | tcp | FTP data
+| >21 | tcp | FTP control
+| >22 | tcp | SSH, SCP, SFTP
+| >23 | tcp | Telnet (cleartext!)
+| >25 | tcp | SMTP relay
+| >53 | tcp/udp | DNS
+| >67 | udp | DHCP server
+| >68 | udp | DHCP client
+| >69 | udp | TFTP
+| >80 | tcp | HTTP
+| >88 | tcp/udp | Kerberos
+| >110 | tcp | POP3
+| >123 | udp | NTP
+| >137 | udp | NetBIOS name
+| >143 | tcp | IMAP
+| >161 | udp | SNMP (162 traps)
+| >179 | tcp | BGP
+| >389 | tcp/udp | LDAP
+| >443 | tcp/udp | HTTPS, HTTP/3 (QUIC)
+| >445 | tcp | SMB / CIFS
+| >465 | tcp | SMTP submission, TLS
+| >500 | udp | IPsec IKE
+| >514 | udp | syslog
+@col
+|. code
+|h port | proto | service
+| >587 | tcp | SMTP submission
+| >636 | tcp | LDAPS
+| >853 | tcp | DNS over TLS
+| >993 | tcp | IMAPS
+| >995 | tcp | POP3S
+| >1194 | udp | OpenVPN
+| >1433 | tcp | MS SQL Server
+| >1883 | tcp | MQTT (8883 TLS)
+| >3306 | tcp | MySQL / MariaDB
+| >3389 | tcp | RDP
+| >4500 | udp | IPsec NAT-T
+| >5060 | tcp/udp | SIP (5061 TLS)
+| >5353 | udp | mDNS / Bonjour
+| >5432 | tcp | PostgreSQL
+| >5900 | tcp | VNC
+| >6379 | tcp | Redis
+| >6443 | tcp | Kubernetes API
+| >8080 | tcp | HTTP alternate
+| >8443 | tcp | HTTPS alternate
+| >9100 | tcp | raw printing (JetDirect)
+| >27017 | tcp | MongoDB
+| >51820 | udp | WireGuard (default)
+@endcols
+~ Source: IANA Service Name and Transport Protocol Port Number Registry. WireGuard 51820 is a convention, not an IANA assignment.
+|# WHAT IS LISTENING?
+|. code
+| Linux | ss -tulpn
+| macOS | lsof -iTCP -sTCP:LISTEN -n -P
+| Windows | Get-NetTCPConnection -State Listen
+| who holds a port | lsof -i :8080 · Get-NetTCPConnection -LocalPort 8080
+|# NEVER EXPOSE TO THE INTERNET
+| 23 telnet · 445 SMB · 3389 RDP · 5900 VNC | 2375 Docker · 6379 Redis · 9200 Elastic · 27017 MongoDB
+~ Reach them through a VPN or an SSH tunnel: ssh -L 5901:localhost:5900 host.
+@see NT-05, NT-13
+
+@page NT-05 | HTTP & DNS | What the server said, and where the name pointed.
+@opt index=HTTP status codes;HTTP methods;DNS records;MX;CNAME;TXT
+@cols
+|# HTTP STATUS
+|. code
+|h code | meaning
+| 200 | OK
+| 201 | Created
+| 204 | No Content
+| 206 | Partial Content
+| 301 | Moved Permanently
+| 302 | Found (temporary)
+| 304 | Not Modified
+| 307 | Temporary Redirect (keep method)
+| 308 | Permanent Redirect (keep method)
+| 400 | Bad Request
+| 401 | Unauthorized: log in
+| 403 | Forbidden: logged in, still no
+@col
+|. code
+|h code | meaning
+| 404 | Not Found
+| 405 | Method Not Allowed
+| 408 | Request Timeout
+| 409 | Conflict
+| 410 | Gone
+| 413 | Content Too Large
+| 418 | I'm a teapot (RFC 2324)
+| 429 | Too Many Requests
+| 500 | Internal Server Error
+| 502 | Bad Gateway
+| 503 | Service Unavailable
+| 504 | Gateway Timeout
+@endcols
+|# METHODS
+|. code
+|h method | safe | idempotent | use
+| GET | yes | yes | read
+| HEAD | yes | yes | headers only
+| POST | no | no | create, act
+| PUT | no | yes | replace
+| PATCH | no | no | modify part
+| DELETE | no | yes | remove
+| OPTIONS | yes | yes | what is allowed (CORS)
+|# DNS RECORDS
+|. code
+|h type | holds
+| A · AAAA | IPv4 · IPv6 address
+| CNAME | alias to another name (not at the zone apex)
+| MX | mail server + priority (lower first)
+| TXT | text: SPF, DKIM, DMARC, verification
+| NS · SOA | authoritative servers · zone serial, timers
+| PTR | reverse lookup (in-addr.arpa)
+| SRV | service host + port
+| CAA | which CAs may issue certificates
+~ DNS changes take up to the old TTL to reach everyone: drop the TTL to 300 s a day before moving a site. Check: dig +short name · dig @1.1.1.1 name · nslookup name.
+@see NT-04, NT-13
+
+@page NT-06 | LAYERS, PACKETS, MTU | Where a problem lives tells you who to blame.
+@opt index=OSI model;TCP/IP;MTU;TCP handshake;packet headers
+|# OSI ↔ TCP/IP
+|h # | OSI | unit | examples | TCP/IP
+| 7 | application | data | HTTP, DNS, SSH, SMTP | application
+| 6 | presentation |  | TLS, encodings | 
+| 5 | session |  | sockets, RPC | 
+| 4 | transport | segment | TCP, UDP, QUIC | transport
+| 3 | network | packet | IPv4, IPv6, ICMP | internet
+| 2 | data link | frame | Ethernet, Wi-Fi, ARP, VLAN | link
+| 1 | physical | bit | copper, fibre, radio | 
+~ Mnemonic (1→7): **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way.
+|# SIZES
+|. code
+|h thing | bytes
+| Ethernet MTU (payload) | >1 500
+| Ethernet frame max (+ header, FCS) | >1 518 (1 522 with VLAN tag)
+| jumbo frame (typical) | >9 000
+| PPPoE MTU | >1 492
+| IPv6 minimum MTU | >1 280
+| IPv4 header · IPv6 header | >20–60 · 40
+| TCP header · UDP header | >20–60 · 8
+| TCP MSS on Ethernet | >1 460 (IPv4) · 1 440 (IPv6)
+|# TCP
+|. code
+| handshake | SYN → SYN-ACK → ACK
+| close | FIN → ACK, FIN → ACK (or RST)
+| flags | SYN ACK FIN RST PSH URG (+ ECE CWR)
+| states to know | LISTEN, ESTABLISHED, TIME_WAIT, CLOSE_WAIT
+~ ICMP "fragmentation needed" blocked by a firewall = black-hole MTU: small pages load, big ones hang. Test: ping -M do -s 1472 (Linux) / ping -f -l 1472 (Windows).
+|# ICMP, TTL, VLAN
+|. code
+| echo request · reply | type 8 · type 0 (ping)
+| unreachable | type 3 (code 4 = fragmentation needed)
+| time exceeded | type 11: what traceroute counts on
+| default TTL | Linux/macOS 64 · Windows 128 · network gear 255
+| 802.1Q VLAN | 4-byte tag, 12-bit ID: 1–4094 usable
+| ARP table | ip neigh · arp -a
+@see NT-07, NT-13
+
+@page NT-07 | CABLES & CONNECTORS | Twisted pairs, fibre, USB, and the console port you forgot existed.
+@opt index=Ethernet;RJ45;T568B;Cat6;PoE;fibre;USB;serial console
+|# RJ45 PINOUT (CLIP DOWN, PINS AWAY, PIN 1 LEFT)
+|. mono
+|h pin | T568A | T568B | 10/100
+| 1 | white/green | white/orange | TX+
+| 2 | green | orange | TX−
+| 3 | white/orange | white/green | RX+
+| 4 | blue | blue | (1G)
+| 5 | white/blue | white/blue | (1G)
+| 6 | orange | green | RX−
+| 7 | white/brown | white/brown | (1G)
+| 8 | brown | brown | (1G)
+~ Same standard both ends = straight-through (normal). A one end + B other = crossover (rarely needed: Auto-MDI-X). T568B is more common in the US; both work equally.
+|# TWISTED PAIR
+|h category | max speed | max length
+| Cat 5e | 1 Gbit/s (2.5G) | 100 m
+| Cat 6 | 10 Gbit/s | ≈ 37–55 m at 10G; 100 m at 1G
+| Cat 6A | 10 Gbit/s | 100 m
+| Cat 8 | 25/40 Gbit/s | 30 m
+|# POWER OVER ETHERNET
+|h standard | at the switch | at the device
+| 802.3af (PoE) | >15.4 W | >12.95 W
+| 802.3at (PoE+) | >30 W | >25.5 W
+| 802.3bt type 3 | >60 W | >51 W
+| 802.3bt type 4 | >90 W | >71 W
+|# OTHER LINKS
+| fibre | OS2 single-mode (yellow): km · OM3/OM4 multimode (aqua): 300–400 m at 10G
+| USB | 2.0 480 Mbit/s · 3.2 Gen 1/2/2×2: 5/10/20 · USB4: 40/80 Gbit/s
+| serial console | 9600 8N1, no flow control (Cisco default); RJ45 "rollover" or USB-C
+|# VIDEO & FAST LINKS (max data rate)
+| HDMI | 1.4: 10.2 · 2.0: 18 · 2.1: 48 Gbit/s
+| DisplayPort | 1.2: 21.6 · 1.4: 32.4 · 2.1: 80 Gbit/s
+| Thunderbolt | 3 & 4: 40 · 5: 80 (120 one-way) Gbit/s
+| USB-C power | PD 100 W (20 V · 5 A) · PD 3.1 up to 240 W (48 V · 5 A)
+@see NT-06, NT-08
+
+@page NT-08 | WI-FI | Channels, generations, and why 1, 6 and 11.
+@opt index=Wi-Fi;802.11;channels;2.4 GHz;5 GHz;6 GHz;DFS
+|# GENERATIONS (MAX PHY RATE)
+|h name | IEEE | year | GHz | max
+| Wi-Fi 4 | 802.11n | 2009 | 2.4 / 5 | 600 Mbit/s
+| Wi-Fi 5 | 802.11ac | 2013 | 5 | 6.9 Gbit/s
+| Wi-Fi 6 | 802.11ax | 2019 | 2.4 / 5 | 9.6 Gbit/s
+| Wi-Fi 6E | 802.11ax | 2020 | + 6 | 9.6 Gbit/s
+| Wi-Fi 7 | 802.11be | 2024 | 2.4 / 5 / 6 | 46 Gbit/s
+@cols
+|# 2.4 GHz
+|. code
+|h ch | MHz
+| >1 | >2412
+| >2 | >2417
+| >3 | >2422
+| >4 | >2427
+| >5 | >2432
+| >6 | >2437
+| >7 | >2442
+| >8 | >2447
+| >9 | >2452
+| >10 | >2457
+| >11 | >2462
+| >12 | >2467
+| >13 | >2472
+| >14 | >2484
+@col
+|# 5 GHz (SELECTED)
+|. code
+|h ch | MHz | note
+| >36 | >5180 | 
+| >40 | >5200 | 
+| >44 | >5220 | 
+| >48 | >5240 | 
+| >52 | >5260 | DFS
+| >56 | >5280 | DFS
+| >60 | >5300 | DFS
+| >64 | >5320 | DFS
+| >100 | >5500 | DFS
+| >112 | >5560 | DFS
+| >120 | >5600 | DFS
+| >128 | >5640 | DFS
+| >136 | >5680 | DFS
+| >144 | >5720 | DFS
+| >149 | >5745 | 
+| >153 | >5765 | 
+| >157 | >5785 | 
+| >161 | >5805 | 
+| >165 | >5825 | 
+@endcols
+~ 2.4 GHz channels are 5 MHz apart but 20 MHz wide: only **1, 6, 11** do not overlap (ch 14: Japan, 802.11b only). DFS channels must vacate for radar. 6 GHz: ch = (MHz − 5 950)/5; preferred 20 MHz channels 1, 5, 9 … 233. Allowed channels vary by country.
+|# SECURITY
+|h mode | verdict
+| open · WEP · WPA (TKIP) | {r:broken}: treat as public
+| WPA2-Personal (AES) | fine with a long passphrase (≥ 12 random words or chars)
+| WPA3-Personal (SAE) | best; resists offline guessing
+| WPS PIN button | {r:turn it off}
+@see NT-07, MA-14
+
+@page NT-09 | ASCII | Seven bits that still run the world. Printable characters 32–126.
+@opt index=ASCII;control characters;character codes
+|# PRINTABLE (DEC · HEX · CHAR)
+|. mono ascii
+|h dec | hx | ch | dec | hx | ch | dec | hx | ch | dec | hx | ch
+| >32 | 20 | SP | >56 | 38 | 8 | >80 | 50 | P | >104 | 68 | h
+| >33 | 21 | ! | >57 | 39 | 9 | >81 | 51 | Q | >105 | 69 | i
+| >34 | 22 | " | >58 | 3A | : | >82 | 52 | R | >106 | 6A | j
+| >35 | 23 | # | >59 | 3B | ; | >83 | 53 | S | >107 | 6B | k
+| >36 | 24 | $ | >60 | 3C | < | >84 | 54 | T | >108 | 6C | l
+| >37 | 25 | % | >61 | 3D | = | >85 | 55 | U | >109 | 6D | m
+| >38 | 26 | & | >62 | 3E | > | >86 | 56 | V | >110 | 6E | n
+| >39 | 27 | ' | >63 | 3F | ? | >87 | 57 | W | >111 | 6F | o
+| >40 | 28 | ( | >64 | 40 | @ | >88 | 58 | X | >112 | 70 | p
+| >41 | 29 | ) | >65 | 41 | A | >89 | 59 | Y | >113 | 71 | q
+| >42 | 2A | * | >66 | 42 | B | >90 | 5A | Z | >114 | 72 | r
+| >43 | 2B | + | >67 | 43 | C | >91 | 5B | [ | >115 | 73 | s
+| >44 | 2C | , | >68 | 44 | D | >92 | 5C | \ | >116 | 74 | t
+| >45 | 2D | - | >69 | 45 | E | >93 | 5D | ] | >117 | 75 | u
+| >46 | 2E | . | >70 | 46 | F | >94 | 5E | ^ | >118 | 76 | v
+| >47 | 2F | / | >71 | 47 | G | >95 | 5F | _ | >119 | 77 | w
+| >48 | 30 | 0 | >72 | 48 | H | >96 | 60 | ` | >120 | 78 | x
+| >49 | 31 | 1 | >73 | 49 | I | >97 | 61 | a | >121 | 79 | y
+| >50 | 32 | 2 | >74 | 4A | J | >98 | 62 | b | >122 | 7A | z
+| >51 | 33 | 3 | >75 | 4B | K | >99 | 63 | c | >123 | 7B | {
+| >52 | 34 | 4 | >76 | 4C | L | >100 | 64 | d | >124 | 7C | |
+| >53 | 35 | 5 | >77 | 4D | M | >101 | 65 | e | >125 | 7D | }
+| >54 | 36 | 6 | >78 | 4E | N | >102 | 66 | f | >126 | 7E | ~
+| >55 | 37 | 7 | >79 | 4F | O | >103 | 67 | g |  |  | 
+|# CONTROL CODES
+|. code
+|h dec | name | escape | dec | name | escape
+| 0 | NUL | \0 | 10 | LF | \n
+| 7 | BEL | \a | 13 | CR | \r
+| 8 | BS | \b | 27 | ESC | \e
+| 9 | TAB | \t | 127 | DEL | 
+~ Ctrl + letter = letter code − 64 (Ctrl-C = 3 ETX, Ctrl-D = 4 EOT, Ctrl-[ = ESC). Case bit: A 0x41, a 0x61 (± 0x20). Digit value = code − 48. Line endings: Unix LF, Windows CR LF, old Mac CR.
+~ ASCII order: space < digits < UPPER < lower, so "Zebra" sorts before "apple". DEL is 127 (all seven holes punched) because paper tape erased a character by punching over it.
+@see NT-10
+
+@page NT-10 | UTF-8 · BASE64 · ESCAPES | How text becomes bytes, and how bytes travel as text.
+@opt index=UTF-8;Unicode;Base64;URL encoding;percent-encoding;HTML entities
+|# UTF-8 BYTE LAYOUT
+|. code
+|h code points | bytes | pattern
+| U+0000–007F | 1 | 0xxxxxxx
+| U+0080–07FF | 2 | 110xxxxx 10xxxxxx
+| U+0800–FFFF | 3 | 1110xxxx 10xxxxxx 10xxxxxx
+| U+10000–10FFFF | 4 | 11110xxx 10xxxxxx ×3
+|# EXAMPLES
+|. code
+|h char | code point | UTF-8 bytes
+| A | U+0041 | 41
+| é | U+00E9 | C3 A9
+| € | U+20AC | E2 82 AC
+| 語 | U+8A9E | E8 AA 9E
+| emoji (U+1F600) | U+1F600 | F0 9F 98 80
+~ BOM: EF BB BF (avoid in UTF-8). UTF-16 uses surrogate pairs above U+FFFF. "Mojibake" like Ã© = UTF-8 read as Latin-1.
+|# BASE64
+|. code
+|h value | chars
+| 0–25 | A–Z
+| 26–51 | a–z
+| 52–61 | 0–9
+| 62 · 63 | + / (URL-safe: - _)
+| pad | = : 3 bytes → 4 chars (+33 %)
+|# PERCENT (URL) & HTML
+|. code
+|h char | URL | HTML
+| space | %20 (or + in forms) | &nbsp; (non-breaking)
+| & | %26 | &amp;
+| <  > | %3C %3E | &lt; &gt;
+| "  ' | %22 %27 | &quot; &#39;
+| #  % | %23 %25 | 
+| /  ?  = | %2F %3F %3D | 
+|# HASHES & CHECKSUMS
+|. code
+| MD5 (128) · SHA-1 (160) | collisions found: integrity only, never security
+| SHA-256 · SHA-512 | current standard
+| CRC32 | catches accidents, not attackers
+| check a file | sha256sum f · shasum -a 256 f · certutil -hashfile f SHA256
+@see NT-09
+
+@page NT-11 | SHELL: LINUX & macOS | The forty commands that cover 90 % of a bad night.
+@opt index=Linux;shell;bash;commands;chmod;permissions;tar;grep;find
+|. mono
+|h command | does
+| ls -la | list all, long
+| cd - · pwd | back · where am I
+| cp -r · mv · rm -r | copy, move, delete
+| mkdir -p a/b/c | make nested dirs
+| less · head -n 20 · tail -f | read, follow log
+| grep -rni "text" . | search recursive
+| find . -name "*.log" -mtime -1 | find by name/age
+| du -sh * · df -h | space used · free
+| ps aux · top · htop | processes
+| kill PID · kill -9 PID | stop · force stop
+| chmod 644 · chmod +x | permissions
+| chown user:group f | owner
+| sudo !! | rerun last as root
+| history · Ctrl-R | past commands
+| tar czf a.tgz dir | pack + gzip
+| tar xzf a.tgz | unpack
+| zip -r a.zip dir · unzip | zip
+| ssh user@host | remote shell
+| scp f user@host:/path | copy over SSH
+| rsync -avP src/ dst/ | sync, resumable
+| curl -O URL · wget URL | download
+| systemctl status svc | service state
+| journalctl -u svc -f | service log
+| ip a · ip r | addresses · routes
+| ss -tulpn | listening ports
+| uname -a · lsb_release -a | kernel · distro
+| free -h · uptime | RAM · load
+| lsblk · mount | disks
+| cmd > f · >> f · 2>&1 | redirect, append, stderr
+| a ¦ b · a && b · a ; b | pipe · if ok · then
+| man cmd · cmd --help | manual
+@cols
+|# chmod OCTAL
+|. code
+|h n | rwx
+| 7 | rwx
+| 6 | rw-
+| 5 | r-x
+| 4 | r--
+| 0 | ---
+@col
+|# COMMON
+|. code
+|h mode | for
+| 644 | files
+| 755 | dirs, scripts
+| 600 | SSH private key
+| 700 | ~/.ssh
+@endcols
+@see NT-12, NT-13
+
+@page NT-12 | REGEX · GIT · SSH KEYS | Patterns, history and identity.
+@opt index=regex;regular expressions;git;ssh-keygen;SSH keys
+|# REGULAR EXPRESSIONS
+|. code
+|h pattern | matches
+| . | any char except newline
+| \d \w \s | digit · word char · whitespace (\D \W \S = not)
+| [abc] [^abc] [a-z] | set · not in set · range
+| ^ $ \b | start · end · word boundary
+| * + ? | 0+ · 1+ · 0 or 1 (add ? for lazy)
+| {3} {2,5} | exactly 3 · 2 to 5
+| (…) (?:…) \1 | group · non-capturing · backreference
+| a|b | a or b
+| (?=…) (?!…) | lookahead · negative lookahead
+| \. \* \\ | escape a special char
+~ Email-ish: ^[^@\s]+@[^@\s]+\.[^@\s]+$ · IPv4-ish: \b(\d{1,3}\.){3}\d{1,3}\b · ISO date: \d{4}-\d{2}-\d{2}
+|# GIT
+|. code
+|h command | does
+| git clone URL | copy a repo
+| git status · git diff | what changed
+| git add -p · git commit -m "…" | stage hunks · record
+| git switch -c name | new branch
+| git pull --rebase · git push | sync
+| git log --oneline --graph | history
+| git stash · git stash pop | shelve work
+| git restore file | discard local edits
+| git reflog | find "lost" commits
+| git revert SHA | undo safely (new commit)
+| git commit --amend | fix the last commit (unpushed)
+| git reset --soft HEAD~1 | undo commit, keep changes
+| git cherry-pick SHA | copy one commit here
+| git blame file | who changed each line
+|# SSH KEYS
+|. code
+|h command | does
+| ssh-keygen -t ed25519 -C "me" | new key pair
+| ssh-copy-id user@host | install public key
+| ssh -L 8080:localhost:80 host | local port forward
+| ~/.ssh/config: Host x / HostName / User | shortcuts
+@see NT-11
+
+@page NT-13 | TROUBLESHOOTING LADDER | Bottom up. Stop at the first rung that fails.
+@opt index=troubleshooting;ping;traceroute;DNS;ipconfig;nslookup;network down
+|. cond
+|h # | check | Linux / macOS | Windows
+| 1 | link lights, cable, Wi-Fi joined? | `ip link` · `networksetup` | `netsh wlan show interfaces`
+| 2 | got an address? (169.254 = no DHCP) | `ip a` · `ifconfig` | `ipconfig /all`
+| 3 | reach the gateway | `ip r → ping 192.168.x.1` | `ping <gateway>`
+| 4 | reach the internet by IP | `ping 1.1.1.1` | `ping 1.1.1.1`
+| 5 | DNS resolves? | `dig example.com` · `nslookup` | `nslookup example.com`
+| 6 | path / where it dies | `traceroute` · `mtr` | `tracert` · `pathping`
+| 7 | port open? | `nc -zv host 443` | `Test-NetConnection host -Port 443`
+| 8 | the app itself | `curl -v https://host` | `curl.exe -v https://host`
+| ↺ | renew / flush | `sudo dhclient -r && sudo dhclient` | `ipconfig /release /renew /flushdns`
+## THE CLASSICS
+> **IP works, names fail:** DNS → set 1.1.1.1. **Some sites hang:** MTU (NT-06). **Works wired, not Wi-Fi:** channel/interference (NT-08). **Everything slow at 8 p.m.:** your neighbours are streaming. **It was working yesterday:** something changed; find it. **Nothing at all:** turn it off and on again; it works for a reason (state is reset).
+|# READ THE LOGS
+|. code
+| Linux | journalctl -xe · journalctl -u name -f · dmesg -w
+| macOS | log show --last 10m · Console.app
+| Windows | eventvwr.msc · Get-WinEvent -LogName System -MaxEvents 20
+|# WHEN THE INTERNET IS GONE
+|h means | what it does
+| local Wi-Fi + file share | python3 -m http.server 8000 serves a folder to the room
+| LoRa mesh (Meshtastic) | text over 868/915 MHz, km per hop in line of sight†
+| point-to-point Wi-Fi | directional dishes link sites 10+ km apart†
+| packet radio, APRS | licensed amateurs: text and position (NV-08)
+| sneakernet | a 1 TB drive on a bicycle beats most links (NT-01)
+@see NT-03, NT-04, NT-06

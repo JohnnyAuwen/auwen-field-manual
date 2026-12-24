@@ -1,0 +1,20 @@
+
+@page TR-01 | COUNTRY CARDS | 
+196 entities, one card each. The world in your pocket.
+~ **Left column: the facts.** Population, area, capital, government, languages, currency, dial code, domain, driving side, plug types, mains power, emergency numbers, UTC offset. **Red** = the number that saves your life.
+~ **Right column: IN BRIEF.** How the place actually works — money, transport, hazards, traps. Opinionated, practical, current at press time.
+
+## PLUG LETTERS
+> Letters are IEC plug types: A/B flat blades (Americas, Japan) · C round Europlug · D old British/India · E/F French/German Schuko · G UK · I Australia/China · K Denmark · L Italy · N Brazil/South Africa.
+
+## POWER
+> Mains is nominal — real voltage wanders ±10%. **50 Hz vs 60 Hz** matters for clocks and some motors, not for chargers. A plug adapter is not a voltage converter: check the device label for 100–240 V.
+
+## DRIVE
+> **Right** = drive on the right, driver sits left (most of the world). **Left** = UK, Japan, Australia, Thailand, much of Africa — your instincts are wrong for the first three days. Rent the automatic; the roundabouts will still humble you.
+~ **UTC** — first number is standard time, second is daylight saving (UTC+1/+2 = UTC+1 in winter, UTC+2 in summer). No second number = no DST observed. Full rules: CV-14
+| 23 | TIME ZONES & DST.
+Gray values marked **†** are unverified at press time — conflicting sources, no
+~ trustworthy single figure. Treat as rumor, not fact.
+~ **Emergency numbers** route even with no SIM and usually from locked phones. Program the local one on arrival — roaming or not.
+@see EM-01, CV-05

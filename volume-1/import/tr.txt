@@ -1,0 +1,86 @@
+
+@page TR-74 | TRAVEL ADVISORIES | 
+What your government's warning levels actually mean.
+~ **Levels 1–4 below are the U.S. State Department's system.** Other governments use different scales — the UK's FCDO uses plain-language advice without numbered levels, and several countries invert or relabel the scale. Always read your own government's legend first.
+level means
+| 23 | 1 — EXERCISE NORMAL
+| 104 | Go. Read the country notes like always.
+| 23 | PRECAUTIONS
+| 23 | 2 — EXERCISE
+| 104 | Go, but sharper. Higher crime, unrest, or
+| 23 | INCREASED CAUTION
+| 104 | spotty infrastructure.
+| 23 | 3 — RECONSIDER TRAVEL
+| 104 | Serious risks. Go only with a real reason
+| 104 | and a real plan.
+| 23 | 4 — DO NOT TRAVEL
+| 104 | War, collapse, or active targeting of
+| 104 | foreigners. Don't.
+> T H E N U M B E R I S N AT I O N A L ; T H E R I S K I S LO C A L A Level 2 country can hold a Level 4 region and a perfectly calm capital. Read the advisory's regional breakdown, not just the headline number.
+~ **Check the date.** Advisories update after events. A two-year-old Level 1 means nothing happened recently — not that nothing will.
+~ **Insurance follows the level.** Many travel policies void or restrict coverage at Level 3 and above. Read your policy, not just the advisory.
+~ **Embassies are not rescue services.** At Level 4 the embassy may have evacuated itself. Your extraction plan is your own — have one before you need one.
+~ **Where to read them:** your own government's travel site first (US: travel.state.gov; UK: FCDO travel advice), then a second country's for the cross-check. Two sources minimum — advisories carry politics.
+@see TR-01, EM-24
+
+@page TR-75 | CULTURAL FAUX PAS | 
+The fastest ways to offend strangers on five continents.
+~ **JAPAN — tipping.** Don't. Excellent service is the standard, not a favor — a tip implies they need a bribe to do their job. It confuses and offends in equal measure.
+~ **MIDDLE EAST & SOUTH ASIA — the left hand.** Traditionally unclean. Eat, greet, give, and receive with the right. The left is for the bathroom and nothing else.
+~ **MOST OF ASIA, THE MIDDLE EAST, SCANDINAVIA — shoes.** Off at the door of every home, many temples, some restaurants. Watch the host's feet and copy them — shoes inside reads as contempt.
+~ **THAILAND & THE MIDDLE EAST — feet.** The lowest, dirtiest part of the body. Never point them at a person, a Buddha, or anything sacred. Sit cross-legged or kneel; don't stretch out.
+~ **CHINA, JAPAN, VIETNAM — chopsticks.** Never stick them upright in rice — that's how incense is offered to the dead. Lay them across the bowl or on the rest.
+~ **THAILAND — heads.** The head is sacred. Don't touch anyone's head, not even a child's, however cute.
+~ **EVERYWHERE — photos of people.** Ask first. In some places it's rude; near military sites it's an arrest.
+~ **HAGGLING — know where you are.** Haggle where it's expected (souks, street markets) — paying the first price can insult the seller's craft. Never haggle where it isn't (malls, restaurants, Japan anywhere).
+
+## THE META-RULE
+> When in doubt, watch the locals and copy the most conservative behavior in the room. Nobody ever got deported for being too polite.
+@see TR-01, LG-01
+
+@page TR-76 | SCHENGEN 90/180 | 
+90 days in any rolling 180. The math is the trap.
+
+## THE RULE
+> You may spend **90 days inside any rolling 180-day window** in the Schengen area. It is not 90 days per trip, not per country, not per calendar year — it is a moving window, counted backwards from today.
+**1**. **Count back 180 days** from today. Count the days you were inside Schengen in that window. Under 90: you may enter. At 90: you must leave.
+**2**. **Every Schengen day counts** — France, Germany, Greece, all of it is one bucket. Non-Schengen EU (Ireland, Cyprus) does not count.
+**3**. **Passport:** issued within the last **10 years** and valid **3+ months**
+**beyond** your planned Schengen exit. An older renewed passport can fail the 10-year test even with blank pages.
+**4**. **Overstay** risks fines, deportation, and multi-year entry bans. Border stamps are the evidence — keep them legible. The EU’s EES entry/exit system is rolling out at external borders — the stamp is backup, the database is becoming the record. ETIAS authorization is separate from the 90/180 count.
+@see TR-01, EM-24
+
+@page TR-77 | PHONE ABROAD — SIM & eSIM | 
+Land connected. Roaming is a tax on the unprepared.
+**1**. **Unlocked phone?** Check before you fly — a carrier-locked phone takes no foreign SIM and no travel eSIM. Unlocking can take days; do it at home.
+**2**. **eSIM (easiest):** buy a travel eSIM before departure, install on Wi-Fi, activate on landing. Keep your home line on Wi-Fi calling for two- factor codes.
+**3**. **Local SIM (cheapest data):** passport often required at purchase. Swap at the airport shop, keep your home SIM taped inside the phone box — not loose in a pocket.
+**4**. **Dual SIM:** home line for calls/SMS, travel line for data. Turn **off** data roaming on the home line — one background sync can cost more than the trip.
+**5**. **No SIM, no problem:** emergency calls (112 etc.) route without any SIM. Offline maps downloaded beforehand beat any roaming plan.
+
+## THE BILL TRAP
+> Roaming charges accrue from **receiving** too — a call you decline can still bill. Airplane mode + Wi-Fi is the only free state. If the bill looks wrong, screenshot everything before you call the carrier.
+~ WhatsApp/Signal need the number they were registered to — keep the home SIM reachable for verification codes, or move registration before you travel.
+@see TR-01, TR-76
+
+@page TR-78 | DOCUMENTS, COPIES & REGISTRATION | 
+Paper fails. Cloud fails. Carry both, plus a third.
+**1**. **Register the trip:** US travelers — STEP (Smart Traveler Enrollment Program); UK — FCDO travel advice email alerts; EU states run equivalents. Free, two minutes, and it is how your embassy finds you in a crisis.
+**2**. **Three copies of everything:** passport photo page, visas, insurance, prescriptions, emergency contacts. **Paper** in a separate bag from the originals. **Encrypted cloud** you can reach from any browser.
+**Offline** on the phone (PDFs in a locked note).
+**3**. **Passport photos:** carry two spares — embassies and visa offices ask for them at the worst moment.
+**4**. **Prescriptions:** generic drug names, not brand names — brands differ by country. Carry the prescription, not just the pills.
+**5**. **Separate the originals:** passport in the hotel safe, copy on your person — or the reverse where street theft beats hotel theft. Decide per city, not per trip. Email yourself the copies too — any internet café on earth can then print them. Paranoid is a compliment in document strategy.
+@see EM-24, TR-76
+
+@page TR-79 | VACCINES & PROPHYLAXIS | 
+A reminder to have asked — not medical advice.
+**1**. **Ask 6–8 weeks out.** Some vaccines need multiple doses spaced weeks apart. The travel clinic, not the internet, owns your schedule.
+**2**. **Yellow fever:** required for entry in parts of Africa and South America — the yellow card (ICVP) is checked at the border, not just recommended.
+**3**. **Malaria belt:** much of sub-Saharan Africa, parts of South and Southeast Asia, Amazonia. Prophylaxis is started **before** entry and continued after exit — the schedule is the drug.
+**4**. **Routine first:** tetanus, measles, hepatitis A/B — the boring ones travelers skip and then catch.
+**5**. **Rabies:** consider pre-exposure vaccine for long rural stays, animal work, or anywhere a bite means a 12-hour ride to immunoglobulin.
+
+!! NOT MEDICAL ADVICE This page is a reminder to consult a travel-medicine clinic — it is not a prescription, a schedule, or a substitute. Drug names, doses, and country requirements change; your clinician has the current ones.
+~ Record the date of every shot on FM-02. An undocumented vaccine is a rumor at a border checkpoint.
+@see TR-01, EM-14

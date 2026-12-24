@@ -1,0 +1,3889 @@
+[
+ {
+  "code": "LG-02",
+  "name": "ENGLISH",
+  "endonym": "English",
+  "numbers_raw": "1  one  ·   2  two  ·   3  three  ·   4  four  ·   5  five  ·   6  six  ·   7  seven  ·   8  eight  ·   9 nine  ·   10  ten  ·   20  twenty  ·   100  hundred  ·   1000  thousand",
+  "numbers": {
+   "1": "one",
+   "2": "two",
+   "3": "three",
+   "4": "four",
+   "5": "five",
+   "6": "six",
+   "7": "seven",
+   "8": "eight",
+   "9": "nine",
+   "10": "ten",
+   "20": "twenty",
+   "100": "hundred",
+   "1000": "thousand"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Yes",
+    "read": ""
+   },
+   "no": {
+    "say": "No",
+    "read": ""
+   },
+   "please": {
+    "say": "Please",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Thank you",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Sorry",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Excuse me",
+    "read": ""
+   },
+   "help": {
+    "say": "Help!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Emergency! Call a doctor!",
+    "read": ""
+   },
+   "where": {
+    "say": "Where is…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "How much?",
+    "read": ""
+   },
+   "water": {
+    "say": "Water",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toilet",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "I don't understand",
+    "read": ""
+   },
+   "english": {
+    "say": "Do you speak English?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "I need a doctor.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-03",
+  "name": "SPANISH",
+  "endonym": "Español",
+  "numbers_raw": "1  uno  ·   2  dos  ·   3  tres  ·   4  cuatro  ·   5  cinco  ·   6  seis  ·   7  siete  ·   8  ocho  ·   9  nueve  ·   10  diez  ·   20  veinte  ·   100  cien  ·   1000  mil",
+  "numbers": {
+   "1": "uno",
+   "2": "dos",
+   "3": "tres",
+   "4": "cuatro",
+   "5": "cinco",
+   "6": "seis",
+   "7": "siete",
+   "8": "ocho",
+   "9": "nueve",
+   "10": "diez",
+   "20": "veinte",
+   "100": "cien",
+   "1000": "mil"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Sí",
+    "read": ""
+   },
+   "no": {
+    "say": "No",
+    "read": ""
+   },
+   "please": {
+    "say": "Por favor",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Gracias",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Lo siento",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Disculpe",
+    "read": ""
+   },
+   "help": {
+    "say": "¡Ayuda!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "¡Emergencia! ¡Llame a un médico!",
+    "read": ""
+   },
+   "where": {
+    "say": "¿Dónde está…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "¿Cuánto cuesta?",
+    "read": ""
+   },
+   "water": {
+    "say": "Agua",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Baño",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "No entiendo",
+    "read": ""
+   },
+   "english": {
+    "say": "¿Habla inglés?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Necesito un médico.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-04",
+  "name": "FRENCH",
+  "endonym": "Français",
+  "numbers_raw": "1  un  ·   2  deux  ·   3  trois  ·   4  quatre  ·   5  cinq  ·   6  six  ·   7  sept  ·   8  huit  ·   9 neuf  ·   10  dix  ·   20  vingt  ·   100  cent  ·   1000  mille",
+  "numbers": {
+   "1": "un",
+   "2": "deux",
+   "3": "trois",
+   "4": "quatre",
+   "5": "cinq",
+   "6": "six",
+   "7": "sept",
+   "8": "huit",
+   "9": "neuf",
+   "10": "dix",
+   "20": "vingt",
+   "100": "cent",
+   "1000": "mille"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Oui",
+    "read": ""
+   },
+   "no": {
+    "say": "Non",
+    "read": ""
+   },
+   "please": {
+    "say": "S'il vous plaît",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Merci",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Pardon",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Excusez-moi",
+    "read": ""
+   },
+   "help": {
+    "say": "Au secours!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Urgence! Appelez un médecin!",
+    "read": ""
+   },
+   "where": {
+    "say": "Où est…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Combien?",
+    "read": ""
+   },
+   "water": {
+    "say": "De l'eau",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Les toilettes",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Je ne comprends pas",
+    "read": ""
+   },
+   "english": {
+    "say": "Parlez-vous anglais?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "J'ai besoin d'un médecin.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-05",
+  "name": "PORTUGUESE (BRAZIL)",
+  "endonym": "Português (Brasil)",
+  "numbers_raw": "1  um  ·   2  dois  ·   3  três  ·   4  quatro  ·   5  cinco  ·   6  seis  ·   7  sete  ·   8  oito  ·   nove  ·   10  dez  ·   20  vinte  ·   100  cem  ·   1000  mil",
+  "numbers": {
+   "1": "um",
+   "2": "dois",
+   "3": "três",
+   "4": "quatro",
+   "5": "cinco",
+   "6": "seis",
+   "7": "sete",
+   "8": "oito",
+   "10": "dez",
+   "20": "vinte",
+   "100": "cem",
+   "1000": "mil"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Sim",
+    "read": ""
+   },
+   "no": {
+    "say": "Não",
+    "read": ""
+   },
+   "please": {
+    "say": "Por favor",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Obrigado / Obrigada",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Desculpe",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Com licença",
+    "read": ""
+   },
+   "help": {
+    "say": "Socorro!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Emergência! Chame um médico!",
+    "read": ""
+   },
+   "where": {
+    "say": "Onde fica…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Quanto custa?",
+    "read": ""
+   },
+   "water": {
+    "say": "Água",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Banheiro",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Não entendo",
+    "read": ""
+   },
+   "english": {
+    "say": "Você fala inglês?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Preciso de um médico.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-06",
+  "name": "ITALIAN",
+  "endonym": "Italiano",
+  "numbers_raw": "1  uno  ·   2  due  ·   3  tre  ·   4  quattro  ·   5  cinque  ·   6  sei  ·   7  sette  ·   8  otto  ·   9  nove  ·   10  dieci  ·   20  venti  ·   100  cento  ·   1000  mille",
+  "numbers": {
+   "1": "uno",
+   "2": "due",
+   "3": "tre",
+   "4": "quattro",
+   "5": "cinque",
+   "6": "sei",
+   "7": "sette",
+   "8": "otto",
+   "9": "nove",
+   "10": "dieci",
+   "20": "venti",
+   "100": "cento",
+   "1000": "mille"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Sì",
+    "read": ""
+   },
+   "no": {
+    "say": "No",
+    "read": ""
+   },
+   "please": {
+    "say": "Per favore",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Grazie",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Mi dispiace",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Mi scusi",
+    "read": ""
+   },
+   "help": {
+    "say": "Aiuto!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Emergenza! Chiami un medico!",
+    "read": ""
+   },
+   "where": {
+    "say": "Dov'è…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Quanto costa?",
+    "read": ""
+   },
+   "water": {
+    "say": "Acqua",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Bagno",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Non capisco",
+    "read": ""
+   },
+   "english": {
+    "say": "Parla inglese?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Ho bisogno di un medico.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-07",
+  "name": "POLISH",
+  "endonym": "Polski",
+  "numbers_raw": "1  jeden  ·   2  dwa  ·   3  trzy  ·   4  cztery  ·   5  pięć  ·   6  sześć  ·   7  siedem  ·   8 osiem  ·   9  dziewięć  ·   10  dziesięć  ·   20  dwadzieścia  ·   100  sto  ·   1000  tysiąc",
+  "numbers": {
+   "1": "jeden",
+   "2": "dwa",
+   "3": "trzy",
+   "4": "cztery",
+   "5": "pięć",
+   "6": "sześć",
+   "7": "siedem",
+   "8": "osiem",
+   "9": "dziewięć",
+   "10": "dziesięć",
+   "20": "dwadzieścia",
+   "100": "sto",
+   "1000": "tysiąc"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Tak",
+    "read": ""
+   },
+   "no": {
+    "say": "Nie",
+    "read": ""
+   },
+   "please": {
+    "say": "Proszę",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Dziękuję",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Przepraszam",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Przepraszam",
+    "read": ""
+   },
+   "help": {
+    "say": "Pomocy!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Ratunku! Wezwij lekarza!",
+    "read": ""
+   },
+   "where": {
+    "say": "Gdzie jest…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Ile to kosztuje?",
+    "read": ""
+   },
+   "water": {
+    "say": "Woda",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toaleta",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Nie rozumiem",
+    "read": ""
+   },
+   "english": {
+    "say": "Czy mówi pan/pani po angielsku?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Potrzebuję lekarza.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-08",
+  "name": "GERMAN",
+  "endonym": "Deutsch",
+  "numbers_raw": "1  eins  ·   2  zwei  ·   3  drei  ·   4  vier  ·   5  fünf  ·   6  sechs  ·   7  sieben  ·   8  acht  ·   9  neun  ·   10  zehn  ·   20  zwanzig  ·   100  hundert  ·   1000  tausend",
+  "numbers": {
+   "1": "eins",
+   "2": "zwei",
+   "3": "drei",
+   "4": "vier",
+   "5": "fünf",
+   "6": "sechs",
+   "7": "sieben",
+   "8": "acht",
+   "9": "neun",
+   "10": "zehn",
+   "20": "zwanzig",
+   "100": "hundert",
+   "1000": "tausend"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ja",
+    "read": ""
+   },
+   "no": {
+    "say": "Nein",
+    "read": ""
+   },
+   "please": {
+    "say": "Bitte",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Danke",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Es tut mir leid",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Entschuldigung",
+    "read": ""
+   },
+   "help": {
+    "say": "Hilfe!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Notfall! Rufen Sie einen Arzt!",
+    "read": ""
+   },
+   "where": {
+    "say": "Wo ist…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Wie viel kostet das?",
+    "read": ""
+   },
+   "water": {
+    "say": "Wasser",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toilette",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Ich verstehe nicht",
+    "read": ""
+   },
+   "english": {
+    "say": "Sprechen Sie Englisch?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Ich brauche einen Arzt.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-09",
+  "name": "DUTCH",
+  "endonym": "Nederlands",
+  "numbers_raw": "1  een  ·   2  twee  ·   3  drie  ·   4  vier  ·   5  vijf  ·   6  zes  ·   7  zeven  ·   8  acht  ·   9 negen  ·   10  tien  ·   20  twintig  ·   100  honderd  ·   1000  duizend",
+  "numbers": {
+   "1": "een",
+   "2": "twee",
+   "3": "drie",
+   "4": "vier",
+   "5": "vijf",
+   "6": "zes",
+   "7": "zeven",
+   "8": "acht",
+   "9": "negen",
+   "10": "tien",
+   "20": "twintig",
+   "100": "honderd",
+   "1000": "duizend"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ja",
+    "read": ""
+   },
+   "no": {
+    "say": "Nee",
+    "read": ""
+   },
+   "please": {
+    "say": "Alstublieft",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Dank je",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Het spijt me",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Pardon",
+    "read": ""
+   },
+   "help": {
+    "say": "Help!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Noodgeval! Bel een dokter!",
+    "read": ""
+   },
+   "where": {
+    "say": "Waar is…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Hoeveel kost dit?",
+    "read": ""
+   },
+   "water": {
+    "say": "Water",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toilet",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Ik begrijp het niet",
+    "read": ""
+   },
+   "english": {
+    "say": "Spreekt u Engels?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Ik heb een dokter nodig.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-10",
+  "name": "ROMANIAN",
+  "endonym": "Română",
+  "numbers_raw": "1  unu  ·   2  doi  ·   3  trei  ·   4  patru  ·   5  cinci  ·   6  șase  ·   7  șapte  ·   8  opt  ·   9 nouă  ·   10  zece  ·   20  douăzeci  ·   100  o sută  ·   1000  o mie",
+  "numbers": {
+   "1": "unu",
+   "2": "doi",
+   "3": "trei",
+   "4": "patru",
+   "5": "cinci",
+   "6": "șase",
+   "7": "șapte",
+   "8": "opt",
+   "9": "nouă",
+   "10": "zece",
+   "20": "douăzeci",
+   "100": "o sută",
+   "1000": "o mie"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Da",
+    "read": ""
+   },
+   "no": {
+    "say": "Nu",
+    "read": ""
+   },
+   "please": {
+    "say": "Vă rog",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Mulțumesc",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Îmi pare rău",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Scuzați-mă",
+    "read": ""
+   },
+   "help": {
+    "say": "Ajutor!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Urgență! Chemați un doctor!",
+    "read": ""
+   },
+   "where": {
+    "say": "Unde este…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Cât costă?",
+    "read": ""
+   },
+   "water": {
+    "say": "Apă",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toaletă",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Nu înțeleg",
+    "read": ""
+   },
+   "english": {
+    "say": "Vorbiți engleză?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Am nevoie de un doctor.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-11",
+  "name": "HUNGARIAN",
+  "endonym": "Magyar",
+  "numbers_raw": "1  egy  ·   2  kettő  ·   3  három  ·   4  négy  ·   5  öt  ·   6  hat  ·   7  hét  ·   8  nyolc  ·   9 kilenc  ·   10  tíz  ·   20  húsz  ·   100  száz  ·   1000  ezer",
+  "numbers": {
+   "1": "egy",
+   "2": "kettő",
+   "3": "három",
+   "4": "négy",
+   "5": "öt",
+   "6": "hat",
+   "7": "hét",
+   "8": "nyolc",
+   "9": "kilenc",
+   "10": "tíz",
+   "20": "húsz",
+   "100": "száz",
+   "1000": "ezer"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Igen",
+    "read": ""
+   },
+   "no": {
+    "say": "Nem",
+    "read": ""
+   },
+   "please": {
+    "say": "Kérem",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Köszönöm",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Sajnálom",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Elnézést",
+    "read": ""
+   },
+   "help": {
+    "say": "Segítség!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Segítség! Hívjon orvost!",
+    "read": ""
+   },
+   "where": {
+    "say": "Hol van…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Mennyibe kerül?",
+    "read": ""
+   },
+   "water": {
+    "say": "Víz",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Mosdó",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Nem értem",
+    "read": ""
+   },
+   "english": {
+    "say": "Beszél angolul?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Szükségem van egy orvosra.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-12",
+  "name": "CZECH",
+  "endonym": "Čeština",
+  "numbers_raw": "1  jeden  ·   2  dva  ·   3  tři  ·   4  čtyři  ·   5  pět  ·   6  šest  ·   7  sedm  ·   8  osm  ·   9 devět  ·   10  deset  ·   20  dvacet  ·   100  sto  ·   1000  tisíc",
+  "numbers": {
+   "1": "jeden",
+   "2": "dva",
+   "3": "tři",
+   "4": "čtyři",
+   "5": "pět",
+   "6": "šest",
+   "7": "sedm",
+   "8": "osm",
+   "9": "devět",
+   "10": "deset",
+   "20": "dvacet",
+   "100": "sto",
+   "1000": "tisíc"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ano",
+    "read": ""
+   },
+   "no": {
+    "say": "Ne",
+    "read": ""
+   },
+   "please": {
+    "say": "Prosím",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Děkuji",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Omlouvám se",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Promiňte",
+    "read": ""
+   },
+   "help": {
+    "say": "Pomoc!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Pomoc! Zavolejte lékaře!",
+    "read": ""
+   },
+   "where": {
+    "say": "Kde je…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Kolik to stojí?",
+    "read": ""
+   },
+   "water": {
+    "say": "Voda",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toaleta",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Nerozumím",
+    "read": ""
+   },
+   "english": {
+    "say": "Mluvíte anglicky?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Potřebuji lékaře.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-13",
+  "name": "NORWEGIAN (BOKMÅL)",
+  "endonym": "Norsk (Bokmål)",
+  "numbers_raw": "1  en  ·   2  to  ·   3  tre  ·   4  fire  ·   5  fem  ·   6  seks  ·   7  sju  ·   8  åtte  ·   9  ni  ·   10  ti  ·   20  tjue  ·   100  hundre  ·   1000  tusen",
+  "numbers": {
+   "1": "en",
+   "2": "to",
+   "3": "tre",
+   "4": "fire",
+   "5": "fem",
+   "6": "seks",
+   "7": "sju",
+   "8": "åtte",
+   "9": "ni",
+   "10": "ti",
+   "20": "tjue",
+   "100": "hundre",
+   "1000": "tusen"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ja",
+    "read": ""
+   },
+   "no": {
+    "say": "Nei",
+    "read": ""
+   },
+   "please": {
+    "say": "Vær så snill",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Takk",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Beklager",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Unnskyld",
+    "read": ""
+   },
+   "help": {
+    "say": "Hjelp!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Nødstilfelle! Ring en lege!",
+    "read": ""
+   },
+   "where": {
+    "say": "Hvor er…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Hvor mye koster det?",
+    "read": ""
+   },
+   "water": {
+    "say": "Vann",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toalett",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Jeg forstår ikke",
+    "read": ""
+   },
+   "english": {
+    "say": "Snakker du engelsk?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Jeg trenger en lege.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-14",
+  "name": "SWEDISH",
+  "endonym": "Svenska",
+  "numbers_raw": "1  ett  ·   2  två  ·   3  tre  ·   4  fyra  ·   5  fem  ·   6  sex  ·   7  sju  ·   8  åtta  ·   9  nio  ·   10  tio  ·   20  tjugo  ·   100  hundra  ·   1000  tusen",
+  "numbers": {
+   "1": "ett",
+   "2": "två",
+   "3": "tre",
+   "4": "fyra",
+   "5": "fem",
+   "6": "sex",
+   "7": "sju",
+   "8": "åtta",
+   "9": "nio",
+   "10": "tio",
+   "20": "tjugo",
+   "100": "hundra",
+   "1000": "tusen"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ja",
+    "read": ""
+   },
+   "no": {
+    "say": "Nej",
+    "read": ""
+   },
+   "please": {
+    "say": "Snälla",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Tack",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Förlåt",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Ursäkta",
+    "read": ""
+   },
+   "help": {
+    "say": "Hjälp!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Nödsituation! Ring en läkare!",
+    "read": ""
+   },
+   "where": {
+    "say": "Var är…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Hur mycket kostar det?",
+    "read": ""
+   },
+   "water": {
+    "say": "Vatten",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Toalett",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Jag förstår inte",
+    "read": ""
+   },
+   "english": {
+    "say": "Talar du engelska?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Jag behöver en läkare.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-15",
+  "name": "FINNISH",
+  "endonym": "Suomi",
+  "numbers_raw": "1  yksi  ·   2  kaksi  ·   3  kolme  ·   4  neljä  ·   5  viisi  ·   6  kuusi  ·   7  seitsemän  ·   8 kahdeksan  ·   9  yhdeksän  ·   10  kymmenen  ·   20  kaksikymmentä  ·   100  sata  ·   1000 tuhat",
+  "numbers": {
+   "1": "yksi",
+   "2": "kaksi",
+   "3": "kolme",
+   "4": "neljä",
+   "5": "viisi",
+   "6": "kuusi",
+   "7": "seitsemän",
+   "8": "kahdeksan",
+   "9": "yhdeksän",
+   "10": "kymmenen",
+   "20": "kaksikymmentä",
+   "100": "sata",
+   "1000": "tuhat"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Kyllä",
+    "read": ""
+   },
+   "no": {
+    "say": "Ei",
+    "read": ""
+   },
+   "please": {
+    "say": "Ole hyvä",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Kiitos",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Anteeksi",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Anteeksi",
+    "read": ""
+   },
+   "help": {
+    "say": "Apua!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Hätä! Soittakaa lääkäri!",
+    "read": ""
+   },
+   "where": {
+    "say": "Missä on…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Paljonko maksaa?",
+    "read": ""
+   },
+   "water": {
+    "say": "Vesi",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Vessa",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "En ymmärrä",
+    "read": ""
+   },
+   "english": {
+    "say": "Puhutteko englantia?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Tarvitsen lääkärin.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-16",
+  "name": "TURKISH",
+  "endonym": "Türkçe",
+  "numbers_raw": "1  bir  ·   2  iki  ·   3  üç  ·   4  dört  ·   5  beş  ·   6  altı  ·   7  yedi  ·   8  sekiz  ·   9  dokuz  ·   10  on  ·   20  yirmi  ·   100  yüz  ·   1000  bin",
+  "numbers": {
+   "1": "bir",
+   "2": "iki",
+   "3": "üç",
+   "4": "dört",
+   "5": "beş",
+   "6": "altı",
+   "7": "yedi",
+   "8": "sekiz",
+   "9": "dokuz",
+   "10": "on",
+   "20": "yirmi",
+   "100": "yüz",
+   "1000": "bin"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Evet",
+    "read": ""
+   },
+   "no": {
+    "say": "Hayır",
+    "read": ""
+   },
+   "please": {
+    "say": "Lütfen",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Teşekkürler",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Özür dilerim",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Affedersiniz",
+    "read": ""
+   },
+   "help": {
+    "say": "İmdat!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Acil durum! Doktor çağırın!",
+    "read": ""
+   },
+   "where": {
+    "say": "…nerede?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Ne kadar?",
+    "read": ""
+   },
+   "water": {
+    "say": "Su",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Tuvalet",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Anlamıyorum",
+    "read": ""
+   },
+   "english": {
+    "say": "İngilizce konuşuyor musunuz?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Bir doktora ihtiyacım var.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-17",
+  "name": "GREEK (MODERN)",
+  "endonym": "Ελληνικά",
+  "numbers_raw": "1  ένα  ·   2  δύο  ·   3  τρία  ·   4  τέσσερα  ·   5  πέντε  ·   6  έξι  ·   7  εφτά  ·   8  οχτώ  ·   9  εννιά  ·   10  δέκα  ·   20  είκοσι  ·   100  εκατό  ·   1000  χίλια",
+  "numbers": {
+   "1": "ένα",
+   "2": "δύο",
+   "3": "τρία",
+   "4": "τέσσερα",
+   "5": "πέντε",
+   "6": "έξι",
+   "7": "εφτά",
+   "8": "οχτώ",
+   "9": "εννιά",
+   "10": "δέκα",
+   "20": "είκοσι",
+   "100": "εκατό",
+   "1000": "χίλια"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ναι",
+    "read": "Ne"
+   },
+   "no": {
+    "say": "Όχι",
+    "read": "Ohi"
+   },
+   "please": {
+    "say": "Παρακαλώ",
+    "read": "Parakalo"
+   },
+   "thanks": {
+    "say": "Ευχαριστώ",
+    "read": "Efharisto"
+   },
+   "sorry": {
+    "say": "Συγγνώμη",
+    "read": "Signomi"
+   },
+   "excuse": {
+    "say": "Συγγνώμη",
+    "read": "Signomi"
+   },
+   "help": {
+    "say": "! Βοήθεια",
+    "read": "Voitheia"
+   },
+   "emergency": {
+    "say": "! Έκτακτη ανάγκη Φωνάξτε ! γιατρό",
+    "read": "Ektakti anangi! Fonaxte yatro!"
+   },
+   "where": {
+    "say": "…; Πού είναι",
+    "read": "Pou ine…?"
+   },
+   "howmuch": {
+    "say": "; Πόσο κάνει",
+    "read": "Poso kani?"
+   },
+   "water": {
+    "say": "Νερό",
+    "read": "Nero"
+   },
+   "toilet": {
+    "say": "Τουαλέτα",
+    "read": "Toualeta"
+   },
+   "dontunderstand": {
+    "say": "Δεν καταλαβαίνω",
+    "read": "Den katalaveno"
+   },
+   "english": {
+    "say": "; Μιλάτε αγγλικά",
+    "read": "Milate anglika?"
+   },
+   "doctor": {
+    "say": ". Χρειάζομαι γιατρό",
+    "read": "Chreiazomai giatro"
+   }
+  }
+ },
+ {
+  "code": "LG-18",
+  "name": "UKRAINIAN",
+  "endonym": "Українська",
+  "numbers_raw": "1  один  ·   2  два  ·   3  три  ·   4  чотири  ·   5  п'ять  ·   6  шість  ·   7  сім  ·   8  вісім  ·   9  дев'ять  ·   10  десять  ·   20  двадцять  ·   100  сто  ·   1000  тисяча",
+  "numbers": {
+   "1": "один",
+   "2": "два",
+   "3": "три",
+   "4": "чотири",
+   "5": "п'ять",
+   "6": "шість",
+   "7": "сім",
+   "8": "вісім",
+   "9": "дев'ять",
+   "10": "десять",
+   "20": "двадцять",
+   "100": "сто",
+   "1000": "тисяча"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Так",
+    "read": "Tak"
+   },
+   "no": {
+    "say": "Ні",
+    "read": "Ni"
+   },
+   "please": {
+    "say": "Будь ласка",
+    "read": "Bud' laska"
+   },
+   "thanks": {
+    "say": "Дякую",
+    "read": "Dyakuyu"
+   },
+   "sorry": {
+    "say": "Вибачте",
+    "read": "Vybachte"
+   },
+   "excuse": {
+    "say": "Перепрошую",
+    "read": "Pereproshuyu"
+   },
+   "help": {
+    "say": "Допоможіть!",
+    "read": "Dopomozhit'"
+   },
+   "emergency": {
+    "say": "Терміново! Викличте лікаря!",
+    "read": "Terminovo! Vyklychte likarya!"
+   },
+   "where": {
+    "say": "Де…?",
+    "read": "De…?"
+   },
+   "howmuch": {
+    "say": "Скільки коштує?",
+    "read": "Skil'ky koshtuye?"
+   },
+   "water": {
+    "say": "Вода",
+    "read": "Voda"
+   },
+   "toilet": {
+    "say": "Туалет",
+    "read": "Tualet"
+   },
+   "dontunderstand": {
+    "say": "Не розумію",
+    "read": "Ne rozumiyu"
+   },
+   "english": {
+    "say": "Ви говорите англійською?",
+    "read": "Vy hovoryte anhliys'koyu?"
+   },
+   "doctor": {
+    "say": "Мені потрібен лікар.",
+    "read": "Meni potriben likar"
+   }
+  }
+ },
+ {
+  "code": "LG-19",
+  "name": "RUSSIAN",
+  "endonym": "Русский",
+  "numbers_raw": "1  один  ·   2  два  ·   3  три  ·   4  четыре  ·   5  пять  ·   6  шесть  ·   7  семь  ·   8 восемь  ·   9  девять  ·   10  десять  ·   20  двадцать  ·   100  сто  ·   1000  тысяча",
+  "numbers": {
+   "1": "один",
+   "2": "два",
+   "3": "три",
+   "4": "четыре",
+   "5": "пять",
+   "6": "шесть",
+   "7": "семь",
+   "8": "восемь",
+   "9": "девять",
+   "10": "десять",
+   "20": "двадцать",
+   "100": "сто",
+   "1000": "тысяча"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Да",
+    "read": "Da"
+   },
+   "no": {
+    "say": "Нет",
+    "read": "Net"
+   },
+   "please": {
+    "say": "Пожалуйста",
+    "read": "Pozhaluysta"
+   },
+   "thanks": {
+    "say": "Спасибо",
+    "read": "Spasibo"
+   },
+   "sorry": {
+    "say": "Простите",
+    "read": "Prostite"
+   },
+   "excuse": {
+    "say": "Извините",
+    "read": "Izvinite"
+   },
+   "help": {
+    "say": "Помогите!",
+    "read": "Pomogite"
+   },
+   "emergency": {
+    "say": "Срочно! Вызовите врача!",
+    "read": "Srochno! Vyzovite vracha!"
+   },
+   "where": {
+    "say": "Где…?",
+    "read": "Gde…?"
+   },
+   "howmuch": {
+    "say": "Сколько стоит?",
+    "read": "Skol'ko stoit?"
+   },
+   "water": {
+    "say": "Вода",
+    "read": "Voda"
+   },
+   "toilet": {
+    "say": "Туалет",
+    "read": "Tualet"
+   },
+   "dontunderstand": {
+    "say": "Я не понимаю",
+    "read": "Ya ne ponimayu"
+   },
+   "english": {
+    "say": "Вы говорите по- английски?",
+    "read": "Vy govorite po- angliyski?"
+   },
+   "doctor": {
+    "say": "Мне нужен врач.",
+    "read": "Mne nuzhen vrach"
+   }
+  }
+ },
+ {
+  "code": "LG-20",
+  "name": "INDONESIAN",
+  "endonym": "Bahasa Indonesia",
+  "numbers_raw": "1  satu  ·   2  dua  ·   3  tiga  ·   4  empat  ·   5  lima  ·   6  enam  ·   7  tujuh  ·   8 delapan  ·   9  sembilan  ·   10  sepuluh  ·   20  dua puluh  ·   100  seratus  ·   1000  seribu",
+  "numbers": {
+   "1": "satu",
+   "2": "dua",
+   "3": "tiga",
+   "4": "empat",
+   "5": "lima",
+   "6": "enam",
+   "7": "tujuh",
+   "8": "delapan",
+   "9": "sembilan",
+   "10": "sepuluh",
+   "20": "dua puluh",
+   "100": "seratus",
+   "1000": "seribu"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ya",
+    "read": ""
+   },
+   "no": {
+    "say": "tidak",
+    "read": ""
+   },
+   "please": {
+    "say": "tolong",
+    "read": ""
+   },
+   "thanks": {
+    "say": "terima kasih",
+    "read": ""
+   },
+   "sorry": {
+    "say": "maaf",
+    "read": ""
+   },
+   "excuse": {
+    "say": "permisi",
+    "read": ""
+   },
+   "help": {
+    "say": "tolong!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "darurat!",
+    "read": ""
+   },
+   "where": {
+    "say": "di mana?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "berapa harganya?",
+    "read": ""
+   },
+   "water": {
+    "say": "air",
+    "read": ""
+   },
+   "toilet": {
+    "say": "kamar kecil",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "saya tidak mengerti",
+    "read": ""
+   },
+   "english": {
+    "say": "apakah Anda bisa berbahasa Inggris?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Saya butuh dokter.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-21",
+  "name": "JAPANESE",
+  "endonym": "日本語",
+  "numbers_raw": "一  二  三  四  五  六  七  八  九  十  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10   ·   20 二十  百  千   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "",
+   "20": "二十  百  千",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "はい",
+    "read": "hai"
+   },
+   "no": {
+    "say": "いいえ",
+    "read": "iie"
+   },
+   "please": {
+    "say": "お願いします",
+    "read": "onegai shimasu"
+   },
+   "thanks": {
+    "say": "ありがとうございます",
+    "read": "arigatō gozaimasu"
+   },
+   "sorry": {
+    "say": "すみません",
+    "read": "sumimasen"
+   },
+   "excuse": {
+    "say": "すみません",
+    "read": "sumimasen"
+   },
+   "help": {
+    "say": "助けてください",
+    "read": "tasukete kudasai"
+   },
+   "emergency": {
+    "say": "救急！",
+    "read": "kyūkyū!"
+   },
+   "where": {
+    "say": "どこですか",
+    "read": "doko desu ka"
+   },
+   "howmuch": {
+    "say": "いくらですか",
+    "read": "ikura desu ka"
+   },
+   "water": {
+    "say": "水",
+    "read": "mizu"
+   },
+   "toilet": {
+    "say": "トイレ",
+    "read": "toire"
+   },
+   "dontunderstand": {
+    "say": "わかりません",
+    "read": "wakarimasen"
+   },
+   "english": {
+    "say": "英語を話せますか",
+    "read": "eigo o hanasemasu ka"
+   },
+   "doctor": {
+    "say": "医者が必要です。",
+    "read": "isha ga hitsuyō desu"
+   }
+  }
+ },
+ {
+  "code": "LG-22",
+  "name": "HINDI",
+  "endonym": "ɟहन्दी",
+  "numbers_raw": "1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10  एक  दो  तीन  चार  पाँच  छह  सात  आठ  नौ  दस  ·   20   ·   100   ·   1000  बीस  सौ  हज़ार",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "एक  दो  तीन  चार  पाँच  छह  सात  आठ  नौ  दस",
+   "20": "",
+   "100": "",
+   "1000": "बीस  सौ  हज़ार"
+  },
+  "phrases": {
+   "yes": {
+    "say": "हाँ",
+    "read": "hā ṅ"
+   },
+   "no": {
+    "say": "नहीं",
+    "read": "nahī ṅ"
+   },
+   "please": {
+    "say": "कृपया",
+    "read": "k payā ṛ"
+   },
+   "thanks": {
+    "say": "धन्यवाद",
+    "read": "dhanyavād"
+   },
+   "sorry": {
+    "say": "माफ़ की ɣजिए",
+    "read": "māf kījie"
+   },
+   "excuse": {
+    "say": "क्षमा की ɣजिए",
+    "read": "k amā kījie ṣ"
+   },
+   "help": {
+    "say": "मदद की ɣजिए",
+    "read": "madad kījie"
+   },
+   "emergency": {
+    "say": "! आपातकाल",
+    "read": "āpātkāl!"
+   },
+   "where": {
+    "say": "? कहाँ है",
+    "read": "kahā hai? ṅ"
+   },
+   "howmuch": {
+    "say": "? ɟकतना है",
+    "read": "kitnā hai?"
+   },
+   "water": {
+    "say": "पानी",
+    "read": "pānī"
+   },
+   "toilet": {
+    "say": "शौचालय",
+    "read": "śaucālay"
+   },
+   "dontunderstand": {
+    "say": "मैं समझा नहीं",
+    "read": "mai samjhā nahī ṅ ṅ"
+   },
+   "english": {
+    "say": "/ क्या आप अंग्रेज़ी बोलते ? बोलती हैं",
+    "read": "kyā āp a grezī bolte/boltī ṅ hai ? ṅ"
+   },
+   "doctor": {
+    "say": "। मुझे डॉक्टर चा ɟहए",
+    "read": "mujhe āk ar chāhiye ḍ ṭ"
+   }
+  }
+ },
+ {
+  "code": "LG-23",
+  "name": "BENGALI",
+  "endonym": "বাংলা",
+  "numbers_raw": "1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·    এক  দুই 7তিন  চার  পাচ  ছয়  সাতি  আট  নয় 10   ·   20   ·   100   ·   1000  দশ 7বশ  এক =শা  এক হাজার",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "20": "",
+   "100": "",
+   "1000": "দশ 7বশ  এক =শা  এক হাজার"
+  },
+  "phrases": {
+   "yes": {
+    "say": "হাাা",
+    "read": "hyã̃"
+   },
+   "no": {
+    "say": "না",
+    "read": "na"
+   },
+   "please": {
+    "say": "দয়া ক =র",
+    "read": "do a kore ẏ"
+   },
+   "thanks": {
+    "say": "ধনাবাদ",
+    "read": "dhonyobad"
+   },
+   "sorry": {
+    "say": "দুঃ 7খিতি",
+    "read": "du khito ḥ"
+   },
+   "excuse": {
+    "say": "ক্ষমা করুন",
+    "read": "khoma korun"
+   },
+   "help": {
+    "say": "সাহাযা করুন",
+    "read": "sahajjo korun"
+   },
+   "emergency": {
+    "say": "! জরু 7র অবস্থা",
+    "read": "joruri obostha!"
+   },
+   "where": {
+    "say": "? ǂকাথায়",
+    "read": "kothay?"
+   },
+   "howmuch": {
+    "say": "? এটা কতি",
+    "read": "e a koto? ṭ"
+   },
+   "water": {
+    "say": "পা 7ন",
+    "read": "pani"
+   },
+   "toilet": {
+    "say": "টয় =লট",
+    "read": "o le ṭ ẏ ṭ"
+   },
+   "dontunderstand": {
+    "say": "আ 7ম বুঝ=তি পার7ছ না",
+    "read": "ami bujhte parchi na"
+   },
+   "english": {
+    "say": "আপ 7ন 7ক ইং=রǬজ বল=তি ? পা=রন",
+    "read": "apni ki i greji bolte ṅ paren?"
+   },
+   "doctor": {
+    "say": "আমার একজন ডাক্তার । প্র =য়াজন",
+    "read": "amara ekjana daktara prayojana"
+   }
+  }
+ },
+ {
+  "code": "LG-24",
+  "name": "URDU",
+  "endonym": "اردو",
+  "numbers_raw": "1    ·   2    ·   3    ·   4    ·   5    ·   6    ·   7    ·   8    ·   9    ·   10 ایک دو تین چار پانچ چھ سات آٹھ نو ہ   ·   20    ·   100    ·   1000 دس بیس سو زار",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "ایک دو تین چار پانچ چھ سات آٹھ نو ہ",
+   "20": "",
+   "100": "",
+   "1000": "دس بیس سو زار"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ہ ں ا جی",
+    "read": "jī hā ṅ"
+   },
+   "no": {
+    "say": "ہ ں ی ن",
+    "read": "nahī ṅ"
+   },
+   "please": {
+    "say": "ہ ہ ربانی م برا",
+    "read": "barāh-e meherbānī"
+   },
+   "thanks": {
+    "say": "ہ شکری",
+    "read": "shukriya"
+   },
+   "sorry": {
+    "say": "ے معاف کیجی",
+    "read": "māf kījiye"
+   },
+   "excuse": {
+    "say": "ے معاف کیجی",
+    "read": "māf kījiye"
+   },
+   "help": {
+    "say": "مدد",
+    "read": "madad"
+   },
+   "emergency": {
+    "say": "! ایمرجنسی",
+    "read": "eemərjensī!"
+   },
+   "where": {
+    "say": "ہے ہ ؟ ں ا ک",
+    "read": "kahā hai? ṅ"
+   },
+   "howmuch": {
+    "say": "ہے ؟ کتنا",
+    "read": "kitnā hai?"
+   },
+   "water": {
+    "say": "پانی",
+    "read": "pānī"
+   },
+   "toilet": {
+    "say": "ٹائلٹṭ",
+    "read": "āili ṭ"
+   },
+   "dontunderstand": {
+    "say": "ہ ں ی سمجھا ن ں می",
+    "read": "mai samjhā nahī ṅ ṅ"
+   },
+   "english": {
+    "say": "ے / کیا آپ انگریزی بولت ہ ؟ ں ی بولتی",
+    "read": "kyā āp a grezī bolte/ ṅ bolti hai ? ṅ"
+   },
+   "doctor": {
+    "say": "ے۔ ہ ے ی اکٹر چا ڈ مجھ",
+    "read": "mujhe āk ar chāhiye ḍ ṭ"
+   }
+  }
+ },
+ {
+  "code": "LG-25",
+  "name": "HINDUSTANI (HINDI/URDU)",
+  "endonym": "ɟहन्दुस्तानी",
+  "numbers_raw": "1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10  एक  दो  तीन  चार  पाँच  छह  सात  आठ  नौ  दस  ·   20   ·   100   ·   1000  बीस  सौ  हज़ार",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "एक  दो  तीन  चार  पाँच  छह  सात  आठ  नौ  दस",
+   "20": "",
+   "100": "",
+   "1000": "बीस  सौ  हज़ार"
+  },
+  "phrases": {
+   "yes": {
+    "say": "हाँ",
+    "read": "hā ṅ"
+   },
+   "no": {
+    "say": "नहीं",
+    "read": "nahī ṅ"
+   },
+   "please": {
+    "say": "मेहरबानी करके",
+    "read": "meharbānī karke"
+   },
+   "thanks": {
+    "say": "शु ɟक्रिया",
+    "read": "shukriyā"
+   },
+   "sorry": {
+    "say": "माफ़ की ɣजिए",
+    "read": "māf kījie"
+   },
+   "excuse": {
+    "say": "माफ़ की ɣजिए",
+    "read": "māf kījie"
+   },
+   "help": {
+    "say": "मदद",
+    "read": "madad"
+   },
+   "emergency": {
+    "say": "! इमरजिेंसी",
+    "read": "imarjensī!"
+   },
+   "where": {
+    "say": "? कहाँ है",
+    "read": "kahā hai? ṅ"
+   },
+   "howmuch": {
+    "say": "? ɟकतना है",
+    "read": "kitnā hai?"
+   },
+   "water": {
+    "say": "पानी",
+    "read": "pānī"
+   },
+   "toilet": {
+    "say": "टॉयलेट",
+    "read": "oyle ṭ ṭ"
+   },
+   "dontunderstand": {
+    "say": "मैं समझा नहीं",
+    "read": "mai samjhā nahī ṅ ṅ"
+   },
+   "english": {
+    "say": "/ क्या आप अंग्रेज़ी बोलते ? बोलती हैं",
+    "read": "kya aap angrezi bolte/bolti hain?"
+   },
+   "doctor": {
+    "say": "। मुझे डॉक्टर चा ɟहए",
+    "read": "mujhe āk ar chāhiye ḍ ṭ"
+   }
+  }
+ },
+ {
+  "code": "LG-26",
+  "name": "ARABIC (MODERN STANDARD)",
+  "endonym": "العربية الفصحى",
+  "numbers_raw": "1    ·   2    ·   3    ·   4    ·   5    ·   6    ·   7    ·   8    ·   واحد اثنان ثالثة أربعة خمسة ستة سبعة ثمانية 9    ·   10    ·   20    ·   100    ·   1000 تسعة عشرة عشرون مائة ألف",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "10": "",
+   "20": "",
+   "100": "",
+   "1000": "تسعة عشرة عشرون مائة ألف"
+  },
+  "phrases": {
+   "yes": {
+    "say": "نعم",
+    "read": "na am ʿ"
+   },
+   "no": {
+    "say": "لا",
+    "read": "lā"
+   },
+   "please": {
+    "say": "من فضلك",
+    "read": "min fa lik ḍ"
+   },
+   "thanks": {
+    "say": "شكرًا",
+    "read": "shukran"
+   },
+   "sorry": {
+    "say": "آسف",
+    "read": "āsif"
+   },
+   "excuse": {
+    "say": "عذرًاʿ",
+    "read": "udhuran"
+   },
+   "help": {
+    "say": "! النجدة",
+    "read": "an-najda!"
+   },
+   "emergency": {
+    "say": "! طوارئṭ",
+    "read": "awāri ! ʾ"
+   },
+   "where": {
+    "say": "… ؟ أين",
+    "read": "ayna…?"
+   },
+   "howmuch": {
+    "say": "كم السعر؟",
+    "read": "kam as-si r? ʿ"
+   },
+   "water": {
+    "say": "ماء",
+    "read": "mā ʾ"
+   },
+   "toilet": {
+    "say": "حمّامḥ",
+    "read": "ammām"
+   },
+   "dontunderstand": {
+    "say": "ال أفهم",
+    "read": "lā afham"
+   },
+   "english": {
+    "say": "/ تتكلمين هل تتكلم اإلنجليزية؟",
+    "read": "hal tatakallam / tatakallameen al-ingliziyya?"
+   },
+   "doctor": {
+    "say": ". أحتاج إلى طبيب",
+    "read": "ahtaju ila tabib"
+   }
+  }
+ },
+ {
+  "code": "LG-27",
+  "name": "FARSI (PERSIAN)",
+  "endonym": "فارسی",
+  "numbers_raw": "1    ·   2    ·   3    ·   4    ·   5    ·   6    ·   7    ·   8    ·   9    ·   یک دو سه چهار پنج شش هفت هشت نه 10    ·   20    ·   100    ·   1000 ده بیست صد هزار",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "20": "",
+   "100": "",
+   "1000": "ده بیست صد هزار"
+  },
+  "phrases": {
+   "yes": {
+    "say": "بله",
+    "read": "bale"
+   },
+   "no": {
+    "say": "نه",
+    "read": "na"
+   },
+   "please": {
+    "say": "",
+    "read": "lotfan"
+   },
+   "thanks": {
+    "say": "مرسی",
+    "read": "mersi"
+   },
+   "sorry": {
+    "say": "متأسفم",
+    "read": "mota'assefam"
+   },
+   "excuse": {
+    "say": "ببخشید",
+    "read": "bebakhshid"
+   },
+   "help": {
+    "say": "! کمک",
+    "read": "komak!"
+   },
+   "emergency": {
+    "say": "! اورژانس",
+    "read": "urzhâns!"
+   },
+   "where": {
+    "say": "کجاست؟",
+    "read": "kojâst?"
+   },
+   "howmuch": {
+    "say": "چنده؟",
+    "read": "chandeh?"
+   },
+   "water": {
+    "say": "آب",
+    "read": "âb"
+   },
+   "toilet": {
+    "say": "دستشویی",
+    "read": "dastshuyi"
+   },
+   "dontunderstand": {
+    "say": "نمیفهمم",
+    "read": "nemifahmam"
+   },
+   "english": {
+    "say": "انگلیسی بلدی؟",
+    "read": "ingilisi baladi?"
+   },
+   "doctor": {
+    "say": ". به دکتر نیاز دارم",
+    "read": "be doktor niyâz dâram"
+   }
+  }
+ },
+ {
+  "code": "LG-28",
+  "name": "HEBREW (MODERN)",
+  "endonym": "עברית",
+  "numbers_raw": "1    ·   2    ·   3    ·   4    ·   5    ·   6    ·   7    ·   8 אחד שתיים שלוש ארבע חמש שש שבע שמונה   ·  9    ·   10    ·   20    ·   100    ·   1000 תשע עשר עשרים מאה אלף",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "אחד שתיים שלוש ארבע חמש שש שבע שמונה",
+   "9": "",
+   "10": "",
+   "20": "",
+   "100": "",
+   "1000": "תשע עשר עשרים מאה אלף"
+  },
+  "phrases": {
+   "yes": {
+    "say": "כן",
+    "read": "ken"
+   },
+   "no": {
+    "say": "לא",
+    "read": "lo"
+   },
+   "please": {
+    "say": "בבקשה",
+    "read": "bevakasha"
+   },
+   "thanks": {
+    "say": "תודה",
+    "read": "toda"
+   },
+   "sorry": {
+    "say": "מצטער",
+    "read": "mitzta'er"
+   },
+   "excuse": {
+    "say": "סליחה",
+    "read": "slicha"
+   },
+   "help": {
+    "say": "עזרה !",
+    "read": "ezra!"
+   },
+   "emergency": {
+    "say": "חירום !",
+    "read": "cheirum!"
+   },
+   "where": {
+    "say": "איפה ?…",
+    "read": "eifo…?"
+   },
+   "howmuch": {
+    "say": "כמה זה עולה ?",
+    "read": "kama ze ole?"
+   },
+   "water": {
+    "say": "מים",
+    "read": "mayim"
+   },
+   "toilet": {
+    "say": "שירותים",
+    "read": "sherutim"
+   },
+   "dontunderstand": {
+    "say": "אני לא מבין",
+    "read": "ani lo mevin"
+   },
+   "english": {
+    "say": "את מדברת אתה מדבר / אנגלית ?",
+    "read": "ata medaber / at medaberet anglit?"
+   },
+   "doctor": {
+    "say": "צריכה רופא אני צריך / .",
+    "read": "ani tsarikh/tsrikha rofe"
+   }
+  }
+ },
+ {
+  "code": "LG-29",
+  "name": "HEBREW (BIBLICAL)",
+  "endonym": "עברית מקראית",
+  "numbers_raw": "1    ·   2    ·   3    ·   4    ·   5    ·   6    ·   7    ·   8 אֶחָד ְׁנִַים שԢ ָה שԢְׁלֹשԢ ָעָה אַרְׁבԝ ָה חֲמִשԢԝ ָה שԢִשԢԝ ִבְׁעָה שԢ   ·   9    ·   10    ·   20    ·   100    ·   1000 ְׁמוֹנָה שԢ ְׁעָה תԝִשԢ ָרָה עֲשԣ ְׁרִים עֶשԣ מֵאָה אֶלֶף",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "אֶחָד ְׁנִַים שԢ ָה שԢְׁלֹשԢ ָעָה אַרְׁבԝ ָה חֲמִשԢԝ ָה שԢִשԢԝ ִבְׁעָה שԢ",
+   "9": "",
+   "10": "",
+   "20": "",
+   "100": "",
+   "1000": "ְׁמוֹנָה שԢ ְׁעָה תԝִשԢ ָרָה עֲשԣ ְׁרִים עֶשԣ מֵאָה אֶלֶף"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ֵּן כ\u000f",
+    "read": "kēn"
+   },
+   "no": {
+    "say": "לֹא",
+    "read": "lō ʾ"
+   },
+   "please": {
+    "say": "נָא",
+    "read": "nā ʾ"
+   },
+   "thanks": {
+    "say": "ָה ב\u000fָרו\u000fךְ אַת\u000f",
+    "read": "bārûkh attā ʾ"
+   },
+   "sorry": {
+    "say": "סְלַח־לִי",
+    "read": "səla -lî ḥ"
+   },
+   "excuse": {
+    "say": "סְלַח־לִי",
+    "read": "səla -lî ḥ"
+   },
+   "help": {
+    "say": "ָא ִיעָה נ\u000f הוֹשd !",
+    "read": "hōshî â nā ! ʿ ʾ"
+   },
+   "emergency": {
+    "say": "ִיעָה הוֹשd !",
+    "read": "hōshî â! ʿ"
+   },
+   "where": {
+    "say": "אַי\u000f ֵּה ?…",
+    "read": "ayyē…? ʾ"
+   },
+   "howmuch": {
+    "say": "ֶּה כ\u000fַמ\u000f ָה ז\u000f ?",
+    "read": "kammâ ze?"
+   },
+   "water": {
+    "say": "מַיִם",
+    "read": "mayim"
+   },
+   "toilet": {
+    "say": "שירותים",
+    "read": "sherutim"
+   },
+   "dontunderstand": {
+    "say": "ִי לֹא הֵּבַנְת\u000f",
+    "read": "lō hēvantî ʾ"
+   },
+   "english": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "doctor": {
+    "say": "— †",
+    "read": "— †"
+   }
+  }
+ },
+ {
+  "code": "LG-30",
+  "name": "THAI",
+  "endonym": "ภาษาไทย",
+  "numbers_raw": "หนึ่ง  สอง  สาม  สี่  ห้า  หก  เจ็ด  แปด  เก้า  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10 สิบ  ยี่สิบ  หนึ่งร้อย  หนึ่งพัน   ·   20   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "สิบ  ยี่สิบ  หนึ่งร้อย  หนึ่งพัน",
+   "20": "",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "ใช่",
+    "read": "châi"
+   },
+   "no": {
+    "say": "ไม่ใช่",
+    "read": "mâi châi"
+   },
+   "please": {
+    "say": "โปรด",
+    "read": "pròot"
+   },
+   "thanks": {
+    "say": "ขอบคุณ",
+    "read": "khòp khun"
+   },
+   "sorry": {
+    "say": "ขอโทษ",
+    "read": "khǒo thôot"
+   },
+   "excuse": {
+    "say": "ขอโทษ",
+    "read": "khǒo thôot"
+   },
+   "help": {
+    "say": "ช่วยด้วย !",
+    "read": "chûai dûai!"
+   },
+   "emergency": {
+    "say": "ฉุกเฉิน !",
+    "read": "chùk chǒen!"
+   },
+   "where": {
+    "say": "อยู่ที่ไหน ?",
+    "read": "yòo thîi nǎi?"
+   },
+   "howmuch": {
+    "say": "เท่าไหร่ ?",
+    "read": "thâo rài?"
+   },
+   "water": {
+    "say": "น ;1า",
+    "read": "náam"
+   },
+   "toilet": {
+    "say": "ห้องน ;1า",
+    "read": "hông náam"
+   },
+   "dontunderstand": {
+    "say": "ไม่เข้าใจ",
+    "read": "mâi khâo jai"
+   },
+   "english": {
+    "say": "คุณพูดภาษาอังกฤษได้ ไหม ?",
+    "read": "khun phûut phaasăa anggrít dâi mái?"
+   },
+   "doctor": {
+    "say": "ผม ดิฉันต้องการ / หมอ .",
+    "read": "phǒm/dìchǎn t ̂ngkaan m ̌ ɔ ɔ ɔ"
+   }
+  }
+ },
+ {
+  "code": "LG-31",
+  "name": "KHMER",
+  "endonym": "ភាសា l\u001aខ្មែរ",
+  "numbers_raw": "មួយ  ពីរ  បី  បួន Äប្រាំ Äប្រាំមួយ Äប្រាំពីរ Äប្រាំបី Äប្រាំបួន  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9  ដប់ mមម្ភៃ  មួយរយ  មួយពាន់  ·   10   ·   20   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "ដប់ mមម្ភៃ  មួយរយ  មួយពាន់",
+   "10": "",
+   "20": "",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "ប្រាទ",
+    "read": "baat"
+   },
+   "no": {
+    "say": "kទ",
+    "read": "te"
+   },
+   "please": {
+    "say": "សូម",
+    "read": "som"
+   },
+   "thanks": {
+    "say": "អរគុណ",
+    "read": "orkun"
+   },
+   "sorry": {
+    "say": "សូម kទោស",
+    "read": "som toh"
+   },
+   "excuse": {
+    "say": "សូម kទោស",
+    "read": "som toh"
+   },
+   "help": {
+    "say": "ជួយ \u001a្ញុំផង !",
+    "read": "chhuoy khnyom phang!"
+   },
+   "emergency": {
+    "say": "អាសន្ន !",
+    "read": "aasan!"
+   },
+   "where": {
+    "say": "kនៅឯណា ?",
+    "read": "noev eh nah?"
+   },
+   "howmuch": {
+    "say": "m*ថ្លៃប៉ុüខ្មែន ?",
+    "read": "tlay pounman?"
+   },
+   "water": {
+    "say": "ទឹក",
+    "read": "teuk"
+   },
+   "toilet": {
+    "say": "បង្គន់",
+    "read": "bangkon"
+   },
+   "dontunderstand": {
+    "say": "\u001a្ញុំមិនយល់kទ",
+    "read": "khnyom min yol te"
+   },
+   "english": {
+    "say": "k)ីអ្នកនិយាយភាសាអង់kគថ្លៃសប្រានkទ ?",
+    "read": "ta neak niyeay pheasa angkleh ban te?"
+   },
+   "doctor": {
+    "say": "\u001a្ញុំÄ)ូវការÄគូkពទ្យ។",
+    "read": "khnyom trovkar krupet"
+   }
+  }
+ },
+ {
+  "code": "LG-32",
+  "name": "VIETNAMESE",
+  "endonym": "Tiếng Việt",
+  "numbers_raw": "1  một  ·   2  hai  ·   3  ba  ·   4  bốn  ·   5  năm  ·   6  sáu  ·   7  bảy  ·   8  tám  ·   9  chín  ·   10  mười  ·   20  hai mươi  ·   100  một trăm  ·   1000  một nghìn",
+  "numbers": {
+   "1": "một",
+   "2": "hai",
+   "3": "ba",
+   "4": "bốn",
+   "5": "năm",
+   "6": "sáu",
+   "7": "bảy",
+   "8": "tám",
+   "9": "chín",
+   "10": "mười",
+   "20": "hai mươi",
+   "100": "một trăm",
+   "1000": "một nghìn"
+  },
+  "phrases": {
+   "yes": {
+    "say": "vâng",
+    "read": ""
+   },
+   "no": {
+    "say": "không",
+    "read": ""
+   },
+   "please": {
+    "say": "làm ơn",
+    "read": ""
+   },
+   "thanks": {
+    "say": "cảm ơn",
+    "read": ""
+   },
+   "sorry": {
+    "say": "xin lỗi",
+    "read": ""
+   },
+   "excuse": {
+    "say": "xin lỗi",
+    "read": ""
+   },
+   "help": {
+    "say": "cứu tôi!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "cấp cứu!",
+    "read": ""
+   },
+   "where": {
+    "say": "ở đâu?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "bao nhiêu?",
+    "read": ""
+   },
+   "water": {
+    "say": "nước",
+    "read": ""
+   },
+   "toilet": {
+    "say": "nhà vệ sinh",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "tôi không hiểu",
+    "read": ""
+   },
+   "english": {
+    "say": "bạn có nói tiếng Anh không?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Tôi cần bác sĩ.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-33",
+  "name": "CANTONESE",
+  "endonym": "廣東話",
+  "numbers_raw": "一  二  三  四  五  六  七  八  九  十  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10   ·   20 二十  一百  一千   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "",
+   "20": "二十  一百  一千",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "係",
+    "read": "hai6"
+   },
+   "no": {
+    "say": "唔係",
+    "read": "m4 hai6"
+   },
+   "please": {
+    "say": "請",
+    "read": "cing2"
+   },
+   "thanks": {
+    "say": "多謝",
+    "read": "do1 ze6"
+   },
+   "sorry": {
+    "say": "對唔住",
+    "read": "deoi3 m4 zyu6"
+   },
+   "excuse": {
+    "say": "唔好意思",
+    "read": "m4 hou2 ji3 si1"
+   },
+   "help": {
+    "say": "救命",
+    "read": "gau3 meng6"
+   },
+   "emergency": {
+    "say": "急救",
+    "read": "gap1 gau3"
+   },
+   "where": {
+    "say": "喺邊度",
+    "read": "hai2 bin1 dou6"
+   },
+   "howmuch": {
+    "say": "幾多錢",
+    "read": "gei2 do1 cin2"
+   },
+   "water": {
+    "say": "水",
+    "read": "seoi2"
+   },
+   "toilet": {
+    "say": "洗手間",
+    "read": "sai2 sau2 gaan1"
+   },
+   "dontunderstand": {
+    "say": "唔明",
+    "read": "m4 ming4"
+   },
+   "english": {
+    "say": "你識唔識講英 文",
+    "read": "nei5 sik1 m4 sik1 gong2 jing1 man4"
+   },
+   "doctor": {
+    "say": "我需要醫生。",
+    "read": "ngo5 seoi1jiu3 ji1sang1"
+   }
+  }
+ },
+ {
+  "code": "LG-34",
+  "name": "MANDARIN (TAIWAN)",
+  "endonym": "華語",
+  "numbers_raw": "一  二  三  四  五  六  七  八  九  十  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10   ·   20 二十  一百  一千   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "",
+   "20": "二十  一百  一千",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "是的",
+    "read": "shì de"
+   },
+   "no": {
+    "say": "不是",
+    "read": "bú shì"
+   },
+   "please": {
+    "say": "請",
+    "read": "qǐng"
+   },
+   "thanks": {
+    "say": "謝謝",
+    "read": "xièxie"
+   },
+   "sorry": {
+    "say": "對不起",
+    "read": "duìbuqǐ"
+   },
+   "excuse": {
+    "say": "不好意思",
+    "read": "bù hǎo yìsi"
+   },
+   "help": {
+    "say": "救命",
+    "read": "jiù mìng"
+   },
+   "emergency": {
+    "say": "緊急",
+    "read": "jǐnjí"
+   },
+   "where": {
+    "say": "在哪裡",
+    "read": "zài nǎlǐ"
+   },
+   "howmuch": {
+    "say": "多少錢",
+    "read": "duōshao qián"
+   },
+   "water": {
+    "say": "水",
+    "read": "shuǐ"
+   },
+   "toilet": {
+    "say": "廁所",
+    "read": "cè suǒ"
+   },
+   "dontunderstand": {
+    "say": "我聽不懂",
+    "read": "wǒ tīng bù dǒng"
+   },
+   "english": {
+    "say": "你會說英文嗎",
+    "read": "nǐ huì shuō yīngwén ma"
+   },
+   "doctor": {
+    "say": "我需要醫生。",
+    "read": "wǒ xūyào yīshēng"
+   }
+  }
+ },
+ {
+  "code": "LG-35",
+  "name": "KOREAN",
+  "endonym": "한국어",
+  "numbers_raw": "하나  둘  셋  넷  다섯  여섯  일곱  여덟  아홉  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·    열  스물  백  천 10   ·   20   ·   100   ·   1000",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "20": "",
+   "100": "",
+   "1000": ""
+  },
+  "phrases": {
+   "yes": {
+    "say": "네",
+    "read": "ne"
+   },
+   "no": {
+    "say": "아니요",
+    "read": "aniyo"
+   },
+   "please": {
+    "say": "주세요",
+    "read": "juseyo"
+   },
+   "thanks": {
+    "say": "감사합니다",
+    "read": "gamsahamnida"
+   },
+   "sorry": {
+    "say": "죄송합니다",
+    "read": "joesonghamnida"
+   },
+   "excuse": {
+    "say": "실례합니다",
+    "read": "sillyehamnida"
+   },
+   "help": {
+    "say": "도와주세요 !",
+    "read": "dowajuseyo!"
+   },
+   "emergency": {
+    "say": "응급 !",
+    "read": "eunggeup!"
+   },
+   "where": {
+    "say": "어디에 있어요 ?",
+    "read": "eodie isseoyo?"
+   },
+   "howmuch": {
+    "say": "얼마예요 ?",
+    "read": "eolmayeyo?"
+   },
+   "water": {
+    "say": "물",
+    "read": "mul"
+   },
+   "toilet": {
+    "say": "화장실",
+    "read": "hwajangsil"
+   },
+   "dontunderstand": {
+    "say": "이해 못해요",
+    "read": "ihae mothaeyo"
+   },
+   "english": {
+    "say": "영어 하세요 ?",
+    "read": "yeongeo haseyo?"
+   },
+   "doctor": {
+    "say": "의사가 필요해요 .",
+    "read": "uisaga piryohaeyo"
+   }
+  }
+ },
+ {
+  "code": "LG-36",
+  "name": "TAGALOG",
+  "endonym": "Tagalog",
+  "numbers_raw": "1  isa  ·   2  dalawa  ·   3  tatlo  ·   4  apat  ·   5  lima  ·   6  anim  ·   7  pito  ·   8  walo  ·   9  siyam  ·   10  sampu  ·   20  dalawampu  ·   100  isang daan  ·   1000  isang libo",
+  "numbers": {
+   "1": "isa",
+   "2": "dalawa",
+   "3": "tatlo",
+   "4": "apat",
+   "5": "lima",
+   "6": "anim",
+   "7": "pito",
+   "8": "walo",
+   "9": "siyam",
+   "10": "sampu",
+   "20": "dalawampu",
+   "100": "isang daan",
+   "1000": "isang libo"
+  },
+  "phrases": {
+   "yes": {
+    "say": "oo",
+    "read": ""
+   },
+   "no": {
+    "say": "hindi",
+    "read": ""
+   },
+   "please": {
+    "say": "paki",
+    "read": ""
+   },
+   "thanks": {
+    "say": "salamat",
+    "read": ""
+   },
+   "sorry": {
+    "say": "pasensya na",
+    "read": ""
+   },
+   "excuse": {
+    "say": "makikiraan",
+    "read": ""
+   },
+   "help": {
+    "say": "tulong!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "emergency!",
+    "read": ""
+   },
+   "where": {
+    "say": "nasaan?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "magkano?",
+    "read": ""
+   },
+   "water": {
+    "say": "tubig",
+    "read": ""
+   },
+   "toilet": {
+    "say": "banyo",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "hindi ko maintindihan",
+    "read": ""
+   },
+   "english": {
+    "say": "marunong ka bang mag-Ingles?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Kailangan ko ng doktor.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-37",
+  "name": "SANSKRIT",
+  "endonym": "संस्कृतम्",
+  "numbers_raw": "1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8   ·   9   ·   10  एक ɟद्वि ɟत्रि  चतुर्  पञ्च  षट्  सप्त  अष्ट  नव  दश  ·   20   ·   100   ·   1000 ɫवंशɟत  शतम्  सहस्रम्",
+  "numbers": {
+   "1": "",
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "",
+   "9": "",
+   "10": "एक ɟद्वि ɟत्रि  चतुर्  पञ्च  षट्  सप्त  अष्ट  नव  दश",
+   "20": "",
+   "100": "",
+   "1000": "ɫवंशɟत  शतम्  सहस्रम्"
+  },
+  "phrases": {
+   "yes": {
+    "say": "आम्",
+    "read": "ām"
+   },
+   "no": {
+    "say": "न",
+    "read": "na"
+   },
+   "please": {
+    "say": "कृपया",
+    "read": "k payā ṛ"
+   },
+   "thanks": {
+    "say": "धन्यवादः",
+    "read": "dhanyavāda ḥ"
+   },
+   "sorry": {
+    "say": "क्षम्यताम्",
+    "read": "k amyatām ṣ"
+   },
+   "excuse": {
+    "say": "क्षम्यताम्",
+    "read": "k amyatām ṣ"
+   },
+   "help": {
+    "say": "! साहाय्यं कुरु",
+    "read": "sāhāyya kuru! ṃ"
+   },
+   "emergency": {
+    "say": "! आपत्कालः",
+    "read": "āpatkāla ! ḥ"
+   },
+   "where": {
+    "say": "? कुत्रि",
+    "read": "kutra?"
+   },
+   "howmuch": {
+    "say": "? ɟकयत् मूल्यम्",
+    "read": "kiyat mūlyam?"
+   },
+   "water": {
+    "say": "जिलम्",
+    "read": "jalam"
+   },
+   "toilet": {
+    "say": "शौचालयः",
+    "read": "śaucālaya ḥ"
+   },
+   "dontunderstand": {
+    "say": "अहं न अवगच्छा ɠम",
+    "read": "aha na avagacchāmi ṃ"
+   },
+   "english": {
+    "say": "/ भवान् भवती आङ्ग्लं व ɜक्त ? वा",
+    "read": "bhavān/bhavatī ā gla ṅ ṃ vakti vā?"
+   },
+   "doctor": {
+    "say": "। मम ɢभषजिा प्रयोजिनम्",
+    "read": "mama bhi ajā prayojanam ṣ"
+   }
+  }
+ },
+ {
+  "code": "LG-38",
+  "name": "ANCIENT GREEK",
+  "endonym": "λληνική Ἑ",
+  "numbers_raw": "1  ε ς  ·   2  δύο  ·   3  τρε ς  ·   4  τέτταρες  ·   5  πέντε  ·   6 ξ  ·   7 πτά  ·   8 ἷ ῖ  ἕ  ἑ κτώ  ·   9 ννέα  ·   10  δέκα  ·   20  ε κοσι  ·   100 κατόν  ·   1000  χίλιοι ὀ  ἐ ἴ  ἑ",
+  "numbers": {
+   "1": "ε ς",
+   "2": "δύο",
+   "3": "τρε ς",
+   "4": "τέτταρες",
+   "5": "πέντε",
+   "6": "ξ",
+   "7": "πτά",
+   "8": "ἷ ῖ  ἕ  ἑ κτώ",
+   "9": "ννέα",
+   "10": "δέκα",
+   "20": "ε κοσι",
+   "100": "κατόν",
+   "1000": "χίλιοι ὀ  ἐ ἴ  ἑ"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ναί",
+    "read": "Naí"
+   },
+   "no": {
+    "say": "Οὔ",
+    "read": "Oû"
+   },
+   "please": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "thanks": {
+    "say": "π Ἐ αινῶ",
+    "read": "Epainō"
+   },
+   "sorry": {
+    "say": "Συγγνώμην ἔχε",
+    "read": "Syngnōmēn ékhe"
+   },
+   "excuse": {
+    "say": "Συγγνωθί μοι",
+    "read": "Syngnōthí moi"
+   },
+   "help": {
+    "say": "! Ζεῦ σῶσον",
+    "read": "Zdeú sōson!"
+   },
+   "emergency": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "where": {
+    "say": "…; Ποῦ ἐστι",
+    "read": "Poû esti…?"
+   },
+   "howmuch": {
+    "say": "; Πόσον τι",
+    "read": "Póson ti?"
+   },
+   "water": {
+    "say": "Ὕδωρ",
+    "read": "hýdōr"
+   },
+   "toilet": {
+    "say": "ἀφεδρών",
+    "read": "aphedrōn"
+   },
+   "dontunderstand": {
+    "say": "Οὐ ξυνίημι",
+    "read": "Ou ksyníēmi"
+   },
+   "english": {
+    "say": "; Ἀγγλιστί λαλεῖς",
+    "read": "Anglistí laleís?"
+   },
+   "doctor": {
+    "say": ". ἰατροῦ δέομαι",
+    "read": "iatrou deomai"
+   }
+  }
+ },
+ {
+  "code": "LG-39",
+  "name": "LATIN",
+  "endonym": "Lingua Latina",
+  "numbers_raw": "1  unus  ·   2  duo  ·   3  tres  ·   4  quattuor  ·   5  quinque  ·   6  sex  ·   7  septem  ·   octo  ·   9  novem  ·   10  decem  ·   20  viginti  ·   100  centum  ·   1000  mille",
+  "numbers": {
+   "1": "unus",
+   "2": "duo",
+   "3": "tres",
+   "4": "quattuor",
+   "5": "quinque",
+   "6": "sex",
+   "7": "septem",
+   "9": "novem",
+   "10": "decem",
+   "20": "viginti",
+   "100": "centum",
+   "1000": "mille"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ita",
+    "read": ""
+   },
+   "no": {
+    "say": "Non",
+    "read": ""
+   },
+   "please": {
+    "say": "Amābō tē",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Gratias tibi ago",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Ignosce mihi!",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Me excusa",
+    "read": ""
+   },
+   "help": {
+    "say": "Adiuva!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "— †",
+    "read": ""
+   },
+   "where": {
+    "say": "Ubi est…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Quanti constat?",
+    "read": ""
+   },
+   "water": {
+    "say": "aqua",
+    "read": ""
+   },
+   "toilet": {
+    "say": "latrinae",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Non intellego",
+    "read": ""
+   },
+   "english": {
+    "say": "Loquerisne Anglicē?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Medico mihi opus est.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-40",
+  "name": "HAWAIIAN",
+  "endonym": "ʻŌlelo Hawaiʻi",
+  "numbers_raw": "1  ʻekahi  ·   2  ʻelua  ·   3  ʻekolu  ·   4  ʻehā  ·   5  ʻelima  ·   6  ʻeono  ·   7  ʻehiku  ·   8  ʻewalu  ·   9  ʻeiwa  ·   10  ʻumi  ·   20  iwakālua  ·   100  hoʻokahi haneli  ·   1000 hoʻokahi kaukani",
+  "numbers": {
+   "1": "ʻekahi",
+   "2": "ʻelua",
+   "3": "ʻekolu",
+   "4": "ʻehā",
+   "5": "ʻelima",
+   "6": "ʻeono",
+   "7": "ʻehiku",
+   "8": "ʻewalu",
+   "9": "ʻeiwa",
+   "10": "ʻumi",
+   "20": "iwakālua",
+   "100": "hoʻokahi haneli",
+   "1000": "hoʻokahi kaukani"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ʻAe",
+    "read": ""
+   },
+   "no": {
+    "say": "ʻAʻole",
+    "read": ""
+   },
+   "please": {
+    "say": "E ʻoluʻolu",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Mahalo",
+    "read": ""
+   },
+   "sorry": {
+    "say": "E kala mai iaʻu!",
+    "read": ""
+   },
+   "excuse": {
+    "say": "E kala mai iaʻu!",
+    "read": ""
+   },
+   "help": {
+    "say": "Kōkua!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Pilikia kūhewa!",
+    "read": ""
+   },
+   "where": {
+    "say": "Aia i hea…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "ʻEhia kēia?",
+    "read": ""
+   },
+   "water": {
+    "say": "wai",
+    "read": ""
+   },
+   "toilet": {
+    "say": "lua",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "ʻAʻole au maopopo",
+    "read": ""
+   },
+   "english": {
+    "say": "ʻŌlelo anei ʻoe i ka ʻōlelo Pelekāne?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Pono au i ke kauka.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-41",
+  "name": "SWAHILI",
+  "endonym": "Kiswahili",
+  "numbers_raw": "1  moja  ·   2  mbili  ·   3  tatu  ·   4  nne  ·   5  tano  ·   6  sita  ·   7  saba  ·   8  nane  ·   tisa  ·   10  kumi  ·   20  ishirini  ·   100  mia moja  ·   1000  elfu moja",
+  "numbers": {
+   "1": "moja",
+   "2": "mbili",
+   "3": "tatu",
+   "4": "nne",
+   "5": "tano",
+   "6": "sita",
+   "7": "saba",
+   "8": "nane",
+   "10": "kumi",
+   "20": "ishirini",
+   "100": "mia moja",
+   "1000": "elfu moja"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Ndiyo",
+    "read": ""
+   },
+   "no": {
+    "say": "Hapana",
+    "read": ""
+   },
+   "please": {
+    "say": "Tafadhali",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Asante",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Samahani",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Samahani",
+    "read": ""
+   },
+   "help": {
+    "say": "Msaada!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "dharura",
+    "read": ""
+   },
+   "where": {
+    "say": "Iko wapi…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Bei gani?",
+    "read": ""
+   },
+   "water": {
+    "say": "maji",
+    "read": ""
+   },
+   "toilet": {
+    "say": "choo",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Sielewi",
+    "read": ""
+   },
+   "english": {
+    "say": "Unazungumza Kiingereza?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Nahitaji daktari.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-42",
+  "name": "SHONA",
+  "endonym": "chiShona",
+  "numbers_raw": "1  Motsi  ·   2  Piri  ·   3  Tatu  ·   4  Ina  ·   5  Shanu  ·   6  Tanhatu  ·   7  Nomwe  ·   8 Sere  ·   9  Pfumbamwe  ·   10  Gumi  ·   20  Makumi maviri  ·   100  Zana  ·   1000  Chiuru chimwe",
+  "numbers": {
+   "1": "Motsi",
+   "2": "Piri",
+   "3": "Tatu",
+   "4": "Ina",
+   "5": "Shanu",
+   "6": "Tanhatu",
+   "7": "Nomwe",
+   "8": "Sere",
+   "9": "Pfumbamwe",
+   "10": "Gumi",
+   "20": "Makumi maviri",
+   "100": "Zana",
+   "1000": "Chiuru chimwe"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Hungu",
+    "read": ""
+   },
+   "no": {
+    "say": "Kwete",
+    "read": ""
+   },
+   "please": {
+    "say": "Ndapota",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Ndatenda",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Ndine hurombo",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Pamusoroi",
+    "read": ""
+   },
+   "help": {
+    "say": "Rubatsiro!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Mamiriro ezvinhu akadzama",
+    "read": ""
+   },
+   "where": {
+    "say": "Iri kupi…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Ichi imarii?",
+    "read": ""
+   },
+   "water": {
+    "say": "mvura",
+    "read": ""
+   },
+   "toilet": {
+    "say": "chimbudzi",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Handisi kunzwisisa",
+    "read": ""
+   },
+   "english": {
+    "say": "Unotaura Chirungu here?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Ndinoda chiremba.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-43",
+  "name": "TONGAN",
+  "endonym": "lea faka-Tonga",
+  "numbers_raw": "1  taha  ·   2  ua  ·   3  tolu  ·   4  fā  ·   5  nima  ·   6  ono  ·   7  fitu  ·   8  valu  ·   9  hiva  ·   10  hongofulu  ·   20  uofulu  ·   100  teau  ·   1000  taha-afe",
+  "numbers": {
+   "1": "taha",
+   "2": "ua",
+   "3": "tolu",
+   "4": "fā",
+   "5": "nima",
+   "6": "ono",
+   "7": "fitu",
+   "8": "valu",
+   "9": "hiva",
+   "10": "hongofulu",
+   "20": "uofulu",
+   "100": "teau",
+   "1000": "taha-afe"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ʻIo",
+    "read": ""
+   },
+   "no": {
+    "say": "ʻIkai",
+    "read": ""
+   },
+   "please": {
+    "say": "Kātaki",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Mālō",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Fakamolemole",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Tulou",
+    "read": ""
+   },
+   "help": {
+    "say": "Tokoni mai!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Meʻa fakatuʻupake",
+    "read": ""
+   },
+   "where": {
+    "say": "Ko fē…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "ʻOku fiha?",
+    "read": ""
+   },
+   "water": {
+    "say": "vai",
+    "read": ""
+   },
+   "toilet": {
+    "say": "falemālōlō",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "ʻIkai mahino",
+    "read": ""
+   },
+   "english": {
+    "say": "ʻOku ke lava ʻo lea faka-Pālangi?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "ʻOku ou fiemaʻu ha toketā.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-44",
+  "name": "SAMOAN",
+  "endonym": "Gagana Samoa",
+  "numbers_raw": "1  tasi  ·   2  lua  ·   3  tolu  ·   4  Fā  ·   5  lima  ·   6  ono  ·   7  fitu  ·   8  valu  ·   9  iva  ·   10  sefulu  ·   20  luasefulu  ·   100  selau  ·   1000  afe",
+  "numbers": {
+   "1": "tasi",
+   "2": "lua",
+   "3": "tolu",
+   "4": "Fā",
+   "5": "lima",
+   "6": "ono",
+   "7": "fitu",
+   "8": "valu",
+   "9": "iva",
+   "10": "sefulu",
+   "20": "luasefulu",
+   "100": "selau",
+   "1000": "afe"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ʻIoe",
+    "read": ""
+   },
+   "no": {
+    "say": "Leai",
+    "read": ""
+   },
+   "please": {
+    "say": "Faʻamolemole",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Faʻafetai",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Faʻamalie atu",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Tulou",
+    "read": ""
+   },
+   "help": {
+    "say": "Fesoasoani mai!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "Faʻalavelave faʻafuaseʻi",
+    "read": ""
+   },
+   "where": {
+    "say": "O fea le…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "E fia le tau?",
+    "read": ""
+   },
+   "water": {
+    "say": "vai",
+    "read": ""
+   },
+   "toilet": {
+    "say": "faleuila",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Ou te lē malamalama",
+    "read": ""
+   },
+   "english": {
+    "say": "E te iloa tautala faʻaIgilisi?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Ou te manaʻomia se fomaʻi.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-45",
+  "name": "MĀORI",
+  "endonym": "te reo Māori",
+  "numbers_raw": "1  tahi  ·   2  rua  ·   3  toru  ·   4  whā  ·   5  rima  ·   6  ono  ·   7  whitu  ·   8  waru  ·   9 iwa  ·   10  tekau  ·   20  rua tekau  ·   100  kotahi rau  ·   1000  kotahi mano",
+  "numbers": {
+   "1": "tahi",
+   "2": "rua",
+   "3": "toru",
+   "4": "whā",
+   "5": "rima",
+   "6": "ono",
+   "7": "whitu",
+   "8": "waru",
+   "9": "iwa",
+   "10": "tekau",
+   "20": "rua tekau",
+   "100": "kotahi rau",
+   "1000": "kotahi mano"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Āe",
+    "read": ""
+   },
+   "no": {
+    "say": "Kāo",
+    "read": ""
+   },
+   "please": {
+    "say": "Tēnā koa",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Kia ora",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Arohaina mai",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Arohaina mai",
+    "read": ""
+   },
+   "help": {
+    "say": "Āwhina!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "ohotata",
+    "read": ""
+   },
+   "where": {
+    "say": "Kei hea te…?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "He aha te utu?",
+    "read": ""
+   },
+   "water": {
+    "say": "wai",
+    "read": ""
+   },
+   "toilet": {
+    "say": "wharepaku",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Kāore au e mārama",
+    "read": ""
+   },
+   "english": {
+    "say": "E kōrero Pākehā ana koe?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "Kei te hiahia ahau ki tētahi tākuta.",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-46",
+  "name": "NAVAJO",
+  "endonym": "Diné bizaad",
+  "numbers_raw": "1  Tʼááłáʼí  ·   2  Naaki  ·   3  Tááʼ  ·   4  Dį́į́ʼ  ·   5  Ashdlaʼ  ·   6  Hastą́ą́  ·   7 Tsostsʼid  ·   8  Tseebíí  ·   9  Náhástʼéí  ·   10  Neeznáá  ·   20  naadiin  ·   100  tʼááłáhádí neeznádiin  ·   1000  tʼááłáhádí mííl",
+  "numbers": {
+   "1": "Tʼááłáʼí",
+   "2": "Naaki",
+   "3": "Tááʼ",
+   "4": "Dį́į́ʼ",
+   "5": "Ashdlaʼ",
+   "6": "Hastą́ą́",
+   "7": "Tsostsʼid",
+   "8": "Tseebíí",
+   "9": "Náhástʼéí",
+   "10": "Neeznáá",
+   "20": "naadiin",
+   "100": "tʼááłáhádí neeznádiin",
+   "1000": "tʼááłáhádí mííl"
+  },
+  "phrases": {
+   "yes": {
+    "say": "Aooʼ",
+    "read": ""
+   },
+   "no": {
+    "say": "Dooda",
+    "read": ""
+   },
+   "please": {
+    "say": "Tʼáá shoodi",
+    "read": ""
+   },
+   "thanks": {
+    "say": "Ahéheeʼ",
+    "read": ""
+   },
+   "sorry": {
+    "say": "Shoohá",
+    "read": ""
+   },
+   "excuse": {
+    "say": "Shoohá",
+    "read": ""
+   },
+   "help": {
+    "say": "Shíká anilyeedá!",
+    "read": ""
+   },
+   "emergency": {
+    "say": "— †",
+    "read": ""
+   },
+   "where": {
+    "say": "Háadish …?",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "Díkwíí bą́ą́h ’ílį́?",
+    "read": ""
+   },
+   "water": {
+    "say": "tó",
+    "read": ""
+   },
+   "toilet": {
+    "say": "Háadish yah anída’aldah góne’?",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "Doo ndiistsʼaʼ da",
+    "read": ""
+   },
+   "english": {
+    "say": "Bilagáana bizaadísh dinitsʼaʼ?",
+    "read": ""
+   },
+   "doctor": {
+    "say": "— †",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-47",
+  "name": "CENTRAL ALASKAN YUP'IK",
+  "endonym": "Yugtun",
+  "numbers_raw": "1  atauciq  ·   2  malruk  ·   3  pingayun  ·   4  cetaman  ·   5  talliman  ·   6 arvinlegen  ·   7  malrunlegen  ·   8  pingayunlegen  ·   9  qulngunritaraan  ·   10  qula  ·   20 yuinaq  ·   100  yuinaat talliman  ·   1000  ciissitsaaq",
+  "numbers": {
+   "1": "atauciq",
+   "2": "malruk",
+   "3": "pingayun",
+   "4": "cetaman",
+   "5": "talliman",
+   "6": "arvinlegen",
+   "7": "malrunlegen",
+   "8": "pingayunlegen",
+   "9": "qulngunritaraan",
+   "10": "qula",
+   "20": "yuinaq",
+   "100": "yuinaat talliman",
+   "1000": "ciissitsaaq"
+  },
+  "phrases": {
+   "yes": {
+    "say": "aaang",
+    "read": ""
+   },
+   "no": {
+    "say": "— †",
+    "read": ""
+   },
+   "please": {
+    "say": "kitaki",
+    "read": ""
+   },
+   "thanks": {
+    "say": "quyana",
+    "read": ""
+   },
+   "sorry": {
+    "say": "— †",
+    "read": ""
+   },
+   "excuse": {
+    "say": "— †",
+    "read": ""
+   },
+   "help": {
+    "say": "— †",
+    "read": ""
+   },
+   "emergency": {
+    "say": "— †",
+    "read": ""
+   },
+   "where": {
+    "say": "— †",
+    "read": ""
+   },
+   "howmuch": {
+    "say": "— †",
+    "read": ""
+   },
+   "water": {
+    "say": "meq",
+    "read": ""
+   },
+   "toilet": {
+    "say": "nuussnik †",
+    "read": ""
+   },
+   "dontunderstand": {
+    "say": "taringenritua",
+    "read": ""
+   },
+   "english": {
+    "say": "— †",
+    "read": ""
+   },
+   "doctor": {
+    "say": "— †",
+    "read": ""
+   }
+  }
+ },
+ {
+  "code": "LG-48",
+  "name": "COPTIC",
+  "endonym": "Ⲙⲛⲧⲣⲙⲛⲭⲏⲙⲉ",
+  "numbers_raw": "ⲟⲩⲁ  ⲥⲛⲁⲩ ⲟⲙⲛⲧ ⲧⲟⲟⲩ ⲟⲩ  ⲥⲟⲟⲩ ⲁ  1   ·   2   ·   3   ·   4   ·   5   ·   6   ·   7   ·   8  ϣ  ϥ  ϯ  ϣ ϣϥ ⲙⲏⲛ  ⲯⲓⲥ  ⲙⲏⲧ ⲟⲩⲧ ⲉ ⲟ   ·   9   ·   10   ·   20   ·   100   ·   1000 ϣ  ϫ  ϣ  ϣ",
+  "numbers": {
+   "2": "",
+   "3": "",
+   "4": "",
+   "5": "",
+   "6": "",
+   "7": "",
+   "8": "ϣ  ϥ  ϯ  ϣ ϣϥ ⲙⲏⲛ  ⲯⲓⲥ  ⲙⲏⲧ ⲟⲩⲧ ⲉ ⲟ",
+   "9": "",
+   "10": "",
+   "20": "",
+   "100": "",
+   "1000": "ϣ  ϫ  ϣ  ϣ"
+  },
+  "phrases": {
+   "yes": {
+    "say": "ⲁ ⲁ ϩ",
+    "read": "aha"
+   },
+   "no": {
+    "say": "ⲙⲙⲟⲛ",
+    "read": "mmon"
+   },
+   "please": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "thanks": {
+    "say": "ⲡ ⲙⲟⲧ ϣ ϩ",
+    "read": "shepehmot"
+   },
+   "sorry": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "excuse": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "help": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "emergency": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "where": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "howmuch": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "water": {
+    "say": "ⲙⲟⲟⲩ",
+    "read": "moou"
+   },
+   "toilet": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "dontunderstand": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "english": {
+    "say": "— †",
+    "read": "— †"
+   },
+   "doctor": {
+    "say": "— †",
+    "read": "— †"
+   }
+  }
+ }
+]

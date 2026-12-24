@@ -1,0 +1,306 @@
+@page NV-00 | FIND & BE FOUND | Know where you are, tell someone, and make it easy for them to reach you.
+@jp 航法
+@opt kind=opener
+@opt joke=Space is big. Your search area doesn't have to be.
+@raw <div class="opener-num">NV</div>
+Navigation and communication are the same problem seen from two ends: you need to know where you are, and someone else needs to know it too. Before phones, people did this with a needle, the sun, the stars, three fires in a triangle and a radio no bigger than a loaf of bread. All of it still works when the network doesn't.
+|# STAY OR GO?
+|h stay put if | move if
+| someone knows your route and return time | nobody will look for you
+| you are injured, or it's dark, or the weather is bad | shelter, water or safety is out of reach here
+| you are near a vehicle, aircraft or trail | you know exactly where help is and can reach it in daylight
+|# BEING FOUND: ORDER OF EFFORT
+|h tool | range | page
+| phone: SOS, SMS, satellite SOS | network / satellite | NV-05
+| PLB · satellite messenger (406 MHz) | worldwide | NV-05
+| radio (FRS, CB, marine, ham) | 1–50 km+ | NV-08 · 09
+| mirror, fire, smoke, strobe | 10–50 km line of sight | NV-05
+| ground symbols, body signals | aircraft overhead | NV-05 · 06
+| whistle, voice | 1 km · 100 m | NV-05
+|# GETTING THERE
+| compass + map | NV-01 · 02 | sun, stars, watch | NV-03 · 04
+~ Sources: US Army FM 21-76 and ATP 3-50.21; ICAO Annex 12 (ground-to-air signals); FCC Parts 95 & 97 (radio services); ITU; NOAA.
+~ Leave a plan with someone: route, people, kit, tent colour, and the time to call for help if you aren't back. Most searches start late because nobody knew where to look.
+@see NV-01, NV-05, NV-08
+
+@page NV-01 | COMPASS WORK | Map to ground, ground to map. Then trust the needle.
+@jp 方位
+@opt index=compass;bearing;declination;back bearing;orienteering;baseplate compass
+@fig compass
+@see NV-02, NV-03
+
+@page NV-02 | MAP, DECLINATION & PACE | The map is true north. The needle is not.
+@opt index=declination;map reading;pace count;grid reference;UTM
+@fig declination
+|# DECLINATION: THE RULE
+| map → compass (magnetic) | **east** declination: subtract · **west** declination: add
+| compass → map (true) | **east**: add · **west**: subtract
+| memory hook | “East is least, West is best” (for true → magnetic)
+~ Declination changes yearly; take it from the map date + annual change, or from NOAA/BGS at home before you go.
+|# PACE COUNT
+| 100 m on flat ground | ≈ 60–70 double paces (count right foot only)
+| uphill / brush / night | add 10–30 %
+| keep count | tie a knot or move a pebble every 100 m
+|# MAP SCALES
+|h scale | 1 cm on the map = | 1 km on the map =
+| 1 : 25 000 | 250 m | 4 cm
+| 1 : 50 000 | 500 m | 2 cm
+| 1 : 100 000 | 1 km | 1 cm
+| 1 : 250 000 | 2.5 km | 4 mm
+| 1 : 24 000 (USGS) | 240 m · 1 in = 2 000 ft | 4.2 cm
+|# GRID REFERENCES
+| 4 figures | 1 km square
+| 6 figures | 100 m
+| 8 figures | 10 m
+| 10 figures | 1 m
+~ Eastings first, then northings: "along the corridor, then up the stairs". The cover ruler is true at 1 : 1.
+@see NV-01, NV-03
+
+@page NV-03 | NAVIGATION WITHOUT A COMPASS | Sun, stars, watch. All give true north.
+@opt index=navigation;Polaris;North Star;Southern Cross;watch method;shadow stick
+@fig nocompass
+1. **Shadow stick:** stick upright, mark shadow tip, wait 15 min, mark again. First mark → second = **west → east**. Works anywhere, any time with sun.
+2. **Watch (N. hemisphere):** hour hand at the sun; south is halfway between hour hand and 12 (1 in summer time). **S. hemisphere:** 12 at the sun; north is halfway to the hour hand.
+3. **Polaris:** follow the two pointer stars of the Big Dipper ≈ 5× their gap. Polaris is within 1° of true north; its height above the horizon = your latitude.
+4. **Southern Cross:** extend the long axis 4.5× its length; drop straight down: south.
+5. **Rivers** run downhill to people. **Moss** is not a compass.
+|# HOLDING A LINE (ORIENTEERING TECHNIQUE)
+| aiming off | aim deliberately to one side of a point on a line feature (river, road); when you hit it you know which way to turn
+| handrail | follow a long feature (stream, ridge, fence) that runs your way
+| catching feature | a feature across your route beyond the target: reach it and you've overshot
+| attack point | an easy-to-find feature near the target; navigate carefully only for the last stretch
+@see NV-04, NV-01
+
+@page NV-04 | SUN, MOON & STARS | The sky is a clock and a compass. Read both.
+@opt index=sunrise azimuth;sun direction;moon phase;Polaris;latitude;Orion;Southern Cross;twilight;star navigation
+|# WHERE THE SUN RISES (° from true north · sets at 360° minus this)
+|. num
+|h latitude | June solstice | equinox | December solstice
+| 0° | >67 | >90 | >113
+| 20° | >65 | >90 | >115
+| 30° | >63 | >90 | >117
+| 40° | >59 | >90 | >121
+| 50° | >52 | >90 | >128
+| 60° | >37 | >90 | >143
+~ Same for N and S latitudes (geometric, ±1–2° for refraction and terrain). At the equinoxes (≈ 20 Mar, 22 Sep) the sun rises due east and sets due west everywhere.
+|# NOON AND THE SHADOW
+| local noon | the shortest shadow of the day points to true north (N. hemisphere, above 23.4° N) or south (S. hemisphere)
+| latitude by noon sun | latitude = 90° − sun's altitude at noon ± declination (+ summer, − winter; 0 at equinox)
+| hand measure | arm out: little finger ≈ 1°, three fingers ≈ 5°, fist ≈ 10°, spread hand ≈ 20°
+|# MOON
+| crescent | join the two horns, extend the line to the horizon: roughly south (N. hemisphere) or north (S. hemisphere)
+| lit side | faces the sun: lit on the right in the evening = waxing (N. hemisphere)
+| rises | full moon rises at sunset, opposite the sun; each night ≈ 50 min later
+|# STARS
+| Polaris | altitude above the horizon = your latitude (N. hemisphere); within 1° of true north
+| Orion's belt | Mintaka, the leading star, rises due east and sets due west, anywhere on Earth
+| Southern Cross | long axis × 4.5 toward the pointers' side; drop to the horizon = south
+|# TWILIGHT
+|h | sun below horizon | you can
+| civil | 0–6° | work without a light
+| nautical | 6–12° | see the horizon; brightest stars
+| astronomical | 12–18° | darkness for most purposes
+~ Civil twilight lasts ≈ 30 min at mid-latitudes; longer toward the poles.
+@see NV-03, NV-01, CV-12
+
+@page NV-05 | SIGNALS & RESCUE | Be findable. Everything else is commentary.
+@jp 救難信号
+@opt index=signal;whistle;mirror;ground-to-air;distress;SOS
+@fig groundsignals
+1. **Threes = distress**: 3 whistle blasts, 3 fires in a triangle, 3 flashes, then pause and repeat.
+2. **Whistle** carries farther than a shout and doesn't tire.
+3. **Mirror:** stretch your arm, make a V with two fingers on the target, flash through the V. Visible 10+ km in sun.
+4. **Ground symbols ≥ 3 m**, contrasting (dark on snow, rocks on sand, trenches with shadows).
+5. **Smoke:** white (green leaves) on dark ground, black (rubber, oil) on snow.
+6. **Aircraft acknowledge** by rocking wings (day) or flashing green lights.
+~ Body signal to aircraft: **both arms up in a Y = Yes, need help**. One arm up, one down = No, don't need help.
+|# SIGNALS & RANGE (clear day, flat ground)†
+| whistle | ≈ 1 km | voice | ≈ 100 m
+| signal mirror | 10–30 km in sun | strobe at night | 5–15 km
+| smoke by day | 10+ km | fire at night | 10+ km
+## DISTRESS BEACONS
+> **PLB / EPIRB (406 MHz, Cospas-Sarsat):** register it to you; in distress, extend the aerial vertical, clear sky, keep it on (≥ 24 h). **Satellite messengers** and phone satellite SOS: two-way text, tell them what you need. Once activated, stay put.
+@see NV-06, NV-07, EM-01
+
+@page NV-06 | BODY & PANEL SIGNALS | Aircraft can't hear you. Make your body say it.
+@opt index=body signals;aircraft signals;panel signals;ground to air;rescue helicopter
+@fig groundsignals_fm
+1. **Stand in the open**, facing the aircraft, with contrasting clothing. Make big, slow, deliberate movements.
+2. **Pilot acknowledges:** rocks wings (day); flashes green lights (night). Not understood: circles or flashes red.
+3. **Helicopter landing:** clear a 30 × 30 m flat area of loose objects; stand at the upwind edge with your back to the wind, arms out toward the landing spot. Approach only when the crew signals, from the front, in sight of the pilot, crouched; never toward the tail rotor or uphill side.
+4. **Hoist:** let the cable or basket touch the ground first (static discharge); never tie it to anything.
+|# AT NIGHT
+| strobe or torch | flash in threes, pause, repeat; SOS ··· — — — ···
+| glow stick | tie to 1 m of cord and swing in a circle: a large, moving ring is easy to see
+| fire | three fires in a triangle, 30 m apart; keep green fuel ready for smoke at dawn
+| vehicle | headlights and hazard lights in threes; horn in threes
+~ Figures: US Army FM 21-76 (public domain). Ground-to-air symbols: NV-05.
+@see NV-05, NV-07
+
+@page NV-07 | NATO · MORSE · MAYDAY | Spell it so a stranger on a bad line gets it right.
+@opt index=NATO alphabet;phonetic alphabet;Morse code;Mayday;Pan-pan;VHF channel 16
+@opt kind=nato
+@see NV-08, NV-05, EM-01
+
+@page NV-08 | RADIO SERVICES | Who can talk on what, how far, and who will be listening.
+@opt index=radio;FRS;GMRS;MURS;CB;marine VHF;ham radio;amateur radio;NOAA weather radio;PLB;channels;frequencies
+|# SERVICES (USA; similar bands elsewhere differ: check locally)
+|h service | frequencies | power · licence | range
+| FRS | 462/467 MHz, 22 ch | 2 W (ch 8–14: 0.5 W) · none | 1–3 km
+| GMRS | FRS 22 + 8 repeater pairs | 50 W · licence, no exam, covers family | 2–8 km; repeaters 30+
+| MURS | 151.820, 151.880, 151.940, 154.570, 154.600 MHz | 2 W · none | 2–5 km
+| CB | 26.965–27.405 MHz, 40 ch | 4 W AM, 12 W SSB · none | 2–30 km; skip far
+| marine VHF | 156–162 MHz | 25 W · boats; licence abroad | 10–30 km to coast
+| amateur (ham) | HF to microwave, NV-09 | up to 1.5 kW · exam | across town to around the world
+| PMR446 (EU) | 446.0–446.2 MHz, 16 ch | 0.5 W · none | 1–3 km
+|# EMERGENCY CHANNELS WORTH SCANNING
+|. num
+| CB ch 9 | >27.065 MHz | emergency (ch 19: truckers, road news)
+| marine ch 16 | >156.800 MHz | distress, safety, calling
+| aviation | >121.500 MHz | emergency, monitored by aircraft
+| FRS/GMRS ch 1 & 20 | >462.5625 / 462.6750 | informal calling / emergency
+| ham 2 m · 70 cm | >146.520 · 446.000 | US national simplex calling
+|# NOAA WEATHER RADIO (USA, CANADA)
+|. num
+| >162.400 | >162.425 | >162.450 | >162.475 | >162.500 | >162.525 | >162.550 MHz
+~ Range ≈ 60 km; "SAME" receivers wake for alerts in your county only.
+## RANGE IS LINE OF SIGHT (VHF/UHF)
+> Horizon km ≈ 3.57 × √(antenna height m); add both ends. Handhelds at head height: ≈ 5 km over flat ground; from a hill, 30+. Height beats power.
+~ In a real emergency, any station may transmit on any frequency to save life (ITU Radio Regulations; FCC 97.403).
+@see NV-09, NV-07, CR-12
+
+@page NV-09 | RADIO PROCEDURE & HAM BANDS | Listen first. Say who you are. Keep it short.
+@opt index=amateur radio bands;Q codes;prowords;RST;antenna length;dipole;propagation;WWV;time signals;shortwave
+|# PROWORDS
+| over | your turn | out | finished; no reply expected (never "over and out")
+| roger | received | wilco | will comply
+| say again | repeat (never "repeat") | I spell | phonetic spelling follows (NV-07)
+| affirm · negative | yes · no | break | pause in a long message
+|# Q-CODES (also spoken on voice)
+| QTH | location | QSL | received; confirm | QRZ? | who is calling me?
+| QRM · QRN | interference · static | QSY | change frequency | QRT | stop sending
+| QRV | I am ready | QRX | wait | QRP · QRO | low · high power
+|# US AMATEUR BANDS (selected)
+|. num
+|h band | MHz | best for
+| 80 m | >3.5–4.0 | night, regional (NVIS 0–500 km)
+| 40 m | >7.0–7.3 | day regional, night long distance
+| 20 m | >14.0–14.35 | daytime worldwide
+| 15 m · 10 m | >21.0–21.45 · 28.0–29.7 | worldwide when the sun is active
+| 6 m | >50–54 | "magic band": sporadic openings
+| 2 m | >144–148 | local FM, repeaters
+| 70 cm | >420–450 | local FM, repeaters
+~ Licence needed to transmit (US Technician: 35-question exam). Receiving is legal almost everywhere.
+|# ANTENNAS
+| quarter-wave whip | length m = 71.3 ÷ MHz (146 MHz → 49 cm)
+| half-wave dipole | total length m ≈ 143 ÷ MHz, trim to tune; feed in the centre (7.1 MHz → 20.1 m)
+| height | HF dipole ≥ ¼ λ up for distance; low (0.1–0.2 λ) for nearby (NVIS)
+|# TIME & FREQUENCY STATIONS
+| WWV (USA) | 2.5 · 5 · 10 · 15 · 20 MHz | WWVH (Hawaii) | 2.5 · 5 · 10 · 15 MHz
+| CHU (Canada) | 3.330 · 7.850 · 14.670 MHz | DCF77 · MSF · WWVB | 77.5 · 60 · 60 kHz (radio clocks)
+@see NV-08, NV-07, MA-14
+
+@page NV-10 | SHIPS: FLAGS, LIGHTS & SOUNDS | The sea's own language, mostly about not hitting each other.
+@jp 海
+@opt index=signal flags;International Code of Signals;navigation lights;sound signals;IALA buoyage;day shapes;distress signals at sea;COLREGs
+|# SINGLE-LETTER FLAGS · ALSO SENT IN MORSE
+|h | means | | means
+| **A** | diver down: keep clear, slow | **N** | no
+| **B** | dangerous cargo | **O** | man overboard
+| **C** | yes | **P** | about to sail · nets fouled
+| **D** | keep clear: hard to manoeuvre | **Q** | healthy; request pratique
+| **E** | altering to starboard | **R** | (no single meaning)
+| **F** | disabled; talk to me | **S** | engines going astern
+| **G** | need a pilot · hauling nets | **T** | keep clear: pair trawling
+| **H** | pilot on board | **U** | {r:you are running into danger}
+| **I** | altering to port | **V** | {r:I require assistance}
+| **J** | fire, dangerous cargo: keep clear | **W** | {r:I require medical assistance}
+| **K** | I wish to communicate | **X** | stop; watch my signals
+| **L** | stop your vessel instantly | **Y** | I am dragging my anchor
+| **M** | I am stopped | **Z** | need a tug · shooting nets
+~ **NC** = in distress, need help now · **AC** = abandoning ship · a flag above or below a ball = distress.
+|# LIGHTS AT NIGHT (COLREGS)
+| **Red** = its port (left) side, **green** = starboard: "red to red, pass safe" · **red + green** = bow-on, coming at you · **white over white** = power vessel ≥ 50 m · **white, low** = stern or small boat at anchor · **red over white** = fishing ("red over white, fishing at night") · **green over white** = trawling · **red over red** = not under command · **red-white-red** = restricted manoeuvre
+|# SOUND (▪ 1 s, ▬ 4–6 s) · DAY SHAPES
+| ▪ altering to starboard · ▪▪ to port · ▪▪▪ engines astern · **▪▪▪▪▪ I doubt your intentions** · fog: ▬ every ≤ 2 min = power vessel under way · ▬▪▪ = sail, fishing, towing, restricted · rapid bell 5 s each minute = at anchor
+| **Day shapes:** ● ball = anchored · ●●● = aground · ◆ = tow > 200 m · ▼ cone point down = motor-sailing · ●◆● = restricted manoeuvrability
+|# BUOYS · IALA, ENTERING HARBOUR FROM SEA
+| **Region A** (Europe, Africa, most of Asia, Oceania): red can to port (left), green cone to starboard. **Region B** (Americas, Japan, Korea, Philippines): reversed, "red right returning". **Both:** cardinal marks (black/yellow), pass on the named side, top marks ▲▲ N · ▼▼ S · ▲▼ E · ▼▲ W · isolated danger: black, red band, two black balls · safe water: red/white vertical stripes, red ball.
+~ ICS (NGA Pub. 102); COLREGs (IMO 1972, amended); IALA buoyage.
+@see NV-05, NV-07, NV-08
+
+@page NV-11 | NAVIGATION STARS | Twenty-one bright stars: where they sit and when they are up.
+@jp 星
+@opt index=stars;navigational stars;constellations;declination;Sirius;Vega;Polaris;Southern Cross;seasonal sky;planets
+|# THE BRIGHTEST STARS (J2000)
+|h star | mag | dec | RA | find it
+| Sirius | −1.46 | −16.7° | 6:45 | Orion's belt, down-left
+| Canopus | −0.74 | −52.7° | 6:24 | Carina, far south
+| α Centauri | −0.27 | −60.8° | 14:40 | outer Cross pointer
+| Arcturus | −0.05 | +19.2° | 14:16 | arc from Dipper handle
+| Vega | 0.03 | +38.8° | 18:37 | Lyra; Summer Triangle
+| Capella | 0.08 | +46.0° | 5:17 | Auriga; winter, high N
+| Rigel | 0.13 | −8.2° | 5:15 | Orion's blue foot
+| Procyon | 0.34 | +5.2° | 7:39 | Winter Triangle
+| Achernar | 0.46 | −57.2° | 1:38 | end of Eridanus
+| Betelgeuse | 0.5 v | +7.4° | 5:55 | Orion's red shoulder
+| Hadar | 0.61 | −60.4° | 14:04 | inner Cross pointer
+| Altair | 0.76 | +8.9° | 19:51 | Aquila; Summer Triangle
+| Acrux | 0.76 | −63.1° | 12:27 | foot of the Southern Cross
+| Aldebaran | 0.86 | +16.5° | 4:36 | Taurus; belt, up-right
+| Antares | 0.96 | −26.4° | 16:29 | red heart of Scorpius
+| Spica | 0.97 | −11.2° | 13:25 | Virgo; on from Arcturus
+| Pollux | 1.14 | +28.0° | 7:45 | Gemini, with Castor
+| Fomalhaut | 1.16 | −29.6° | 22:58 | lonely autumn star
+| Deneb | 1.25 | +45.3° | 20:41 | Cygnus; Summer Triangle
+| Regulus | 1.40 | +12.0° | 10:08 | Leo's sickle
+| Polaris | 1.98 | +89.3° | 2:32 | altitude = latitude
+| **Dec = the latitude it passes over**; only dec 0° rises due E, sets due W. **Never sets** if dec > 90° − your latitude. **Rises 4 min earlier nightly** (2 h a month); due S or N when local sidereal time = RA.
+|# EVENING SKY (≈ 21:00) BY MONTH
+|h | northern hemisphere | southern hemisphere
+| Jan–Feb | Orion, Taurus, Gemini | Orion upside down, Canopus
+| Mar–Apr | Leo; Big Dipper high | Southern Cross rising
+| May–Jun | Arcturus, Virgo | **Southern Cross highest**
+| Jul–Aug | Summer Triangle, Scorpius | Scorpius overhead, Milky Way
+| Sep–Oct | Pegasus, Cassiopeia | Fomalhaut, Achernar
+| Nov–Dec | Andromeda, Pleiades | Pleiades, Orion rising
+[]
+> **Planets** don't twinkle; they wander the sun's path. Venus brightest, at dawn or dusk; Jupiter white; Mars red; Saturn yellow.
+~ Yale Bright Star Catalogue / Hipparcos (J2000.0, rounded; RA in h:m); *Nautical Almanac* star list; H. A. Rey, *The Stars*.
+@see NV-03, NV-04, NV-12
+
+@page NV-12 | MOON CALENDAR & DAYLIGHT | Full moons to 2040 and day length by latitude. Computed, not guessed.
+@jp 月暦
+@opt index=full moon dates;moon calendar;blue moon;day length;daylight hours;eclipses;sunrise sunset;solstice;equinox
+|# FULL MOON · DAY OF THE MONTH (UTC) · 2027–2040
+|h year | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec
+| 2027 | 22 | 20 | 22 | 20 | 20 | 19 | 18 | 17 | 15 | 15 | 14 | 13
+| 2028 | 12 | 10 | 11 | 9 | 8 | 7 | 6 | 5 | 3 | 3 | 2 | 2 **31**
+| 2029 | 30 | 28 | 30 | 28 | 27 | 26 | 25 | 24 | 22 | 22 | 21 | 20
+| 2030 | 19 | 18 | 19 | 18 | 17 | 15 | 15 | 13 | 11 | 11 | 10 | 9
+| 2031 | 8 | 7 | 9 | 7 | 7 | 5 | 4 | 3 | 1 **30** | 30 | 28 | 28
+| 2032 | 27 | 26 | 27 | 25 | 25 | 23 | 22 | 21 | 19 | 18 | 17 | 16
+| 2033 | 15 | 14 | 16 | 14 | 14 | 12 | 12 | 10 | 9 | 8 | 6 | 6
+| 2034 | 4 | 3 | 5 | 3 | 3 | 2 | 1 **31** | 29 | 28 | 27 | 25 | 25
+| 2035 | 23 | 22 | 23 | 22 | 22 | 20 | 20 | 19 | 17 | 17 | 15 | 15
+| 2036 | 13 | 11 | 12 | 10 | 10 | 8 | 8 | 7 | 5 | 5 | 4 | 3
+| 2037 | 2 **31** |  | 2 **31** | 29 | 29 | 27 | 27 | 25 | 24 | 24 | 22 | 22
+| 2038 | 21 | 19 | 21 | 19 | 18 | 17 | 16 | 14 | 13 | 13 | 11 | 11
+| 2039 | 10 | 9 | 10 | 9 | 8 | 6 | 6 | 4 | 2 | 2 **31** | 30 | 30
+| 2040 | 29 | 28 | 28 | 27 | 26 | 24 | 24 | 22 | 20 | 20 | 18 | 18
+~ UTC: Asia may see it a day later, the Americas the evening before. **Bold** = blue moon. Moonrise ≈ 50 min later nightly.
+|# DAY LENGTH ON THE 21st (h:min) · NORTH
+|. dl
+|h lat N | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec
+| 10° | 11:38 | 11:52 | 12:07 | 12:24 | 12:37 | 12:43 | 12:37 | 12:24 | 12:08 | 11:52 | 11:38 | 11:33
+| 20° | 11:07 | 11:36 | 12:08 | 12:42 | 13:09 | 13:21 | 13:10 | 12:43 | 12:09 | 11:36 | 11:07 | 10:55
+| 30° | 10:32 | 11:19 | 12:09 | 13:04 | 13:46 | 14:05 | 13:48 | 13:05 | 12:11 | 11:18 | 10:32 | 10:13
+| 40° | 9:48 | 10:57 | 12:10 | 13:30 | 14:34 | 15:01 | 14:36 | 13:32 | 12:13 | 10:56 | 9:48 | 9:20
+| 50° | 8:48 | 10:28 | 12:13 | 14:07 | 15:40 | 16:22 | 15:43 | 14:09 | 12:17 | 10:27 | 8:48 | 8:04
+| 60° | 7:08 | 9:44 | 12:17 | 15:05 | 17:35 | 18:52 | 17:41 | 15:09 | 12:23 | 9:41 | 7:07 | 5:52
+| 70° | 2:28 | 8:17 | 12:25 | 17:07 | 24:00 | 24:00 | 24:00 | 17:13 | 12:34 | 8:12 | 2:25 | 0:00
+~ Equator ≈ 12:07 all year. South: read six months on (Jan S = Jul N). Civil twilight adds ≈ 25–30 min each end at 40–50°.
+|# TOTAL SOLAR ECLIPSES (PATH OF TOTALITY)
+| 2027 Aug 2 Spain, N Africa, **Luxor 6 min 23 s**, Arabia · 2028 Jul 22 Australia, NZ · 2030 Nov 25 southern Africa, Australia · 2033 Mar 30 Alaska · 2034 Mar 20 Africa, Middle East, Asia · 2035 Sep 2 China, Korea, Japan · 2037 Jul 13 and 2038 Dec 26 Australia, NZ. Look only through ISO 12312-2 glasses or a pinhole.
+~ Sources: computed with PyEphem (VSOP87 / ELP2000) for this book, ±1 min; eclipse paths NASA GSFC (F. Espenak).
+@see NV-04, NV-11, SV-15

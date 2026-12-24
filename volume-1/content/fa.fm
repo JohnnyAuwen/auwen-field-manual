@@ -1,0 +1,230 @@
+@page FA-00 | FIREARMS | Reference, not instruction: what the markings mean, what fits what, and what never does.
+@jp 銃器
+@opt kind=opener
+@opt joke=The answer is 42. The question is never "will this round fit?"
+@raw <div class="opener-num">FA</div>
+After a collapse there are guns in barns, closets and wrecked patrol cars, and boxes of ammunition with half-legible labels. Most firearm accidents come from three mistakes: treating a gun as unloaded, firing the wrong cartridge, and not knowing what is behind the target. These pages are tables for identifying ammunition and handling it safely. They contain no instructions for building, converting or modifying weapons, and none are needed.
+## THE FOUR RULES
+> **1** Treat every gun as loaded. **2** Never let the muzzle cover anything you are not willing to destroy. **3** Finger off the trigger until the sights are on the target and you have decided to fire. **4** Be sure of your target and what is beyond it: bullets go through walls, people and tents, and travel kilometres (FA-08).
+|# CONTENTS
+| FA-01 | cartridge anatomy, case heads, shotshell | FA-05 | shotgun gauges, shot, chokes
+| FA-02 | bullets, primers, headstamps, game | FA-06 | {r:what never goes in what}
+| FA-03 | rifle cartridges | FA-07 | handling, malfunctions, storage
+| FA-04 | pistol & revolver cartridges | FA-08 | ballistics, MOA, mils, range
+~ Sources: SAAMI Z299 cartridge and chamber standards and SAAMI safety bulletins; CIP tables; NSSF/NRA safety rules; NIOSH (noise, lead). Velocities are typical factory figures and vary by barrel and load: marked †. Laws on owning, carrying and transporting firearms differ hugely between and within countries; know yours.
+~ Gun law changes at every border, state line and sometimes city limit. Carrying across one unchecked is the classic way travellers get arrested.
+@see FA-06, FA-07, EM-07
+
+@page FA-01 | CARTRIDGE ANATOMY | Read the headstamp, then the barrel. They must agree.
+@opt index=cartridge;headstamp;primer;rimfire;centrefire;case head;shotshell;bullet types;caliber names
+@fig cartridge
+|# READING A NAME
+| .308 Win · 7.62×51 | one cartridge: inch name (calibre + maker, Winchester) and metric name (bullet Ø × case length, mm)
+| .30-06 · .30-30 | .30 calibre, adopted 19**06** · .30 calibre with 30 grains of black powder
+| 9×19 · Luger · Para | one cartridge, three names. {r:"9 mm" alone is not enough} (FA-06). +P = higher pressure
+@see FA-02, FA-03, FA-05
+
+@page FA-02 | BULLETS, PRIMERS & HEADSTAMPS | What the box doesn't say, the cartridge base usually does.
+@opt index=bullet types;FMJ;hollow point;primer;Berdan;Boxer;corrosive primer;headstamp;NATO mark;steel case;reloading
+|# BULLET TYPES
+| FMJ | full metal jacket: penetrates, does not expand; military, target
+| JHP · SP | hollow point · soft point: expands; hunting, defence
+| HPBT · OTM | match bullets; not designed to expand
+| LRN · WC | lead round nose · wadcutter (flat, punches clean holes in paper)
+| slug | single heavy shotgun projectile (Foster, sabot)
+|# PRIMERS
+| Boxer | one central flash hole; decapped and reloaded easily; most Western commercial ammunition
+| Berdan | two or three small flash holes, anvil in the case; common in surplus and steel-cased ammunition; hard to reload
+| corrosive | older military (often pre-1960s, Eastern-bloc surplus): salts that rust the bore. Clean the same day with hot water or water-based cleaner, then oil
+| sizes | small/large pistol, small/large rifle, magnum versions, 209 (shotshell). Not interchangeable
+|# READING THE HEAD
+| headstamp | maker and calibre (e.g. "WIN 308 WIN"), or maker code + year on military ammunition ("LC 18" = Lake City, 2018)
+| ⊕ cross in a circle | made to NATO specification (5.56, 7.62, 9 mm, .50)
+| red or purple ring at the primer or case mouth | sealant on military ammunition (colour codes vary by country)
+| bullet-tip colour | military type marking (tracer, armour-piercing, incendiary) varies by country: treat any painted tip as special-purpose
+|# CASE MATERIALS
+| brass | standard; reloadable | steel, aluminium | cheap; single use; never reload
+|# GAME, ROUGHLY†
+| rabbit, squirrel, birds on the ground | .22 LR, .17 HMR | deer, pig | .243–.308 · 6.5 CM · .30-30
+| fox, coyote | .223, .22 WMR | elk, moose, bear | .30-06, .300 WM, .45-70, 12 ga slug
+@see FA-01, FA-03, FA-06
+
+@page FA-03 | RIFLE CARTRIDGES | Same bullet diameter does not mean the same cartridge.
+@opt index=rifle cartridges;.22 LR;.223;5.56;.308;7.62x39;.30-06;6.5 Creedmoor;.30-30;7.62x54R;.303;.50 BMG;.300 Blackout;bullet diameter
+|# COMMON RIFLE CARTRIDGES (SAAMI/CIP bullet Ø; typical load†)
+|. num
+|h cartridge | bullet Ø mm (in) | gr | m/s† | note
+| .22 LR | >5.7 (.223) | >40 | >370 | rimfire · small game
+| .22 WMR | >5.7 (.224) | >40 | >580 | rimfire · {r:not .22 LR}
+| .17 HMR | >4.4 (.172) | >17 | >775 | rimfire · varmint
+| .223 Rem · 5.56×45 | >5.7 (.224) | >55 | >975 | AR-15/M16 · FA-06
+| .300 AAC Blackout | >7.8 (.308) | >125 | >655 | {r:fits 5.56 rifles: never}
+| 5.45×39 | >5.6 (.221) | >53 | >880 | AK-74
+| 7.62×39 | >7.9 (.311) | >123 | >715 | AK, SKS
+| .243 Win | >6.2 (.243) | >100 | >900 | deer, varmint
+| 6.5 Creedmoor | >6.7 (.264) | >140 | >825 | target, deer
+| .270 Win | >7.0 (.277) | >130 | >930 | deer, sheep
+| .30-30 Win | >7.8 (.308) | >150 | >730 | rimmed · lever actions
+| .308 Win · 7.62×51 | >7.8 (.308) | >150 | >860 | hunting, NATO MG
+| .30-06 Spfld | >7.8 (.308) | >165 | >855 | hunting, older military
+| .300 Win Mag | >7.8 (.308) | >180 | >900 | belted · elk, long range
+| 7.62×54R | >7.9 (.311) | >150 | >850 | rimmed · Mosin, PKM, SVD
+| .303 British | >7.9 (.311) | >174 | >745 | rimmed · Lee-Enfield
+| 8×57 IS (8 mm Mauser) | >8.2 (.323) | >196 | >760 | {r:not 8×57 J (.318)}
+| 6.5×55 Swedish | >6.7 (.264) | >140 | >790 | Swedish Mauser, moose
+| 7×57 Mauser | >7.2 (.284) | >140 | >810 | classic hunting
+| 7.5×55 Swiss | >7.8 (.308) | >174 | >780 | K31 rifle
+| .45-70 Gov | >11.6 (.458) | >405 | >405 | rimmed · lever, big game
+| .338 Lapua Mag | >8.6 (.338) | >250 | >900 | long-range sniper
+| .50 BMG (12.7×99) | >13.0 (.510) | >660 | >890 | heavy MG, anti-materiel
+| 12.7×108 | >13.0 (.511) | >745 | >820 | DShK, NSV · {r:not .50 BMG}
+~ 1 grain = 64.8 mg (7 000 gr = 1 lb). Military surplus is often corrosive-primed (Berdan, steel case): clean the bore with water-based cleaner the same day. Calibre families: .22 (5.56–5.7 mm), .30 (7.62–7.9 mm), .338, .45, .50.
+@see FA-04, FA-06, FA-08
+
+@page FA-04 | PISTOL & REVOLVER CARTRIDGES | Four different "nine millimetres." Only one is 9×19.
+@opt index=pistol cartridges;9mm;9x19;.380 ACP;9x18 Makarov;.38 Special;.357 Magnum;.40 S&W;10mm;.45 ACP;.44 Magnum;revolver;7.62x25;5.7x28
+|# COMMON HANDGUN CARTRIDGES (bullet Ø; typical load†; 1 grain = 0.0648 g)
+|. num
+|h cartridge | bullet Ø mm (in) | gr | m/s† | note
+| .22 LR | >5.7 (.223) | >40 | >330 | rimfire
+| .25 ACP · 6.35 mm | >6.4 (.251) | >50 | >230 | semi-rimmed · pocket
+| .32 ACP · 7.65 mm | >7.9 (.312) | >71 | >275 | semi-rimmed
+| .380 ACP · 9×17 | >9.0 (.355) | >95 | >290 | {r:not 9×19}
+| 9×18 Makarov | >9.2 (.363) | >95 | >300 | {r:not 9×19, not .380}
+| 9×19 Luger, Para | >9.0 (.355) | >115 | >350 | most common
+| .357 SIG | >9.0 (.355) | >125 | >415 | bottlenecked
+| .38 Special | >9.1 (.357) | >158 | >245 | rimmed · revolver
+| .357 Magnum | >9.1 (.357) | >158 | >380 | fires .38 Spl
+| 7.62×25 Tokarev | >7.8 (.308) | >85 | >490 | TT-33, CZ 52
+| 5.7×28 | >5.7 (.224) | >40 | >500 | FN Five-seveN, P90
+| .40 S&W | >10.2 (.400) | >180 | >300 | rimless
+| 10 mm Auto | >10.2 (.400) | >180 | >360 | {r:longer and hotter than .40}
+| .45 ACP | >11.5 (.452) | >230 | >255 | rimless · M1911
+| .44 Special | >10.9 (.429) | >246 | >230 | rimmed
+| .44 Magnum | >10.9 (.429) | >240 | >410 | fires .44 Spl
+| 9×21 IMI | >9.0 (.355) | >123 | >350 | where 9×19 was restricted
+| .32 S&W Long | >7.9 (.312) | >98 | >240 | rimmed · revolvers, target
+| .45 Colt | >11.5 (.452) | >250 | >260 | rimmed · {r:old guns: light loads}
+~ Revolvers: the weaker cartridge fires in the magnum (.38 Spl in .357, .44 Spl in .44 Mag), never the reverse. Semi-autos: one cartridge only.
+|# ON THE SLIDE OR BARREL
+| "9 mm Luger" · "9×19" · "9 mm Para" | 9×19 only | "9 mm Kurz" · "9 mm Short" | .380 ACP only
+| "9×18" · "9 mm Mak" | 9×18 only | ".357 Mag" | .357 or .38 Spl
+|# MAXIMUM AVERAGE PRESSURE · SAAMI, psi
+| .45 Colt 14 000 · .44 Spl 15 500 · .38 Spl 17 000 (+P 18 500) · .45 ACP 21 000 (+P 23 000) · .380 ACP 21 500 · .22 LR 24 000 · 9×19 35 000 (+P 38 500) · .40 S&W 35 000 · .357 Mag 35 000 · .44 Mag 36 000 · 10 mm 37 500. 1 000 psi ≈ 6.9 MPa.
+~ **+P** ≈ 10 % more pressure: only in guns marked for it. **+P+** has no standard.
+@see FA-03, FA-06, FA-07
+
+@page FA-05 | SHOTGUNS: GAUGES, SHOT & CHOKES | Gauge is lead balls per pound. Smaller number, bigger bore.
+@opt index=shotgun;gauge;12 gauge;20 gauge;.410;buckshot;birdshot;shot sizes;choke;slug;shell length;steel shot
+|# GAUGES (nominal bore)
+|. num
+|h gauge | bore mm (in) | shells in (mm) | hull
+| 10 | >19.7 (.775) | 3½ (89) | various
+| 12 | >18.5 (.729) | 2¾ (70) · 3 (76) · 3½ (89) | red, green, black, various
+| 16 | >16.8 (.662) | 2¾ (70) | {r:purple/orange, varies}
+| 20 | >15.6 (.615) | 2¾ (70) · 3 (76) | {r:yellow}
+| 28 | >14.0 (.550) | 2¾ (70) | various
+| .410 bore | >10.4 (.410) | 2½ (64) · 3 (76) | various
+~ Shell length is the *fired* (unfolded) length. {r:A longer shell must never go in a shorter chamber}: the barrel is marked (e.g. "12 GA 2¾ in"). Colour is a convention, not a guarantee: read the head.
+|# SHOT SIZES (US, lead†)
+|. num
+|h size | Ø mm | pellets/oz | for
+| #9 | >2.0 | >585 | clay targets
+| #8 | >2.3 | >410 | clays, small birds
+| #7½ | >2.4 | >350 | dove, quail, clays
+| #6 | >2.8 | >225 | pheasant, rabbit, squirrel
+| #4 | >3.3 | >135 | duck, pheasant, turkey
+| #2 · BB | >3.8 · 4.6 | >87 · 50 | geese (in steel sizes)
+| #4 buck | >6.1 | >≈ 27 per shell | coyote, defence
+| 00 buck | >8.4 | >9 per 2¾" shell | deer, defence
+| slug | >≈ 18 | >1 (1 oz) | deer, pig, bear to 100 m
+~ Steel shot is lighter than lead: go two sizes larger. Many places require non-toxic shot for waterfowl. Steel in old or tightly choked barrels can bulge them.
+|# CHOKES
+|. num
+|h choke | constriction mm (in) | % in 76 cm @ 37 m
+| cylinder | >0 | >40
+| improved cylinder | >0.25 (.010) | >50
+| modified | >0.5 (.020) | >60
+| improved modified | >0.64 (.025) | >65
+| full | >0.9 (.035) | >70
+~ Pattern % = pellets inside a 30 in circle at 40 yd. Use cylinder or improved cylinder for slugs (rifled or sabot slugs: rifled barrels per maker). Choke markings: stars or notches, ★ = full, ★★ = improved modified, ★★★ = modified, ★★★★ = improved cylinder, ★★★★★ = cylinder on many Italian guns; notches are not standard: check the maker.
+@see FA-06, FA-07, FA-01
+
+@page FA-06 | WHAT NEVER GOES IN WHAT | Most of these chamber. Some even fire. Then the gun comes apart.
+@opt index=wrong ammunition;interchangeability;.223 vs 5.56;.300 Blackout;20 gauge in 12;9mm vs .380;.22 LR in .22 WMR;8mm Mauser;squib
+!! THE RULE
+> Fire only the cartridge **stamped on the barrel or slide**, exactly. If the box, headstamp and barrel don't agree, don't load it. Keep one calibre per bag, per pouch, per table.
+|# DANGEROUS MIX-UPS
+|. wrap
+| {r:20 ga shell} in 12 ga | slides down the barrel and stops; a 12 ga behind it bursts the barrel ("12/20 burst"). Check the bore after every 20 is found in a 12 ga pocket
+| {r:.300 Blackout} in .223/5.56 rifle | fits the magazine and chamber; fires into a too-small bore: catastrophic failure
+| {r:5.56×45 NATO} in rifle marked .223 Rem only | higher pressure, shorter throat: overpressure. (.223 in a 5.56 or .223 Wylde chamber is fine)
+| {r:.380 ACP · 9×18} in 9×19 pistol | may fire with the case unsupported: case rupture, gas in the face
+| {r:.22 WMR · .22 LR} in each other | LR in WMR chamber: case splits. WMR won't chamber in LR
+| {r:8×57 IS (.323)} in 8×57 J (.318) bore | overpressure. Old German "J" rifles: experts only
+| {r:.40 S&W} in 10 mm pistol | fires, poorly supported; dangerous in some guns
+| {r:.357 Mag} in .38 Spl revolver | should not chamber; if it does, overpressure
+| {r:+P, +P+} in older or alloy guns | overpressure, cracked frames
+| {r:any smokeless load} in a Damascus (twist-steel) barrel | burst barrel. Old shotguns with a swirled pattern in the steel: black powder only, after inspection
+| {r:magnum shotshell (3", 3½")} in 2¾" chamber | overpressure: the shell can't open fully
+| {r:7.62×39 · 7.62×51 · 7.62×54R} in each other | different cartridges; won't chamber, don't force
+| {r:steel shot} in old or full-choke barrels | bulged barrel or choke
+~ **Safe the other way:** .38 Spl in .357 Mag · .44 Spl in .44 Mag · .45 Colt in .454 Casull · .22 Short/Long in guns marked "S, L, LR" · .223 in 5.56 · .308 ↔ 7.62×51 per maker (check old surplus headspace).
+~ Sources: SAAMI Unsafe Firearm–Ammunition Combinations list; SAAMI 12/20 bulletin; manufacturer manuals.
+@see FA-07, FA-03, FA-04
+
+@page FA-07 | HANDLING, MALFUNCTIONS & STORAGE | A click is not a bang, and a pop is not a shot.
+@opt index=firearm safety;clearing a gun;unload;misfire;hangfire;squib load;tap rack;stovepipe;double feed;gun storage;lead exposure;cleaning
+### PICKING UP ANY GUN: CHECK IT
+1. Muzzle in a safe direction (ground, berm), finger outside the trigger guard. Safety on if it has one.
+2. **Remove the source of ammunition:** magazine out; tubes, cylinders and internal magazines emptied.
+3. **Open the action** and lock it open. Look *and* feel inside the chamber: twice. A revolver: every chamber.
+4. Say "clear" only when you've seen and felt it. Then treat it as loaded anyway.
+|# MALFUNCTIONS
+|. wrap
+|h it went | means | do
+| click | misfire or {r:hangfire} | keep it pointed safely for **30 seconds**, then unload. The primer may still fire late
+| pop, weak recoil, no hole | {r:squib}: bullet stuck in the bore | **stop.** Do not fire again. Unload, look through the bore. Next round into a stuck bullet bursts the barrel
+| no click (pistol) | failure to fire, feed | tap the magazine, rack the slide, reassess (only if no "pop")
+| case stuck upright in the slide | stovepipe | tap-rack; if it recurs: weak grip, dirty or dry gun, weak ammo
+| two rounds jammed | double feed | lock slide back, strip magazine, rack ×3, reload
+| revolver won't turn | high primer, debris, bullet jumped crimp | open cylinder, inspect; don't force it
+|# STORAGE & UPKEEP
+| guns | unloaded, locked (safe, cable lock), keys away from children; ammunition stored apart
+| ammunition | cool and dry, sealed with desiccant: lasts decades†. Discard rounds that are dented, corroded, wet-damaged, or have set-back bullets
+| cleaning | unload first; bore from the breech end; light oil, wipe dry
+| lead | from primers and bullets: wash hands and face before eating; ventilate; keep children and pregnant women away (NIOSH)
+!! CHILDREN
+> Teach: *Stop. Don't touch. Run away. Tell a grown-up.* In studies most children who found a gun touched it, even after being taught not to. Lock it.
+@see FA-06, FA-08, EM-07
+
+@page FA-08 | BALLISTICS, MOA & MILS | Angles you can measure, distances you can't guess, and bullets that keep going.
+@opt index=MOA;minute of angle;mil;milliradian;range estimation;mil ranging;maximum range;muzzle energy;hearing protection;zero;holdover
+|# ANGLES
+|. num
+|h unit | at 100 m | at 100 yd | converts
+| 1 MOA (¹⁄₆₀ °) | >2.91 cm | >1.047 in | 1 MOA = 0.291 mil
+| 1 mil (mrad) | >10 cm | >3.6 in | 1 mil = 3.438 MOA
+| ¼ MOA click | >0.73 cm | >0.26 in | 4 clicks ≈ 1 in at 100 yd
+| 0.1 mil click | >1 cm | >0.36 in | 10 clicks = 10 cm at 100 m
+~ To move the group, turn the turret the way the arrow says ("UP", "R"), by the error ÷ click value. Error 6 cm low at 100 m with 0.1 mil clicks: 6 clicks UP.
+|# RANGING WITH A RETICLE
+| mils | **distance m = size m × 1 000 ÷ mils.** A 1.8 m person reading 3 mils: 600 m
+| MOA | **distance yd = size in × 95.5 ÷ MOA.** An 18 in deer chest reading 6 MOA: ≈ 290 yd
+| sizes to remember† | person 1.7–1.8 m (head 0.25 m) · car 1.5 m tall, 4.5 m long · door 2 m · road sign 0.75 m
+|# DANGER: HOW FAR BULLETS CAN TRAVEL (fired upward ≈ 30°)†
+|. num
+|h | approx. maximum range
+| birdshot #9 to #6 | >160–250 m
+| buckshot 00 · slug | >600–700 m · 0.8–1.2 km
+| .22 LR | >1.5–2.4 km
+| 9×19 · .45 ACP | >2 km · 1.5 km
+| .223/5.56 | >3–3.6 km
+| .308 · .30-06 | >4–5 km
+~ Shotgun pellets, rule of thumb (Journée): max range m ≈ 2 200 × shot Ø in inches × 0.914. Shooting at water or flat rock ricochets. Never fire into the air.
+|# ENERGY & NOISE
+| muzzle energy | E (J) = ½ × mass kg × v² (m/s) · ft·lbf = grains × fps² ÷ 450 240
+| example | 9×19, 115 gr (7.45 g) at 350 m/s → 456 J
+| noise | gunshots 140–175 dB; hearing damage can follow a single shot above 140 dB (NIOSH). Plugs **and** muffs for rifles and indoors; suppressors still exceed 130 dB
+~ Maximum range (fired at ≈ 30–35°): .22 LR 1.5–2.4 km (box warnings say 1–1½ miles); full-power rifle ≈ 4–5 km†. Birdshot (Journée's rule): yards ≈ 2 200 × pellet diameter in inches; #8 shot (0.09 in) ≈ 200 yd.
+@see FA-03, FA-05, MA-05

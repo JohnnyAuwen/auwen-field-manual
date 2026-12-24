@@ -1,0 +1,577 @@
+@page SV-00 | SURVIVAL | Shelter, water, fire, food, hygiene, weather: the tech tree, root first.
+@jp 生存
+@opt kind=opener
+@opt joke=Know where your towel is.
+@raw <div class="opener-num">SV</div>
+Civilization is mostly a long list of ways to not die of exposure. This section is that list in the order nature enforces it. Shelter beats water because cold kills in hours; water beats food because thirst kills in days. Fire is the first technology that makes the others easier; hygiene is what stops a camp killing more people than the disaster did.
+## THE RULE OF 3s (rough, not a contract)
+> **3 minutes** without air · **3 hours** without shelter in bad weather · **3 days** without water · **3 weeks** without food · **3 seconds** of panic. Work the list top-down.
+|# THE TREE, ROOT FIRST
+|h need | why it comes here | page
+| think | panic wastes the first hour | SV-01
+| shelter & insulation | cold kills in hours | SV-02 · 03
+| water | thirst kills in days | SV-04 · 05
+| fire | warmth, safe water, signal, morale | SV-06 · 07
+| food | hunger takes weeks; scurvy months | SV-08–13
+| hygiene | diarrhoea kills more than bears | SV-14
+| weather | see it coming | SV-15
+| hazards · kit | quakes, floods, storms; carry | SV-16 · 17
+| be found · move | signals, radio, navigation | NV
+| knots · tools · power | making things | CR
+~ Sources: US Army FM 21-76 / ATP 3-50.21 *Survival*; CDC & EPA (water); USDA FSIS (food safety); WHO; Sphere Handbook. Figures traced from FM 21-76 (public domain).
+|# ONE PERSON, ONE DAY · Sphere 2018 minimums
+| water | 15 L (2.5–3 L to drink) | food | 2 100 kcal
+| covered space | 3.5 m² | toilet | 1 per 20 people
+| water point | ≤ 500 m away | toilet from shelter | ≤ 50 m
+@see SV-01, SV-02, SV-04
+
+@page SV-01 | STOP & THE FIRST HOUR | Panic is the actual killer. The acronym is the antidote.
+@opt index=STOP;lost;survival priorities;first hour
+|h | do
+| **S**top | sit down, drink, eat something; you are not lost until you move
+| **T**hink | what do you have, who knows your plan, when will they miss you?
+| **O**bserve | weather, light left, water, shelter spots, hazards, phone battery
+| **P**lan | stay or go? write it down, then follow it
+1. **Stay put** if someone knows your route and return time. Searchers find stationary people.
+2. **Move only** in daylight, with a reason and a bearing, leaving notes/arrows (NV-05).
+3. **Inventory** everything in your pockets, including the useless. Lay it on a jacket.
+4. **Phone:** airplane mode; one SOS attempt from high ground each hour on the hour.
+5. **Before dark (2 h before):** shelter, insulation from the ground, water, fire.
+|# PRIORITIES BY ENVIRONMENT
+|h place | first | killer
+| cold / wet | shelter, dry layers, fire | hypothermia
+| desert | shade, stop sweating, signal | dehydration, heat
+| jungle | shelter off ground, water, signal | infection, exhaustion
+| sea | flotation, signal, shade | drowning, exposure
+| snow | wind shelter, insulation | cold, avalanche
+~ Leave a plan with someone at home: route, car location, return time, and the time they should call for help.
+|# SURVIVAL · THE ARMY'S CHECKLIST (FM 21-76)
+| **S** | size up the situation, yourself, your kit and the ground
+| **U** | use all your senses; undue haste makes waste
+| **R** | remember where you are: map, landmarks, who knows
+| **V** | vanquish fear and panic: they are normal; act anyway
+| **I** | improvise: everything has a second use
+| **V** | value living: stubbornness keeps people alive
+| **A** | act like the natives: when locals rest at noon, so do you
+| **L** | live by your wits, but for now, learn basic skills
+? The Hitchhiker's Guide recommends a towel. It is right: shade, pillow, sling, bandage, signal flag, water filter.
+@see SV-02, NV-05, EM-16
+
+@page SV-02 | SHELTER | Small, dry, off the ground. Body heat warms a coffin, not a cathedral.
+@jp 避難所
+@opt index=shelter;lean-to;debris hut;tarp;insulation
+@fig shelters
+1. **Site:** flat, dry, out of the wind, away from dead branches ("widowmakers"), dry gullies and lone trees.
+2. **Insulate below first:** 10+ cm of leaves, boughs, packs. The ground steals heat faster than air.
+3. **Build small.** Debris hut: ridgepole on a stump, ribs, then an arm's depth of leaves.
+4. **Tarp:** A-frame for rain; lean-to facing a fire with a reflector wall behind the fire.
+5. **Heat:** shade, airflow, a raised bed, rest 12–15 h; dig down 30 cm for cooler sand.
+~ A bivy bag (≈ 300 g) replaces an hour of building. Snow: a trench with a tarp roof beats an igloo you can't finish.
+|# SHELTER RULES OF THUMB
+| size | just big enough to lie in; small = warm
+| roof | 45°+ pitch sheds rain; 60 cm+ of debris for insulation
+| floor | 10–15 cm of compressed leaves, boughs or packs under you
+| door | small, downwind, pluggable with a pack or leaf bundle
+| fire | 1 m in front; reflector behind it, not behind you
+~ Snow trench or quinzhee: inside stays a few degrees below 0 °C whatever the wind does outside. Poke a fist-sized vent; make the entrance lower than the sleeping bench so cold air drains out.
+@see SV-03, SV-06, EM-16
+
+@page SV-03 | INSULATION, CLOTHING & HEAT | Dead air keeps you warm. Water and wind steal it back.
+@opt index=insulation;clothing layers;R-value;cotton kills;desert shelter;heat loss
+|# HOW HEAT LEAVES YOU
+|h route | how | stop it
+| conduction | touching cold ground, wet clothes | insulate below; dry layers
+| convection | wind carries warm air away | windbreak, shell layer
+| radiation | warm body to cold sky | roof, hat, small shelter
+| evaporation | sweat and wet skin | vent before you sweat
+| respiration | breathing cold air | scarf over the mouth
+|# LAYERS
+|h layer | job | best | avoid
+| base | move sweat off skin | wool, polyester | {r:cotton}
+| mid | trap still air | fleece, down, synthetic fill | cotton
+| shell | stop wind and rain | breathable or plain waterproof | none in a dry cold: vent
+|# INSULATION WHEN WET
+|h material | wet warmth | dries
+| wool | keeps much of it | slow
+| synthetic fill, fleece | keeps most of it | fast
+| down | collapses | slow
+| cotton | none; chills | slow
+~ Sleeping pad R-value (ASTM F3340): ≈ 2 summer, 3–4 three-season, ≥ 5 on snow. Stack two pads: R-values add.
+@fig desertshelter
+~ Hot desert (FM 21-76): dig 45–60 cm down, two layers of cloth 30–45 cm apart over the trench; up to 16–22 °C cooler than the surface at midday. Build it in the cool of morning or evening, not at noon.
+@see SV-02, EM-15, EM-16
+
+@page SV-04 | WATER: FIND IT | Downhill, green, and before you need it.
+@jp 水
+@opt index=water;finding water;solar still;rain catchment;dew;dehydration;water needs
+1. **Look down and green:** valley floors, lines of greener plants, animal trails converging, birds circling at dusk, insects (bees fly ≤ 6 km from water).
+2. **Dig** at the outside bend of a dry riverbed, at the foot of cliffs, behind the first dune on a beach (fresh water floats on salt: shallow pit, stop at the first seep).
+3. **Rain:** tarp or poncho to a container; one 2 × 3 m tarp catches ≈ 6 L per 1 mm of rain.
+4. **Dew:** tie cloth round your ankles and walk through grass at dawn; wring out. Cold stones and metal collect it too.
+5. **Plants:** green bamboo (cut a section; listen for sloshing), banana stem stumps, vines with clear sap (bitter, milky or coloured: no).
+6. **Snow and ice:** melt them, don't eat them; ice gives more water per pot. Sea ice older than a year is nearly fresh (rounded, bluish).
+@fig still
+|# HOW MUCH
+|h situation | drinking | total (Sphere)
+| survival, temperate, resting | 2.5–3 L/day | 7.5–15 L/day with cooking and hygiene
+| hard work or heat | 4–6+ L/day | more
+| hot desert, walking | up to 1 L/hour | walk at night
+~ Pale straw urine = OK. Dark, little or none = behind. Dehydration shows as headache and stupidity before thirst. **Ration sweat, not water**: drink what you have, then work in the shade.
+!! NEVER DRINK
+> Sea water, urine, alcohol, blood, radiator fluid. They cost more water than they give, or kill outright.
+@see SV-05, EM-15
+
+@page SV-05 | WATER: MAKE IT SAFE | Clear is not clean. Settle, filter, then boil or dose.
+@opt index=water purification;boiling;bleach;chlorine;filter;SODIS;Cryptosporidium;Giardia
+|# BOILING (CDC): ROLLING BOIL 1 MIN · ABOVE 2 000 m (6 500 ft): 3 MIN
+|. num
+|h altitude m | ft | water boils at °C | °F
+| 0 | 0 | >100.0 | >212
+| 1 000 | 3 300 | >96.7 | >206
+| 2 000 | 6 600 | >93.4 | >200
+| 3 000 | 9 800 | >90.0 | >194
+| 4 000 | 13 100 | >86.7 | >188
+| 5 000 | 16 400 | >83.3 | >182
+~ Standard atmosphere; weather shifts it about ±1 °C. Lower boiling point = slower kill, hence the longer boil. Let it cool covered.
+|# HOUSEHOLD BLEACH (EPA): PLAIN, UNSCENTED · WAIT 30 MIN
+|. num
+|h water | 6 % bleach | 8.25 % bleach
+| 1 L or 1 qt | 2 drops | 2 drops
+| 1 gal (3.8 L) | 8 drops | 6 drops
+| 2 gal | 16 drops (¼ tsp) | 12 drops (⅛ tsp)
+| 4 gal | ⅓ tsp | ¼ tsp
+| 8 gal | ⅔ tsp | ½ tsp
+~ Cloudy, very cold or coloured water: double the dose. After 30 min it should smell faintly of chlorine; if not, dose again and wait 15 min. Old bleach (> 1 year) is weaker. Bleach of 1 % or unknown strength: 10 drops per litre (older EPA table).
+|# WHAT EACH METHOD KILLS (CDC)
+|h method | protozoa | bacteria | viruses
+| boiling | {r:yes} | {r:yes} | {r:yes}
+| filter ≤ 1 µm (absolute) | yes | partly | no
+| filter ≤ 0.1–0.2 µm | yes | yes | no
+| ultrafilter 0.01 µm · RO | yes | yes | yes
+| chlorine, iodine | Giardia slow · {r:Crypto no} | yes | yes
+| chlorine dioxide | yes (4 h for Crypto) | yes | yes
+| UV pen · SODIS (6 h sun, clear PET ≤ 2 L) | yes | yes | yes
+~ Combine: settle and cloth-strain → filter → chemical or boil. Charcoal improves taste and some chemicals; it does not disinfect. Iodine: not for pregnancy, thyroid disease, or more than a few weeks.
+@see SV-04, CR-15
+
+@page SV-06 | FIRE | Tinder catches, kindling builds, fuel sustains. Collect 3× what you think.
+@jp 火
+@opt index=fire;tinder;kindling;ferro rod;fire lay;teepee;log cabin
+@fig firelays
+1. **Prepare first**, light last: a double handful of tinder, two of kindling (match to thumb thick), an armful of fuel (wrist thick).
+2. **Platform** of dry sticks on wet ground or snow.
+3. **Light from upwind**, low, under the tinder. Flame climbs.
+4. **Feed gradually:** add the next size only when the last one is fully burning.
+5. **Bank for night:** big logs, coals buried in ash hold till morning.
+|# IGNITION, BEST FIRST
+| lighter → stormproof matches → ferro rod (scrape the rod back, not the striker forward) → lens / battery + steel wool → bow drill (practice at home)
+|# TINDER THAT WORKS WET
+| birch bark (oily) · fatwood (resinous pine) · cotton ball + petroleum jelly (burns ≈ 2–4 min) · char cloth · dry inner bark shredded · steel wool
+~ {r:Carbon monoxide:} never burn charcoal or a stove in a closed tent, car or snow cave. The first symptom is a headache; the second is not waking up (CR-13).
+~ Put it out: drown, stir, drown again. Cold to the back of your hand. Roots smoulder underground.
+@fig dakota
+@see SV-07, SV-02, CR-16
+
+@page SV-07 | FIRE WITHOUT MATCHES | Friction, spark, sun, battery. Practise at home, where failure is free.
+@opt index=bow drill;fire by friction;ferro rod;flint and steel;char cloth;fire lens;battery and steel wool;Dakota fire hole
+@fig bowdrill
+|# METHODS, EASIEST FIRST
+|h method | you need | catches on
+| ferro rod | rod + spine of a knife | fluffed tinder, cotton + petroleum jelly
+| flint & steel | high-carbon steel + chert or quartz | char cloth, fungus, then a tinder bundle
+| lens | magnifier, glasses for long sight, clear bag of water | char cloth, dark punky wood
+| battery | 9 V or 2 × AA + fine steel wool (#0000) | steel wool itself, then tinder
+| bow drill | cord, bow, spindle, board, socket, knife | its own dust ember
+| fire plough | dry softwood board + hardwood stick | its own dust ember
+~ Char cloth: 100 % cotton squares in a tin with a pinhole, in the fire until the smoke stops; cool before opening. Catches any spark.
+~ Bow drill: notch ⅛ of the circle out of the hole's edge; long full strokes; when it smokes freely, 20 more strokes, then tip the coal into a bird's-nest bundle and blow gently from below. Grease the socket, never the spindle.
+|# TINDER THAT CATCHES
+| birch bark (oily, lights damp) · fatwood (resin-soaked pine stump or knot) · cattail or thistle down · dry grass, inner cedar bark rubbed to fluff · cotton ball + petroleum jelly · tinder fungus or chaga (holds an ember)
+@see SV-06, CR-16
+
+@page SV-08 | FOOD & NUTRITION | Weeks, not days. Don't spend more calories than you find.
+@opt index=food;calories;nutrition;scurvy;vitamin C;protein;rabbit starvation;pellagra;beriberi
+1. **Food is the lowest priority** for the first days. Hunger hurts; it doesn't kill fast. Water first: digestion needs it.
+2. **Calories are the currency.** Plan **2 100 kcal per person per day** (WHO/Sphere); 3 000–5 000 for hard work in cold.
+3. **Fat matters.** Lean meat alone (rabbit, lean fish) cannot meet energy needs: "rabbit starvation" in 1–2 weeks. Eat the fat, marrow and organs.
+4. **Micronutrients take months** to fail, then fail badly. Fresh greens, fruit, liver and whole grains cover most of them.
+|# DAILY MINIMUMS · ADULT (WHO / US DRI)
+|h need | amount | source
+| energy | 2 100 kcal (planning) | fat, grain, roots
+| protein | 0.8 g per kg body weight | meat, fish, legumes, insects
+| fat | ≥ 15 % of energy | animal fat, nuts, oil
+| water | 2.5–3 L drinking | SV-04
+| salt | 3–5 g (more when sweating) | salt, broth
+| vitamin C | 10 mg prevents scurvy; 75–90 mg ideal | fresh greens, rose hips, pine-needle tea, raw liver
+|# DEFICIENCIES THAT ENDED EXPEDITIONS
+|h disease | missing | first signs | fix
+| scurvy | vitamin C | tiredness, bleeding gums, old wounds reopen | any fresh plant food
+| beriberi | thiamine (B1) | numb legs, heart failure | whole grain, not polished rice
+| pellagra | niacin (B3) | rash in sun, diarrhoea, confusion | nixtamalize maize: cook in limewater (CR-14)
+| night blindness | vitamin A | can't see at dusk | liver, orange and green plants
+| goitre | iodine | swollen neck | iodized salt, seafood
+|# CALORIES PER 100 g (approx.)
+| fat, oil 900 · nuts 600 · chocolate 550 · sugar, dry rice, pasta 360–390 · dry insects 300–500 · meat, fish 100–250 · fruit, vegetables 20–80
+~ With water, a fasting adult survives weeks (30–60 days is typical). Body fat holds ≈ 7 700 kcal per kg. Sealed with oxygen absorbers, white rice, wheat and dried beans keep 30+ years (BYU studies); brown rice goes rancid in months.
+@see SV-09, SV-04
+
+@page SV-09 | FORAGING & THE EDIBILITY TEST | Know ten plants for certain rather than a hundred maybe.
+@opt index=foraging;edibility test;universal edibility test;wild plants;acorns;cattail;insects
+1. **Identify, don't test.** Eat only what you can name with certainty from more than one feature. Learn the ten common edibles where you live.
+2. **Safe, widespread, hard to confuse:** cattail (roots, shoots, pollen), grass seeds (not purple-black spurs: ergot), acorns (leach in water until not bitter), dandelion, clover, plantain, nettle (cook), pine nuts and inner bark (not yew), most seaweeds (fresh, from clean water), cooked insects (not bright, hairy or smelly ones).
+3. **Avoid unless certain:** all mushrooms; white or yellow berries; milky or discoloured sap; almond or peach-pit smell; carrot/parsley family (umbrella flower heads); beans and seeds in pods; three-leaved plants; anything bitter or soapy.
+|# UNIVERSAL EDIBILITY TEST · US ARMY FM 21-76 · LAST RESORT, 24 h+ PER PART
+| 1 | test one part of one plant; be sure there is plenty of it
+| 2 | fast 8 h before; drink only purified water during the test
+| 3 | smell: almond or peach-pit smell → discard
+| 4 | skin: rub on inner elbow or wrist, wait 15 min
+| 5 | prepare it as you will eat it (cooked or raw)
+| 6 | lip: touch to the outer lip, 3 min
+| 7 | tongue: hold on the tongue 15 min
+| 8 | chew a pinch and hold it 15 min; do not swallow
+| 9 | swallow; wait 8 h; nothing else to eat
+| 10 | no reaction: eat ¼ cup the same way; wait 8 h more. Still fine = that part, prepared that way, is edible
+!! WHAT THE TEST CANNOT DO
+> It does not apply to **fungi**: death-cap symptoms start 6–24 h after the meal, when the liver is already failing. It does not catch slow poisons (bracken, cycads), or plants so toxic that a taste kills (**water hemlock**). Burning, numbness or nausea at any step: stop, spit, rinse, drink water; induce nothing. Then try a different plant, not a bigger piece.
+!! SHELLFISH & FISH
+> **Paralytic shellfish poisoning** (red tide): toxin is not destroyed by cooking; tingling lips within 30 min, then paralysis. Obey local closures; in doubt, no bivalves in warm months. **Ciguatera**: big reef predators (barracuda, grouper, moray) in the tropics; reversed hot/cold sensation. **Pufferfish**: never. Fish that smell of ammonia or have sunken eyes and slimy gills: discard.
+@see SV-10, SV-08
+
+@page SV-10 | DEADLY LOOKALIKES | The plant that kills you usually looks like dinner.
+@opt index=water hemlock;poison hemlock;death cap;Amanita;destroying angel;death camas;foxglove;lily of the valley;red tide;paralytic shellfish poisoning;nightshade
+|# LOOKALIKES THAT KILL
+|h deadly | mistaken for | tell-tale
+| {r:water hemlock} (Cicuta) | wild parsnip, carrot, celery | wet ground; chambered root base, yellow oily juice; one bite kills in hours
+| {r:poison hemlock} (Conium) | wild carrot, parsley, fennel | smooth hollow stem with purple blotches; mousy smell. Carrot: hairy stem, carrot smell
+| {r:death cap, destroying angel} (Amanita) | field mushroom, paddy-straw, button puffball | white gills, skirt ring, cup-like bag at the base (dig it up). Puffballs: cut in half, must be solid white with no gill outline
+| {r:deadly galerina} | honey fungus, velvet shank | small brown caps on wood; rusty-brown spore print
+| {r:death camas} | wild onion | no onion smell; crush it. No smell = no eat
+| {r:lily of the valley} | wild garlic (ramsons) | ramsons smell of garlic; lily doesn't
+| {r:foxglove} | comfrey, borage | comfrey: rough leaves, winged stem; foxglove: soft leaves in a rosette. Not flowering → skip
+| {r:deadly nightshade} | blueberries, bilberries | single shiny black berries in a green star; bell-shaped purple flowers
+| {r:moonseed} | wild grapes | one crescent-shaped seed; grapes have several round ones
+| {r:yew} | none, but red berries tempt | all but the red flesh is lethal, seed too
+~ Suspected poisoning: keep a sample, note the time, call a poison centre (EM-22); no vomiting.
+@see SV-09, EM-01
+
+@page SV-11 | TRAPS & FISHING | Traps work while you sleep. Set many; check twice a day.
+@opt index=trapping;snare;deadfall;figure-4;fishing;fish hooks;gill net;fish trap
+@fig traps
+1. **Where:** trails, runs, den mouths, where cover narrows to a gap. Hide your scent (smoke your hands); disturb nothing.
+2. **Snare:** loop about fist-size for rabbits, 5 cm off the ground; noose should just fit the head; anchor solidly. Check every set at dawn and dusk; a caught animal suffers and draws predators.
+3. **Laws:** trapping and net-fishing are restricted almost everywhere outside a true emergency.
+@fig fishing
+|# FISH
+| when | dawn, dusk, before a storm; deep water at midday heat
+| where | eddies, below falls, under banks, shade, inflows
+| bait | what they eat there: insects, worms, guts of the last fish
+| fish trap | funnel of stakes or stones in a stream; wide mouth upstream, narrow into a pen
+| by hand | in cold shallows, stroke a fish's belly gently, then flip it ashore
+~ Never eat raw freshwater fish (tapeworms, flukes): cook to 63 °C. Saltwater fish caught fresh may be eaten raw in an emergency.
+@see SV-12, CR-01
+
+@page SV-12 | BUTCHERY & COOKING | Bleed, gut, cool, cook. In that order, quickly.
+@opt index=butchery;field dressing;gutting;skinning;cooking temperatures;trichinella;tularemia;food safety
+@fig butchery
+1. **Bleed** at once: cut the throat or the big vessels in the neck.
+2. **Gut** without puncturing gut or bladder: shallow cut from pelvis to ribs, two fingers under the blade lifting the skin. Roll the guts out; cut round the anus last.
+3. **Inspect the liver:** spots, worms or white patches → bury the carcass, not just the liver.
+4. **Cool fast:** open the cavity, prop it in shade and breeze; hang high.
+5. **Keep** heart, liver, kidneys and fat: the most nutritious parts.
+|# COOK TO (core temperature · USDA)
+|h food | °C | °F
+| bear, boar, wild pig, walrus (trichinella) | >71 | >160
+| poultry, birds, rabbit and hare | >74 | >165
+| ground or chopped meat | >71 | >160
+| whole cuts of venison, beef, lamb | >63 + rest 3 min | >145
+| fish | >63 | >145
+| leftovers, reheated | >74 | >165
+~ No thermometer: cook until juices run clear and nothing is pink; boil when in doubt.
+!! DON'T TOUCH
+> Animals found dead or acting sick; rabbits and hares that are sluggish (tularemia); scavengers' guts. Wear gloves or plastic bags when gutting; a cut hand plus wild blood is how hunters catch disease. Polar bear and bearded seal liver: vitamin A poisoning.
+~ Fat is fuel: render it slowly in a pot, pour it off, store it cool and covered.
+@see SV-13, SV-11
+
+@page SV-13 | PRESERVING FOOD | Take away the water, or add salt, smoke, cold or acid. Starve the microbes.
+@opt index=food preservation;drying;jerky;salting;smoking;pemmican;canning;botulism;pickling
+@fig smoker
+|# METHODS
+|h method | how | keeps
+| drying (jerky) | lean strips 3–6 mm; heat to 71 °C (USDA), dry at 55–60 °C | 1–2 months
+| salting | pack in dry salt, layer by layer; or brine that floats a fresh egg (≈ 10 %†) | months
+| smoking | salt or dry first; cold smoke alone does not preserve | weeks–months
+| pemmican | dried lean meat pounded to powder + equal weight of rendered fat (+ dried berries) | 1 year +
+| pickling | vinegar ≥ 5 % acidity, or lacto-fermentation with 2–3 % salt by weight | months
+| cold | ≤ 4 °C fridge; ≤ −18 °C frozen; snow pit or stream in winter | days–months
+| canning, acid food (pH ≤ 4.6) | boiling-water bath | 1 year +
+| canning, low-acid (meat, beans, veg) | {r:pressure canner only, 116 °C} | 1 year +
+!! BOTULISM
+> Low-acid food sealed without pressure canning, or garlic in oil at room temperature, can grow *C. botulinum* toxin: no smell, no taste, paralysis. Bulging lids, spurting, bad smell: discard untasted. Boiling home-canned low-acid food 10 min before eating destroys the toxin.
+@see SV-12, CR-14
+
+@page SV-14 | SANITATION & HYGIENE | The camp that digs its latrine first keeps its people.
+@opt index=sanitation;hygiene;latrine;cathole;handwashing;diarrhoea;cholera;lice;menstrual;waste
+1. **Latrine first.** ≥ 60 m (200 ft) from water, camp and trails, downhill and downwind of both. Cathole 15–20 cm deep for one person; trench latrine 30 cm wide, 1 m+ deep for a group; cover each use with soil and ash.
+2. **Wash hands** with soap and water for 20 s after the latrine and before food: the single biggest life-saver in camps (WHO). No soap: ash or sand and water; then dry in air.
+3. **Tippy-tap:** a jug hung on a stick, tipped by a foot-pedal string; soap on a cord. Build one beside the latrine and one by the kitchen.
+4. **Water and food:** separate storage, covered, with a ladle; never dip hands. Boil dishwater or rinse in 1 tsp bleach per 4 L.
+5. **Rubbish:** burn what burns, bury food waste deep (animals), pack out the rest. Flies go from egg to adult in about a week: burn or bury sooner.
+|# DIARRHOEA: THE KILLER IN EVERY DISASTER
+|h | do
+| oral rehydration | 1 L safe water + 6 level tsp sugar + ½ tsp salt (WHO home ORS); sip constantly
+| keep eating | normal food as soon as possible; breastfeed infants
+| danger | blood in stool, high fever, no urine 8 h, sunken eyes, confusion → medical help
+|# BODY
+| feet | dry them every night; change socks; trench foot can start within a day of wet, cold feet
+| teeth | brush with a chewed twig, salt, or ash; floss with thread
+| lice, scabies | wash clothes and bedding hot or bag them for 2 weeks; comb with a fine comb
+| periods | washable cloth pads: wash, dry in sun; boil when possible
+| cuts | every scratch washed with clean water and soap; EM-10
+|# CAMP MINIMUMS (SPHERE HANDBOOK)
+|. num
+| water, all uses | >15 L/person/day | drinking alone | >2.5–3 L/person/day
+| people per toilet | >≤ 20 | toilet to shelter | >≤ 50 m
+| toilet to water source | >≥ 30 m | soap | >250 g/person/month
+~ Sources: WHO WASH in emergencies; Sphere Handbook; CDC. Fly-proof, smell-proof latrines get used; the others don't.
+@see EM-10, SV-05
+
+@page SV-15 | WEATHER SIGNS | The sky writes tomorrow's forecast today. Learn to read it.
+@opt index=weather signs;clouds;barometer;red sky;halo;thunderstorm;wind;forecasting
+|# CLOUDS THAT TALK
+|h cloud | looks like | means
+| cirrus (mares' tails) | high, thin wisps | change in 24–36 h; often a warm front
+| cirrostratus + halo | milky veil; ring round sun or moon | rain or snow within 12–24 h, likely
+| altocumulus (mackerel sky) | rows of small puffs | unsettled; showers or storms later
+| altostratus | grey sheet, sun "through frosted glass" | rain soon
+| nimbostratus | low dark grey, steady rain | hours of rain
+| cumulus (fair weather) | flat-based cotton, small | fair, if they don't grow
+| towering cumulus → cumulonimbus | cauliflower, then anvil top | {r:thunderstorm within the hour}; get off ridges
+| lenticular | smooth lens over mountains | strong winds aloft
+|# BAROMETER (3-HOUR CHANGE)
+|. num
+|h change hPa | trend | expect
+| > +3 | rising fast | clearing, wind
+| +1 to +3 | rising | improving
+| ± 1 | steady | no change
+| −1 to −3 | falling | worsening in 12–24 h
+| < −3 | falling fast | storm, gale soon
+|# SIGNS THAT ACTUALLY WORK
+| red sky at night | dry air to the west (where most weather comes from in the mid-latitudes)
+| red sky at morning | moist air arriving from the west
+| wind backing (anticlockwise, N. hemisphere) | low pressure approaching: worse weather
+| heavy dew or frost at dawn | clear, calm night; fair day likely
+| no dew on a clear night | wind or cloud arriving; rain possible
+~ Altimeter climbing overnight in camp = pressure falling (≈ 8 m per hPa). Beaufort: CV-06. Lightning: SV-16.
+@see SV-16, CV-06, CV-07
+
+@page SV-16 | EARTHQUAKE · TSUNAMI · STORM | Drop, cover, hold on. Then get high if the sea moves.
+@opt index=earthquake;tsunami;lightning;flood;tornado;30-30 rule
+1. **Shaking:** DROP to hands and knees, COVER head under a sturdy table, HOLD ON. Doorways are not safer. Outside: away from buildings, poles, glass.
+2. **After:** aftershocks; smell gas → leave, no switches, no flames.
+3. **Tsunami warning signs:** strong or long (> 20 s) shaking near the coast, sea pulling back, ocean roar. **Go high or inland now**, 30 m up or 3 km in. Stay up for hours: the first wave is rarely the biggest.
+4. **Lightning (30-30):** flash-to-bang < 30 s → shelter in a building or hard-top car; wait 30 min after the last thunder. Caught out: crouch on the balls of the feet, feet together, away from peaks, water, lone trees; spread a group 15 m apart.
+5. **Flash flood:** 15 cm of moving water knocks you down; 30–60 cm floats a car. Turn around.
+6. **Tornado / hurricane:** lowest floor, interior room, no windows; cover with mattress; vehicle → ditch, cover head.
+|# DISTANCE TO LIGHTNING
+| seconds flash→bang ÷ 3 = km | ÷ 5 = miles
+|# SAFFIR–SIMPSON HURRICANE SCALE · 1-min sustained wind
+|h cat | km/h | mph | damage (NHC)
+| 1 | 119–153 | 74–95 | some
+| 2 | 154–177 | 96–110 | extensive
+| 3 | 178–208 | 111–129 | devastating
+| 4 | 209–251 | 130–156 | catastrophic
+| 5 | ≥ 252 | ≥ 157 | {r:catastrophic; uninhabitable for weeks}
+|# ENHANCED FUJITA TORNADO SCALE · 3-s gust
+|h | km/h | mph
+| EF0 | 105–137 | 65–85
+| EF1 | 138–177 | 86–110
+| EF2 | 178–217 | 111–135
+| EF3 | 218–266 | 136–165
+| EF4 | 267–322 | 166–200
+| EF5 | > 322 | > 200
+~ Hurricane eye: the calm lasts minutes to an hour, then the back wall hits from the opposite direction. Stay inside.
+~ Avalanche: cross slopes one at a time; 30–45° slopes slide most. Buried companion: you have ~15 minutes. Beacon, probe, shovel, or don't go.
+@see SV-15, NV-05, EM-16
+
+@page SV-17 | THE TEN ESSENTIALS (+1) | Carry them every time, not just on trips that look dangerous.
+@opt index=ten essentials;kit;everyday carry;towel
+|h | essential | minimum
+| 1 | navigation | map, compass, phone + battery
+| 2 | headlamp | + spare batteries
+| 3 | sun | hat, glasses, sunscreen
+| 4 | first aid | EM-19 kit + tourniquet
+| 5 | knife | + repair tape, cord
+| 6 | fire | lighter + ferro rod + tinder
+| 7 | shelter | bivy or space blanket
+| 8 | extra food | one day more than planned
+| 9 | extra water | + a way to treat it (SV-05)
+| 10 | extra clothes | insulation for a night out
+| 42 | {r:towel} | as per the Guide
+|# GRAB BAG AT HOME (72 h)
+| water 4 L/person/day × 3 · food · radio (hand-crank) · light · cash · copies of documents · medication 7 days · phone cables + power bank · whistle · masks · this book
+~ Water: store 3 days minimum; 2 weeks if you can. Rotate every 6 months or use commercially sealed bottles.
+|# CAR KIT
+| always | water, food bars, blanket, first aid, phone cable, torch, warning triangle, jumper cables, tow strap, tyre inflator
+| winter | shovel, sand or cat litter for grip, ice scraper, boots, hat and gloves, candle in a tin
+| stuck in snow | stay with the car; clear the exhaust pipe; run the engine ≈ 10 min an hour with a window cracked for heat (CDC); bright cloth on the aerial
+|# BEFORE YOU LEAVE
+| forecast | checked today, for the high point too
+| daylight | sunset time; turn-around time set and written down
+| plan left | route, car location, return time, when to call for help
+| phone | charged, offline map downloaded, battery pack
+| water | enough for the whole day plus a way to treat more
+## DAYLIGHT LEFT
+> Arm out, hand flat, fingers horizontal, little finger on the horizon: each finger between horizon and sun ≈ **15 minutes** to sunset. Rule of thumb; less accurate far from the equator.
+@see SV-01, EM-19, NV-08
+
+
+@page SV-18 | GROWING FOOD | Seeds are food that makes more food. Plant before you are hungry: the first harvest is months away.
+@jp 栽培
+@opt index=growing food;garden;crop yields;planting;sowing temperature;three sisters;crop rotation;calories per square metre
+|# SURVIVAL CROPS · kcal PER 100 g · YIELD kg/m²
+|h crop | days | kcal | kg/m² | keeps | watch
+| potato | 70–120 | 77 | 2–4 | 4–8 mo, cool | green = toxic
+| sweet potato | 90–150 | 86 | 1.5–3 | 4–6 mo, 15 °C | frost kills
+| maize, dry | 90–120 | 365 | 0.4–1 | years | nixtamalise
+| dry beans | 80–100 | 333 | 0.2 | years | boil 10 min
+| winter squash | 80–110 | 45 | 2–4 | 3–6 mo | eat the seeds
+| wheat | 120–240 | 327 | 0.3–0.6 | years | must mill
+| cassava | 240–540 | 160 | 1–3 | days dug | cyanide: soak
+| peanut | 120–150 | 567 | 0.1–0.3 | 1 yr | sandy, warm
+| cabbage, kale | 55–100 | 25–49 | 2–5 | as kraut | kale −10 °C
+| onion, garlic | 100–240 | 40–149 | 2–4 | 6–9 mo | garlic: autumn
+~ An adult needs ≈ 0.9 M kcal a year: **≈ 300–500 m² of potatoes**. Yields: home-garden ranges (FAO, extension); kcal USDA.
+|# SOW WHEN THE SOIL REACHES
+| ≥ 2–5 °C | peas, spinach, lettuce, onion, kale, cabbage, wheat, oats
+| ≥ 10 °C | carrot, beet, potato, tomato (slow)
+| ≥ 16 °C | beans, maize, squash, cucumber
+| ≥ 18–21 °C | melon, pepper, sweet potato slips, okra
+|# GROW THE WHOLE DIET, NOT JUST CALORIES
+| protein | beans, peas, peanuts, lentils + a grain (maize/wheat) = complete protein
+| fat | peanut, sunflower, squash seeds, walnuts; animals (SV-20)
+| vitamins | C: kale, cabbage, peppers, potato · A: sweet potato, squash, carrot · iron: greens, beans
+1. **Depth:** 2–3 × the seed's width. Firm, water gently, keep moist until it comes up.
+2. **Frost-tender** (beans, maize, squash, tomato, potato tops) after the last frost; peas and greens 2–6 weeks before.
+3. **Three sisters:** maize first; beans at 15 cm climb it; squash shades out weeds. **Rotate** families yearly: roots → legumes → brassicas → fruiting.
+4. **Water** deep and rarely (≈ 25 mm a week), at the roots, morning; mulch 5–10 cm halves it.
+~ Sources: USDA/extension planting guides; FAO; Jeavons *How to Grow More Vegetables*.
+@see SV-19, SV-08, SV-13
+
+@page SV-19 | SEED, SOIL & COMPOST | Next year's food is this year's seed. Feed the soil and the soil feeds you.
+@jp 種
+@opt index=seed saving;seed viability;compost;soil pH;fertiliser;NPK;manure;wood ash;urine fertiliser;humanure;green manure
+|# SAVING SEED
+|h crop | pollinated by | isolate | keeps
+| beans, peas, lettuce, tomato | self | 3–15 m | 3–5 yr
+| pepper | self + insects | 150 m | 2 yr
+| squash, cucumber, melon | insects | 800 m | 4–6 yr
+| maize | wind | 250 m+ | 2 yr
+| cabbage family, carrot, beet | insects, wind; year 2 | 800 m | 3–4 yr
+| onion, leek | insects; year 2 | 800 m | 1 yr
+[]
+> Save from the **best** plants. Dry until seed snaps, not bends; store cool, dark, dry (jar + dry rice). **F1 hybrids don't breed true**; heirlooms do. Squash cross within a species: 1 variety each of *C. pepo*, *maxima*, *moschata*. **Germination test:** 10 seeds in a damp paper towel in a bag, kept warm; 8 sprouted at 7–10 days = 80 %, sow thicker.
+|# COMPOST
+| **Mix** ≈ 2–3 parts brown (leaves, straw, card) to 1 part green (scraps, grass, manure) by volume, C:N ≈ 30:1, damp as a wrung sponge. **Hot pile** ≥ 1 m³ at 55–65 °C for 15 days, turned 5×, kills most pathogens and weed seed (US EPA 503). **Human waste** only after 1–2 years' storage (WHO); never on raw-eaten root crops.
+|# SOIL pH · MOST VEGETABLES LIKE 6.0–7.0
+| **< 5.5 acid** (heather, moss, pine): ground limestone 200–400 g/m² or wood ash 100–200 g/m². **Over 7.5 alkaline** (chalk, desert): sulphur, pine needles, lots of compost. Test: soil + vinegar fizzes = alkaline.
+|# FREE FERTILISER · ROUGH N–P–K %
+|h source | N–P–K | use
+| urine, fresh | 0.6–1 % N | 1:10 in water, on soil; stop 1 month before harvest
+| chicken manure | 1.1–0.8–0.5 | "hot": compost or age 6 months
+| cow · horse manure | 0.6–0.2–0.5 | aged; spread 2–5 cm
+| wood ash | 0–1–3 + lime | light dusting; not on potatoes
+| bone meal | 3–15–0 | slow phosphorus: burn bones, crush
+| beans, peas, clover | 5–20 g N/m² | green manure: dig in before hungry crops
+~ Seed Savers Exchange; extension soil guides; US EPA 40 CFR 503; WHO *Safe use of wastewater, excreta and greywater* (2006).
+@see SV-18, SV-14, SV-20
+
+@page SV-20 | KEEPING ANIMALS | Livestock turn grass, scraps and bugs into eggs, milk and meat. They also eat every day you do.
+@jp 家畜
+@opt index=livestock;chickens;goats;rabbits;pigs;gestation;incubation;animal temperature;zoonoses;milk pasteurising
+|# SPECIES AT A GLANCE
+|h animal | gestation | ready | gives · water/day
+| chicken | 21 d (egg) | lays 18–22 wk | 150–300 eggs/yr · 0.2–0.5 L
+| duck | 28 d | lays 20–26 wk | eggs, eats slugs · 0.5–1 L
+| quail | 17–18 d | lays 6–8 wk | eggs in a cage · 0.05 L
+| goose · turkey | 30 · 28 d | 6–7 mo | meat, alarm · 0.5–1 L
+| rabbit | 31 d | meat 10 wk | 6–10 kits, 4–5×/yr · ≤ 1 L
+| goat | 150 d | breeds 8 mo | 1–4 L milk/day · 4–15 L
+| sheep | 147 d | breeds 7 mo | wool, meat, milk · 4–10 L
+| pig | 114 d | 100 kg at 6 mo | meat, lard · 6–20 L
+| cattle | 283 d | breeds 15 mo | 10–30 L milk · 40–150 L
+| horse · donkey | 340 · 365 d | works 3 yr | draft, transport · 20–60 L
+| dog · cat | 63 · 65 d | — | guard, hunt, mice
+|# NORMAL RECTAL TEMPERATURE °C
+| dog 37.9–39.9 · cat 38.1–39.2 · goat 38.5–39.7 · sheep 38.3–39.9 · pig 38.7–39.8 · rabbit 38.6–40.1 · cattle 36.7–39.1 · horse 37.2–38.2 · chicken 40.6–43.0
+1. **Feed:** grazers eat 2–4 % of body weight a day as dry matter. A hen eats 110–130 g/day; free range halves it in summer.
+2. **Space:** hens 0.3–0.4 m² inside + 1 m² run each, 1 nest per 4–5 hens, 20–25 cm of roost each. Rabbit hutch ≥ 0.7 m².
+3. **Predators** take more stock than disease. Shut the coop every dusk; bury wire 30 cm.
+4. **Breeding:** keep the best; no father × daughter; swap males with a neighbour every few years.
+5. **Eggs:** hens lay well with 14–16 h of light, less each year after the second. Unwashed eggs keep 2–3 weeks unchilled; washing strips the protective bloom.
+6. **Slaughter:** no feed 12 h; stun or kill fast, bleed out, chill fast. **Never eat an animal that died sick.**
+[]
+> **Zoonoses:** wash hands after handling (Salmonella from chicks; Q fever, orf from goats and sheep; brucellosis, TB from raw milk). **Pasteurise milk:** 72 °C 15 s or 63 °C 30 min. Any mammal bite: rabies (EM-14).
+? A goat will eat anything except what you bought it to clear.
+~ Merck Veterinary Manual (ranges); USDA and extension livestock guides; FAO.
+@see SV-18, SV-19, SV-12, EM-14
+
+@page SV-21 | WATER FOR A HOUSEHOLD | 15 litres a person a day is the survival line. Catch it, store it dark, dose it.
+@jp 水道
+@opt index=rainwater harvesting;water storage;bleach dosing;chlorine;calcium hypochlorite;SODIS;biosand filter;first flush;water tank sizing
+|# HOW MUCH
+| **Drink** 2.5–3 L/person/day, × 2 in heat or hard work · **minimum total 15 L** (drink, cook, basic hygiene; Sphere) · comfortable 50–100 L; a flush uses 6–9 L. **Tank** = people × L/day × longest dry spell: 4 × 15 L × 60 d = **3 600 L**.
+|# ROOF CATCHMENT · 1 mm OF RAIN ON 1 m² = 1 LITRE
+1. **Supply** = roof plan area (m², not slope) × rain (mm) × efficiency: metal 0.8–0.9, tile 0.75–0.9, shingle 0.7–0.85, thatch 0.2–0.5. 50 m² × 600 mm × 0.8 = **24 000 L/yr**.
+2. **First flush:** divert the first 0.4–2 L per m² of roof (droppings, dust).
+3. **Tank:** opaque, covered, screened, food-grade (HDPE ♴). Outlet 10 cm above the floor.
+4. Not from lead flashing or treated wood. Clean gutters before the rains.
+|# CHLORINE · PLAIN UNSCENTED BLEACH, 5–6 % (US EPA)
+|h water | clear | cloudy*
+| 1 L | 2 drops | 4 drops
+| 4 L (1 US gal) | 8 drops (⅛ tsp) | 16 drops (¼ tsp)
+| 20 L | ½ tsp (2.5 mL) | 1 tsp (5 mL)
+| 200 L drum | 20 mL | 40 mL
+| 1 000 L tank | 100 mL | 200 mL
+[]
+> Stir, wait **30 min**: a faint chlorine smell = done; none → dose again, wait 15 min. **8.25 % bleach: ¾ of these amounts.** *Settle and cloth-filter cloudy water first. No scented or splash-less bleach; bleach loses ≈ 20 % a year.
+|# OTHER WAYS
+| pool shock | calcium hypochlorite 65–70 %: 1 heaped tsp (≈ 7 g) in 7.5 L = stock; then 1 part stock to 100 water. Oxidiser: keep from fuel, acid
+| boil | rolling boil 1 min; **3 min above 2 000 m** (CDC)
+| SODIS | clear PET ≤ 2 L, full sun 6 h (2 days if cloudy); water clear enough to read print through
+| biosand | slow sand + biofilm: most bacteria and protozoa out, not chemicals; ripen 2–3 wk, still disinfect
+| storage | rotate every 6 months, date it; dip with a handled cup, never hands
+| latrine | ≥ 30 m from a well; pit floor ≥ 1.5 m above the water table (Sphere)
+~ Sphere Handbook 2018; US EPA *Emergency Disinfection of Drinking Water* (2023); CDC; WHO SODIS; CAWST biosand manual.
+@see SV-04, SV-05, CR-15
+
+@page SV-22 | SCALES OF DISASTER | Every catastrophe has a number. Learn it before the catastrophe.
+@jp 震度
+@opt index=Mercalli;earthquake magnitude;Saffir-Simpson;hurricane categories;Enhanced Fujita;tornado scale;UV index;dew point;avalanche danger
+|# EARTHQUAKE MAGNITUDE (ENERGY) · PER YEAR WORLDWIDE (USGS)
+| **8+** ≈ 1 · **7–7.9** ≈ 15 · **6–6.9** ≈ 134 · **5–5.9** ≈ 1 300 · **4–4.9** ≈ 13 000. One step = × 10 ground motion, × 32 energy; two steps = × 1 000 energy. M9: Sumatra 2004, Tōhoku 2011.
+|# MODIFIED MERCALLI INTENSITY · SHAKING WHERE YOU ARE
+|h | felt | damage
+| I–III | not felt → like a passing truck | none
+| IV–V | by all; dishes rattle, sleepers wake | plaster cracks, objects fall
+| VI | frightening; hard to walk | furniture moves
+| VII | hard to stand | weak buildings badly damaged
+| VIII | panic | ordinary buildings partly collapse
+| IX–X | thrown about | well-built buildings shifted or destroyed
+| XI–XII | — | few structures stand; ground in waves
+|# HURRICANE · TYPHOON · SAFFIR–SIMPSON (1-MIN SUSTAINED WIND)
+|h cat | km/h | kn | damage
+| 1 | 119–153 | 64–82 | roofs, trees; power out days
+| 2 | 154–177 | 83–95 | extensive; power out weeks
+| 3 | 178–208 | 96–112 | devastating (major)
+| 4 | 209–251 | 113–136 | catastrophic; uninhabitable weeks
+| 5 | ≥ 252 | ≥ 137 | most framed homes destroyed
+[]
+~ **Storm surge and flooding kill more than wind.** Run from water, hide from wind.
+|# TORNADO · ENHANCED FUJITA (3-S GUST, km/h)
+| EF0 105–137 · EF1 138–177 · EF2 178–217 · EF3 218–266 · EF4 267–322 · **EF5 > 322**. Lowest floor, interior room, no windows, cover your head.
+|# UV INDEX · DEW POINT · AVALANCHE
+| **UV** 0–2 low · 3–5 moderate: shade at noon · 6–7 high: cover, SPF 30+ · 8–10 very high: fair skin burns < 15 min · **11+ extreme**; snow reflects up to 80 %.
+| **Dew point** < 10 °C dry · 10–15 comfortable · 16–18 sticky · 19–21 muggy · 22–24 oppressive · **> 24 dangerous for exertion**: sweat can't evaporate.
+| **Avalanche** 1 low · 2 moderate · **3 considerable** (most deaths) · 4 high · 5 very high. Slopes of 30–45° slide; < 30° rarely.
+~ USGS; NOAA/NHC; NWS (EF scale); WHO/WMO UV index; EAWS / avalanche.org.
+@see SV-15, SV-16

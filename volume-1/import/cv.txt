@@ -1,0 +1,789 @@
+
+@page CV-01 | LENGTH | 
+Both directions, every line. No wasted columns. imperial → metric metric → imperial
+| 23 | 1 in = 25.4 mm exact
+| 132 | 1 cm = 0.3937 in
+| 23 | 1 ft = 30.48 cm = 12 in
+| 132 | 1 m = 3.2808 ft = 39.37 in
+| 23 | 1 yd = 0.9144 m
+| 132 | 1 m = 1.0936 yd
+| 23 | 1 mi = 1.6093 km
+| 132 | 1 km = 0.6214 mi
+| 23 | 1 nmi = 1.852 km exact
+| 132 | 1 km = 0.5400 nmi
+km → mi mi → km
+| 23 | 5
+| 72 | 3.11
+| 127 | |
+| 145 | 5
+| 190 | 8.05
+| 23 | 10
+| 72 | 6.21
+| 127 | |
+| 145 | 10
+| 190 | 16.09
+| 23 | 20
+| 72 | 12.43
+| 127 | |
+| 145 | 20
+| 190 | 32.19
+| 23 | 50
+| 72 | 31.07
+| 127 | |
+| 145 | 50
+| 190 | 80.47
+| 23 | 100
+| 72 | 62.14
+| 127 | |
+| 145 | 100
+| 190 | 160.93
+
+## RULE OF THUMB
+> km → mi: multiply by **0.6**. mi → km: multiply by **1.6** (×8÷5). Good to ~4%.
+~ A nautical mile is one minute of latitude — that is why knots and charts agree.
+@see CV-04, CV-05
+
+@page CV-02 | AREA & VOLUME | 
+Land in hectares, fuel in liters, arguments in acres. imperial → metric metric → imperial
+| 23 | 1 acre = 4,046.86 m²
+| 108 | 1 ha = 10,000 m² = 2.4711 acres
+| 23 | 1 mi² = 2.5900 km²
+| 108 | 1 km² = 0.3861 mi² = 100 ha
+| 23 | 1 ft² = 929.03 cm²
+| 108 | 1 m² = 10.7639 ft²
+| 23 | 1 US gal = 3.78541 L
+| 108 | 1 L = 0.26417 US gal = 61.02 in³
+| 23 | 1 UK gal = 4.54609 L
+| 108 | 1 US fl oz = 29.5735 mL
+| 23 | 1 ft³ = 28.3168 L
+| 108 | 1 m³ = 264.172 US gal = 35.3147 ft³
+
+## RULE OF THUMB
+> A US gallon is about **3.8 L**; a UK gallon about **4.5 L** — a 20% gap that ruins fuel-economy comparisons across the Atlantic.
+~ The US gallon is 231 in³ by 18th-century English law. The UK gallon is 10 lb of water. Neither is metric; both are forever.
+@see CV-09, CV-08
+
+@page CV-03 | MASS & WEIGHT | 
+Kilograms are mass. Pounds are force wearing a costume. imperial → metric metric → imperial
+| 23 | 1 oz = 28.3495 g
+| 123 | 1 g = 0.035274 oz
+| 23 | 1 lb = 453.592 g = 16 oz
+| 123 | 1 kg = 2.20462 lb
+| 23 | 1 stone = 6.3503 kg = 14
+| 123 | 1 t (metric) = 1,000 kg = 2,204.6
+| 23 | lb
+| 123 | lb
+| 23 | 1 US ton = 907.185 kg
+| 123 | 1 UK ton = 1,016.05 kg
+kg → lb lb → kg
+| 23 | 50
+| 73 | 110.2
+| 136 | |
+| 156 | 110
+| 203 | 49.9
+| 23 | 60
+| 73 | 132.3
+| 136 | |
+| 156 | 130
+| 203 | 59.0
+| 23 | 70
+| 73 | 154.3
+| 136 | |
+| 156 | 150
+| 203 | 68.0
+| 23 | 80
+| 73 | 176.4
+| 136 | |
+| 156 | 180
+| 203 | 81.6
+| 23 | 90
+| 73 | 198.4
+| 136 | |
+| 156 | 200
+| 203 | 90.7
+| 23 | 100
+| 73 | 220.5
+| 136 | |
+| 156 | 220
+| 203 | 99.8
+luggage weight
+| 23 | checked bag (typical max)
+| 157 | 23 kg = 50.7 lb
+| 23 | carry-on (typical)
+| 157 | 7–10 kg = 15–22 lb
+| 23 | 1 liter of water
+| 157 | 1 kg = 2.2 lb
+
+## RULE OF THUMB
+> kg → lb: **double it and add 10%** (70 kg → 140 + 14 = 154 lb). Reversible and fast.
+@see CV-01
+
+@page CV-04 | TEMPERATURE | 
+The formula page. Learn it once, table forever.
+
+## FORMULAS
+| 98 | °F = °C × 9⁄5 + 32
+| 94 | °C = (°F − 32) × 5⁄9
+| 105 | K = °C + 273.15
+
+## °C→°F
+feels like
+
+## °F→°C
+| 23 | −40 → −40
+| 86 | they meet here
+| 181 | |
+| 192 | 32 → 0
+| 23 | 0 → 32
+| 86 | freezing
+| 181 | |
+| 192 | 50 → 10
+| 23 | 10 → 50
+| 86 | jacket
+| 181 | |
+| 192 | 68 → 20
+| 23 | 20 → 68
+| 86 | room
+| 181 | |
+| 192 | 77 → 25
+| 23 | 30 → 86
+| 86 | hot
+| 181 | |
+| 192 | 86 → 30
+| 23 | 37 → 98.6
+| 86 | body
+| 181 | |
+| 192 | 98.6 → 37
+| 23 | 80 → 176
+| 86 | sauna
+| 181 | |
+| 192 | 176 → 80
+| 23 | 100 → 212
+| 86 | boiling
+| 181 | |
+| 192 | 212 → 100
+kelvin
+
+## = °C
+| 23 | 0 K — absolute zero
+| 200 | −273.15
+| 23 | 273.15 K — water freezes
+| 200 | 0
+| 23 | ~293 K — room
+| 200 | ~20
+| 23 | 310 K — body
+| 200 | 37
+| 23 | 373.15 K — water boils
+| 200 | 100
+
+## RULE OF THUMB
+> °C → °F: **double and add 30** (20 °C → 70 °F, true 68). Within a couple degrees above freezing — fine for weather, never for chemistry.
+| 34 | EX  22 °C room: 22 × 9⁄5 = 39.6; + 32 = 71.6 °F. Rule of thumb: 44 + 30 =
+> 74. Close enough to dress for.
+@see CV-08, EM-12
+
+@page CV-05 | SPEED & PACE | 
+For speed limits, splits, and tailwind lies. imperial → metric metric → imperial
+| 23 | 1 mph = 1.60934 km/h
+| 129 | 1 km/h = 0.621371 mph
+| 23 | 1 knot = 1.852 km/h exact
+| 129 | 1 m/s = 3.6 km/h = 2.23694 mph
+| 23 | 1 ft/s = 1.09697 km/h
+| 129 | 1 knot = 1.15078 mph
+km/h → mph mph → km/h
+| 23 | 30
+| 86 | 18.6
+| 130 | |
+| 146 | 20
+| 202 | 32.2
+| 23 | 50
+| 86 | 31.1
+| 130 | |
+| 146 | 40
+| 202 | 64.4
+| 23 | 80
+| 86 | 49.7
+| 130 | |
+| 146 | 60
+| 202 | 96.6
+| 23 | 100
+| 86 | 62.1
+| 130 | |
+| 146 | 70
+| 202 | 112.7
+| 23 | 120
+| 86 | 74.6
+| 130 | |
+| 146 | 80
+| 202 | 128.7
+| 23 | 130
+| 86 | 80.8
+| 130 | |
+| 146 | 90
+| 202 | 144.8
+min/km → min/mi
+| 23 | 4:00
+| 156 | 6:26
+| 23 | 5:00
+| 156 | 8:03
+| 23 | 6:00
+| 156 | 9:39
+| 23 | 7:00
+| 156 | 11:16
+| 23 | 8:00
+| 156 | 12:53
+~ Pace converts with the same 1.60934 factor — a 5:00/km is an 8:03/mi, which is why your watch and your friend disagree.
+highway limit
+| 23 | Germany (advisory)
+| 136 | 130 km/h
+| 23 | France
+| 136 | 130 · 110 in rain
+| 23 | United Kingdom
+| 136 | 70 mph = 113 km/h
+| 23 | USA
+| 136 | 65–80 mph (varies)
+| 23 | Japan
+| 136 | 100 km/h
+| 23 | Finland
+| 136 | 120 · 100 in winter
+| 23 | Australia
+| 136 | 100–110 km/h
+@see CV-01, EM-19
+
+@page CV-06 | PRESSURE | 
+Tires, weather, and why your gauge has two scales. imperial → metric metric → imperial
+| 23 | 1 psi = 6.89476 kPa
+| 111 | 1 bar = 100 kPa = 14.5038 psi
+| 23 | 1 inHg = 3.38639 kPa
+| 111 | 1 atm = 101.325 kPa = 14.6959 psi
+| 23 | 1 torr = 133.322 Pa
+| 111 | 1 kPa = 0.145038 psi
+tire psi bar kPa
+| 23 | car (typical)
+| 111 | 30–35
+| 155 | 2.1–2.4
+| 205 | 207–241
+| 23 | road bike
+| 111 | 80–120
+| 155 | 5.5–8.3
+| 205 | 550–830
+| 23 | mountain bike
+| 111 | 25–35
+| 155 | 1.7–2.4
+| 205 | 170–240
+weather
+| 23 | 29.53 inHg
+| 145 | 1,000 hPa
+| 23 | 29.92 inHg
+| 145 | 1,013 hPa
+| 23 | 30.30 inHg
+| 145 | 1,026 hPa
+~ Every 10 m of seawater adds about 1 atm (101 kPa) — your ears are the gauge. Standard atmosphere is 1,013.25 hPa.
+
+## RULE OF THUMB
+> 1 bar ≈ **15 psi** ≈ **100 kPa**. Check pressures **cold** — driving heats tires and adds ~4 psi of lies. The correct value is on the door jamb, not the tire sidewall (that number is the max).
+@see EM-22
+
+@page CV-07 | ENERGY & POWER | 
+Watts are speed, watt-hours are distance. imperial → metric metric → imperial
+| 23 | 1 BTU = 1,055.06 J
+| 117 | 1 kWh = 3.6 MJ = 3,412 BTU
+| 23 | 1 hp = 745.7 W
+| 117 | 1 kcal (food Cal) = 4.184 kJ
+| 23 | 1 ft·lb = 1.35582 J
+| 117 | 1 W = 1 J/s
+fuel
+
+## ≈ MJ/L
+≈ kWh/L
+| 23 | gasoline
+| 114 | 34.2
+| 178 | 9.5
+| 23 | diesel
+| 114 | 38.6
+| 178 | 10.7
+| 23 | E85
+| 114 | 25.2
+| 178 | 7.0
+battery
+
+## V
+≈ mAh
+| 23 | AA
+| 114 | 1.5
+| 164 | 2,500
+| 23 | AAA
+| 114 | 1.5
+| 164 | 1,000
+| 23 | C
+| 114 | 1.5
+| 164 | 8,000
+| 23 | D
+| 114 | 1.5
+| 164 | 18,000
+| 23 | 9V
+| 114 | 9
+| 164 | 550
+| 23 | CR2032
+| 114 | 3
+| 164 | 225
+| 23 | 18650
+| 114 | 3.7
+| 164 | 3,000
+| 23 | USB
+| 114 | 5
+| 164 | —
+~ mAh is how much charge; V is the push. A 3,000 mAh 18650 holds about 11 Wh (3.7 V × 3 Ah). A food "calorie" is a kilocalorie — the capital C is doing load-bearing work. Your 1,800 kcal day is 7.5 MJ.
+@see CV-09, EM-15
+
+@page CV-08 | COOKING MEASURES | 
+Cups are volume. Grams are truth. Weigh everything. US → metric metric → US
+| 23 | 1 US cup = 236.6 mL
+| 155 | 100 mL = 0.423 cup
+| 23 | 1 tbsp = 14.8 mL = 3 tsp
+| 155 | 250 mL = 1.06 cup
+| 23 | 1 tsp = 4.93 mL
+| 155 | 1 L = 4.227 cups
+| 23 | 1 US fl oz = 29.6 mL
+| 155 | 500 mL = 2.11 cups
+ingredient 1 cup ≈
+| 23 | water / milk
+| 151 | 236 g
+| 23 | flour
+| 151 | 120–130 g
+| 23 | sugar
+| 151 | 200 g
+| 23 | brown sugar (packed)
+| 151 | 220 g
+| 23 | butter
+| 151 | 227 g (2 sticks)
+| 23 | oil
+| 151 | 218 g
+| 23 | oats (rolled)
+| 151 | 90 g
+| 23 | rice (uncooked)
+| 151 | 185 g
+| 23 | honey
+| 151 | 340 g
+
+## °F
+
+## °C
+gas mark
+| 23 | 300
+| 79 | 150
+| 135 | 2
+| 23 | 325
+| 79 | 165
+| 135 | 3
+| 23 | 350
+| 79 | 175
+| 135 | 4
+| 23 | 375
+| 79 | 190
+| 135 | 5
+| 23 | 400
+| 79 | 200
+| 135 | 6
+| 23 | 425
+| 79 | 220
+| 135 | 7
+| 23 | 450
+| 79 | 230
+| 135 | 8
+~ A US tablespoon is 14.8 mL; an Australian one is 20 mL. Recipes do not warn you about this.
+@see CV-04, EM-15
+
+@page CV-09 | FUEL ECONOMY | 
+Liters per hundred kilometers vs miles per gallon: the translator.
+
+## FORMULAS
+| 78 | mpgUS = 235.214 ÷ (L/100km)
+| 83 | L/100km = 235.214 ÷ mpgUS
+L/100km → mpg US → mpg UK
+| 23 | 4
+| 95 | 58.8
+| 174 | 70.6
+| 23 | 5
+| 95 | 47.0
+| 174 | 56.5
+| 23 | 6
+| 95 | 39.2
+| 174 | 47.1
+| 23 | 7
+| 95 | 33.6
+| 174 | 40.3
+| 23 | 8
+| 95 | 29.4
+| 174 | 35.3
+| 23 | 9
+| 95 | 26.1
+| 174 | 31.4
+| 23 | 10
+| 95 | 23.5
+| 174 | 28.2
+| 23 | 12
+| 95 | 19.6
+| 174 | 23.5
+| 23 | 15
+| 95 | 15.7
+| 174 | 18.8
+
+## RULE OF THUMB
+> UK mpg ≈ US mpg × **1.2** — the imperial gallon is bigger. A British 40 mpg car is an American 33 mpg car. Same car, smugger number.
+| 34 | EX  Rental does 6.5 L/100km: 235.214 ÷ 6.5 = 36.2 mpg US.
+L/100km 40 L tank 60 L tank
+| 23 | 5
+| 96 | 800 km
+| 173 | 1,200 km
+| 23 | 7
+| 96 | 571 km
+| 173 | 857 km
+| 23 | 10
+| 96 | 400 km
+| 173 | 600 km
+| 23 | 15
+| 96 | 267 km
+| 173 | 400 km
+@see CV-02
+
+@page CV-10 | DATA SIZES | 
+The gigabyte you bought is not the gibibyte you got. SI (decimal) = binary
+| 23 | 1 kB = 1,000 B
+| 104 | =
+| 114 | 1 KiB = 1,024 B = 2¹⁰
+| 23 | 1 MB = 10⁶ B
+| 104 | =
+| 114 | 1 MiB = 1,048,576 B = 2²⁰
+| 23 | 1 GB = 10⁹ B
+| 104 | =
+| 114 | 1 GiB = 2³⁰ B
+| 23 | 1 TB = 10¹² B
+| 104 | =
+| 114 | 1 TiB = 2⁴⁰ B
+
+## RULE OF THUMB
+> Drive makers sell in **SI** (1 TB = 10¹²), operating systems report in **binary** — so a “1 TB” drive shows as **931 GiB**. Nobody is stealing; everybody is rounding. thing ≈ size
+| 23 | photo (phone)
+| 176 | 3–8 MB
+| 23 | song (mp3/aac)
+| 176 | 8–12 MB
+| 23 | music streaming (1 hr)
+| 176 | 40–70 MB
+| 23 | podcast (1 hr)
+| 176 | 30–60 MB
+| 23 | HD film
+| 176 | 3–6 GB
+| 23 | 4K video
+| 176 | 20–30 GB/hr
+
+## DOWNLOAD TIME
+| 38 | seconds = megabytes × 8 ÷ megabits per second
+file 10 Mbps 50 Mbps 200 Mbps
+| 23 | 100 MB
+| 72 | 80 s
+| 128 | 16 s
+| 192 | 4 s
+| 23 | 1 GB
+| 72 | ≈13 min
+| 128 | ≈2.7 min
+| 192 | 40 s
+| 23 | 5 GB
+| 72 | ≈67 min
+| 128 | ≈13 min
+| 192 | ≈3.3 min
+@see CV-12
+
+@page CV-11 | CLOTHING & SHOE SIZES | 
+Approximate. Brands lie. Try things on. mondo (cm)
+
+## EU
+
+## UK
+US men's US women's
+| 23 | 24.5
+| 84 | 39
+| 113 | 6
+| 142 | 7
+| 192 | 8.5
+| 23 | 25.0
+| 84 | 40
+| 113 | 6.5
+| 142 | 7.5
+| 192 | 9
+| 23 | 25.5
+| 84 | 41
+| 113 | 7
+| 142 | 8
+| 192 | 9.5
+| 23 | 26.0
+| 84 | 42
+| 113 | 7.5
+| 142 | 8.5
+| 192 | 10
+| 23 | 26.5
+| 84 | 42.5
+| 113 | 8
+| 142 | 9
+| 192 | 10.5
+| 23 | 27.0
+| 84 | 43
+| 113 | 8.5
+| 142 | 9.5
+| 192 | 11
+| 23 | 27.5
+| 84 | 44
+| 113 | 9
+| 142 | 10
+| 192 | 11.5
+| 23 | 28.0
+| 84 | 45
+| 113 | 9.5
+| 142 | 10.5
+| 192 | 12
+| 23 | 28.5
+| 84 | 45.5
+| 113 | 10
+| 142 | 11
+| 192 | 12.5
+| 23 | 29.0
+| 84 | 46
+| 113 | 10.5
+| 142 | 11.5
+| 192 | 13
+kids' mondo (cm)
+
+## EU
+US kids
+| 23 | 14–16
+| 147 | 24–26
+| 197 | 8–10
+| 23 | 16–18
+| 147 | 27–29
+| 197 | 11–13
+| 23 | 18–20
+| 147 | 30–32
+| 197 | 1–3
+| 23 | 20–22
+| 147 | 33–35
+| 197 | 4–5
+alpha chest (in) chest (cm)
+| 23 | XS
+| 76 | 32–34
+| 162 | 81–86
+| 23 | S
+| 76 | 34–36
+| 162 | 86–91
+| 23 | M
+| 76 | 38–40
+| 162 | 96–102
+| 23 | L
+| 76 | 42–44
+| 162 | 107–112
+| 23 | XL
+| 76 | 46–48
+| 162 | 117–122
+| 23 | 2XL
+| 76 | 50–52
+| 162 | 127–132
+head (cm) hat US/UK
+| 23 | 55
+| 137 | 6⅞
+| 23 | 56
+| 137 | 7
+| 23 | 57
+| 137 | 7⅛
+| 23 | 58
+| 137 | 7¼
+| 23 | 59
+| 137 | 7⅜
+| 23 | 60
+| 137 | 7½
+@see CV-04
+
+@page CV-12 | PAPER · NUMERALS · PREFIXES | 
+Three tiny references, one page, zero excuses. A-series mm
+
+## US
+in / mm
+| 23 | A0
+| 59 | 841 × 1189
+| 112 | |
+| 121 | Letter
+| 154 | 8.5 × 11 / 216 × 279
+| 23 | A1
+| 59 | 594 × 841
+| 112 | |
+| 121 | Legal
+| 154 | 8.5 × 14 / 216 × 356
+| 23 | A2
+| 59 | 420 × 594
+| 112 | |
+| 23 | A3
+| 59 | 297 × 420
+| 112 | |
+| 23 | A4
+| 59 | 210 × 297
+| 112 | |
+| 23 | A5
+| 59 | 148 × 210
+| 112 | |
+| 23 | A6
+| 59 | 105 × 148
+| 112 | |
+numeral value rule
+| 23 | I V X
+| 51 | 1 5 10
+| 106 | |smaller before larger = subtract: IV =
+| 113 | 4
+| 23 | L C D
+| 51 | 50 100 500
+| 106 | |never repeat V, L, D; max three in a
+| 23 | M
+| 51 | 1000
+| 113 | row
+| 23 | 2026
+| 51 | MMXXVI
+| 106 | |1999 = MCMXCIX
+prefix 10**ⁿ** prefix 10**ⁿ**
+| 23 | yotta Y
+| 96 | 24
+| 130 | |
+| 146 | yocto y
+| 220 | −24
+| 23 | zetta Z
+| 96 | 21
+| 130 | |
+| 146 | zepto z
+| 220 | −21
+| 23 | exa E
+| 96 | 18
+| 130 | |
+| 146 | atto a
+| 220 | −18
+| 23 | peta P
+| 96 | 15
+| 130 | |
+| 146 | femto f
+| 220 | −15
+| 23 | tera T
+| 96 | 12
+| 130 | |
+| 146 | pico p
+| 220 | −12
+| 23 | giga G
+| 96 | 9
+| 130 | |
+| 146 | nano n
+| 220 | −9
+| 23 | mega M
+| 96 | 6
+| 130 | |
+| 146 | micro µ
+| 220 | −6
+| 23 | kilo k
+| 96 | 3
+| 130 | |
+| 146 | milli m
+| 220 | −3
+| 23 | hecto h
+| 96 | 2
+| 130 | |
+| 146 | centi c
+| 220 | −2
+| 23 | deca da
+| 96 | 1
+| 130 | |
+| 146 | deci d
+| 220 | −1
+@see MA-04, CV-10
+
+@page CV-13 | TORQUE & FORCE | 
+Twisting vs pushing. The rental manual speaks newton-meters. torque ↔
+| 23 | 1 N·m = 0.738 ft·lb
+| 136 | 1 ft·lb = 1.356 N·m
+| 23 | 1 kgf·m = 9.807 N·m
+| 136 | 100 N·m = 73.8 ft·lb
+force ↔
+| 23 | 1 N = 0.225 lbf
+| 139 | 1 lbf = 4.448 N
+| 23 | 1 kgf = 9.807 N
+| 139 | 10 lbf = 44.5 N
+tire pressure ↔
+| 23 | 1 psi = 6.895 kPa = 0.0689 bar
+| 145 | 1 bar = 14.50 psi = 100 kPa
+| 23 | 32 psi = 2.2 bar
+| 145 | 35 psi = 2.4 bar
+load index max per tire speed max km/h
+| 23 | 91
+| 82 | 615 kg
+| 151 | |
+| 163 | Q
+| 199 | 160
+| 23 | 94
+| 82 | 670 kg
+| 151 | |
+| 163 | S
+| 199 | 180
+| 23 | 95
+| 82 | 690 kg
+| 151 | |
+| 163 | T
+| 199 | 190
+| 23 | 97
+| 82 | 730 kg
+| 151 | |
+| 163 | H
+| 199 | 210
+| 23 | 98
+| 82 | 750 kg
+| 151 | |
+| 163 | V
+| 199 | 240
+| 23 | 100
+| 82 | 800 kg
+| 151 | |
+| 163 | W
+| 199 | 270
+| 23 | 104
+| 82 | 900 kg
+| 151 | |
+| 163 | Y
+| 199 | 300
+
+## LUG NUTS
+> Passenger cars typically **110–130 N·m** (80–95 ft·lb), star pattern, re- torque after 50 km. This page is a translator — the torque spec lives in the owner's manual, not here.
+~ Tire pressure: use the **door-jamb sticker**, not the sidewall max. The sidewall number is what the tire survives, not what the car wants.
+@see CV-05, TR-01
+
+@page CV-14 | TIME ZONES & DST | 
+The offset on the country card is standard time. The second number is DST. rule
+| 23 | UTC+1/+2 on a
+| 80 | standard UTC+1, daylight UTC+2 — see DST below
+| 23 | card
+| 23 | no second
+| 80 | no daylight saving observed (or none at press
+| 23 | number
+| 80 | time)
+| 23 | half/quarter
+| 80 | +5:45 Nepal, +9:30 Adelaide — the world is not
+| 23 | offsets
+| 80 | on the hour
+| 23 | date line
+| 80 | UTC+14 Kiribati to UTC−12 — crossing it moves
+| 80 | the date, not the clock face
+DST changeover
+| 23 | EU / UK
+| 91 | last Sunday of March → last Sunday of
+| 91 | October
+| 23 | US / Canada
+| 91 | second Sunday of March → first Sunday of
+| 91 | November
+| 23 | southern
+| 91 | roughly October → March/April (opposite
+| 23 | hemisphere
+| 91 | season)
+
+## THE TRAP
+> DST starts and ends on **different weekends** in the US and EU — there are 2–3 weeks a year when the usual offset between them is wrong by an hour. Meeting across the Atlantic in late March or late October? Check the actual date.
+@see TR-01, CV-05

@@ -1,0 +1,188 @@
+
+@page MP-01 | WORLD — POLITICAL | 
+Robinson projection. Dots mark the major cities, listed below with coordinates.
+**G****R****E****E****N****L****A****N****D**
+**R****U****S****S****I****A** Moscow
+**C****A****N****A****D****A** Paris London
+**K****A****Z****A****K****H****S****T****A****N**
+**M****O****N****G****O****L****I****A** New York Beijing
+**J****A****P****A****N**
+**U****N****I****T****E****D**
+**S****T****A****T****E****S**
+**T****U****R****K****E****Y** Tokyo Shanghai
+**I****R****A****N**
+**C****H****I****N****A** Delhi
+**L****I****B****Y****A**
+**A****L****G****E****R****I****A** Dubai
+**E****G****Y****P****T** Hong Kong
+**M****E****X****I****C****O** Mexico City
+**S****A****U****D****I**
+**A****R****A****B****I****A**
+**I****N****D****I****A** Bangkok
+**S****U****D****A****N**
+**N****I****G****E****R****I****A** Lagos
+**E****T****H****I****O****P****I****A**
+**C****O****L****O****M****B****I****A** Nairobi Singapore
+**I****N****D****O****N****E****S****I****A**
+**D****R**
+**C****O****N****G****O**
+**P****E****R****U**
+**B****R****A****Z****I****L**
+**A****N****G****O****L****A** São Paulo Johannesburg
+**A****U****S****T****R****A****L****I****A**
+**S****O****U****T****H**
+**A****F****R****I****C****A** Buenos Aires Sydney
+**A****R****G****E****N****T****I****N****A**
+**C****H****I****L****E** 150°W 120°W 90°W 60°W 30°W
+**A****N****T****A****R****C****T****I****C****A** 0° 30°E 60°E 90°E 120°E 150°E 180°E
+~ ● major city · thin gray lines: graticule. Outlines: Natural Earth 1:50m. Small islands generalized at page scale.
+London 51.5°N 0.1°W Paris 48.9°N 2.4°E Moscow 55.8°N 37.6°E New York 40.7°N 74.0°W Mexico City 19.4°N 99.1°W São Paulo 23.6°S 46.6°W Buenos Aires 34.6°S 58.4°W Lagos 6.5°N 3.4°E Nairobi 1.3°S 36.8°E Johannesburg 26.2°S 28.0°E Dubai 25.2°N 55.3°E Delhi 28.6°N 77.2°E Bangkok 13.8°N 100.5°E Singapore 1.4°N 103.8°E Hong Kong 22.3°N 114.2°E Shanghai 31.2°N 121.5°E Beijing 39.9°N 116.4°E Tokyo 35.7°N 139.7°E Sydney 33.9°S 151.2°E
+
+## READING COORDINATES
+> 48.9°N 2.4°E = 48.9 degrees north of the equator, 2.4 east of Greenwich. One degree of latitude ≈ 111 km everywhere. One degree of longitude ≈ 111 km × cos(latitude) — about 79 km at Paris, shrinking to zero at the poles. That is why Greenland looks continent-sized up here: the Robinson projection compromises, it does not lie as badly as Mercator, but high latitudes still stretch.
+@see MP-02, MP-04
+
+@page MP-02 | EUROPE — CLOSE-UP | 
+Adjusted equirectangular, 10° graticule. Capitals dotted.
+**S W E D E N**
+**F I N L A N D**
+**N O R W A Y** Oslo Helsinki Stockholm
+**E S T O N I A**
+**R U S S I A**
+**L A T V I A** Copenhagen
+**D E N M A R K**
+**L I T H U A N I A**
+**U N I T E D****K I N G D O M**
+**B E L A R U S**
+> **I R E L A N D** Berlin Warsaw
+**N E T H E R L A N D S** Amsterdam
+**P O L A N D** London
+**G E R M A N Y**
+**B E L G I U M** Kyiv Prague
+**C Z E C H I A**
+**U K R A I N E** Paris
+**S L O V A K I A** Vienna Budapest
+**A U S T R I A**
+**M O L D O V A**
+**H U N G A R Y**
+**F R A N C E**
+**S W I T Z E R L A N D**
+**S L O V E N I A**
+**C R O A T I A**
+**R O M A N I A** Bucharest
+**I T A L Y**
+**S E R B I A**
+**B O S N I A****&****H E R Z .**
+**B U L G A R I A** Rome
+**G E O R G I A** Istanbul Madrid
+**A R M E N I A**
+**S P A I N**
+> **P O R T U G A L**
+**G R E E C E**
+**T U R K E Y** Athens 0° 10°E 20°E 30°E 40°E
+**S Y R I A**
+~ ● major city · thin gray lines: graticule. Outlines: Natural Earth 1:50m. Small islands generalized at page scale. Country labels sit at Natural Earth label points; microstates too small to label cleanly are left to the TR country cards.
+@see MP-01, MP-03
+
+@page MP-03 | FINLAND — CLOSE-UP | 
+Adjusted equirectangular, 5° graticule. Eight largest cities dotted.
+**N****O****R****W****A****Y** Rovaniemi
+**R****U****S****S****I****A** Oulu
+**F****I****N****L****A****N****D** Vaasa
+**S****W****E****D****E****N** Kuopio Tampere Turku Helsinki Espoo 20°E 25°E 30°E
+~ ● major city · thin gray lines: graticule. Outlines: Natural Earth 1:50m. Small islands generalized at page scale.
+@see MP-02, MP-04
+
+@page MP-04 | UNITED STATES | 
+Contiguous states with postal abbreviations. Dots mark major cities, not capitals; the capitals are listed below. Seattle
+**WA**
+**ND**
+**MT**
+**MN** Minneapolis
+**ME**
+**SD**
+**WI**
+**OR**
+**ID**
+**MI**
+**NY**
+**WY** Chicago Boston
+**IA**
+**NE** New York
+**PA** Denver
+**OH**
+**IL**
+**NV**
+**UT** Washington
+**CO** San Francisco
+**WV**
+**KS**
+**MO**
+**VA**
+**KY**
+**CA**
+**TN**
+**OK**
+**NC**
+**AR**
+**NM**
+**AZ** Atlanta Los Angeles Phoenix
+**SC** Dallas
+**MS**
+**AL**
+**GA**
+**TX**
+**LA** New Orleans Houston
+**FL** Miami 120°W 110°W 100°W 90°W 80°W 70°W
+~ ● major city · thin gray lines: graticule. Outlines: Natural Earth 1:50m. Small islands generalized at page scale.
+AL Montgomery AK Juneau AZ Phoenix AR Little Rock CA Sacramento CO Denver CT Hartford DE Dover FL Tallahassee GA Atlanta HI Honolulu ID Boise IL Springfield IN Indianapolis IA Des Moines KS Topeka KY Frankfort LA Baton Rouge ME Augusta MD Annapolis MA Boston MI Lansing MN St. Paul MS Jackson MO Jefferson City MT Helena NE Lincoln NV Carson City NH Concord NJ Trenton NM Santa Fe NY Albany NC Raleigh ND Bismarck OH Columbus OK Oklahoma City OR Salem PA Harrisburg RI Providence SC Columbia SD Pierre TN Nashville TX Austin UT Salt Lake City VT Montpelier VA Richmond WA Olympia WV Charleston WI Madison WY Cheyenne DC Washington
+@see MP-01, MP-03
+
+@page LG-01 | SURVIVAL PHRASES | 
+47 languages. Fifteen phrases each. Enough to be polite, fed, and found.
+~ **Left column** is the fixed English prompt — the same fifteen everywhere, so your eye learns the row order once. **Middle column** is the phrase in the native script. **Right**
+~ **column** (non-Latin scripts only) is the romanization: read it aloud as written and you will be understood, if not admired.
+
+## THE FIFTEEN
+> YES · NO · PLEASE · THANKS · SORRY · EXCUSE ME · HELP! · EMERGENCY · WHERE IS…? · HOW MUCH? · WATER · TOILET · DON'T UNDERSTAND · DO YOU SPEAK ENGLISH? · I NEED A DOCTOR — chosen because they cover politeness, money, the body, and getting un-lost.
+~ **Numbers** run 1–10, 20, 100, 1000 across the top of each page — enough to haggle, count change, and read a price.
+~ **†** marks a form unverified at press time. Some of these languages have more fluent scholars than speakers; where the honest answer was uncertain, the page says so instead of guessing.
+~ **Scripts.** The book sets every native form in its own script — if your phrasebook needs Cyrillic, Arabic, Devanagari, or CJK, it is here, not approximated.
+@see LG-02, TR-01
+
+@page LG-02 | ENGLISH | 
+English
+~ **NUMBERS****1** one  ·  **2** two  ·  **3** three  ·  **4** four  ·  **5** five  ·  **6** six  ·  **7** seven  ·  **8** eight  ·  **9** nine  ·  **10** ten  ·  **20** twenty  ·  **100** hundred  ·  **1000** thousand
+
+## SAY
+| 23 | YES
+| 129 | Yes
+| 23 | NO
+| 129 | No
+| 23 | PLEASE
+| 129 | Please
+| 23 | THANKS
+| 129 | Thank you
+| 23 | SORRY
+| 129 | Sorry
+| 23 | EXCUSE ME
+| 129 | Excuse me
+| 23 | HELP!
+| 129 | Help!
+| 23 | EMERGENCY
+| 129 | Emergency! Call a doctor!
+| 23 | WHERE IS…?
+| 129 | Where is…?
+| 23 | HOW MUCH?
+| 129 | How much?
+| 23 | WATER
+| 129 | Water
+| 23 | TOILET
+| 129 | Toilet
+| 23 | DON'T UNDERSTAND
+| 129 | I don't understand
+| 23 | DO YOU SPEAK ENGLISH?
+| 129 | Do you speak English?
+| 23 | I NEED A DOCTOR
+| 129 | I need a doctor.
+@see LG-01, EM-01

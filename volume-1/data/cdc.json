@@ -1,0 +1,2743 @@
+{
+"AD": {
+"vax": [
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue"
+]
+},
+"AE": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"CCHF"
+]
+},
+"AF": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "All areas <2,500 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"CCHF"
+]
+},
+"AG": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever"
+]
+},
+"AL": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"AM": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"AO": {
+"vax": [
+"hep A",
+"hep B",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"marburg",
+"tick-bite fever"
+]
+},
+"AR": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas"
+]
+},
+"AT": {
+"vax": [
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"AU": {
+"vax": [
+"hep B*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"melioidosis"
+]
+},
+"AZ": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"BA": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"BB": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever"
+]
+},
+"BD": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Districts of Chittagong Hill Tract; and the following districts: Chattogram and… — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"melioidosis"
+]
+},
+"BE": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"BF": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"BG": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"BH": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": []
+},
+"BI": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"zika",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"BJ": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"lassa",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"BN": {
+"vax": [
+"hep A*",
+"hep B",
+"JE*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"melioidosis"
+]
+},
+"BO": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF vax: some areas",
+"mal": "All areas <2,500 m elevation — AP, doxy, mefl, taf, prim",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas"
+]
+},
+"BR": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: some areas",
+"mal": "All areas in the states of Acre, Amapá, Amazonas, Rondônia, and Roraima — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"chagas",
+"melioidosis"
+]
+},
+"BS": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"BT": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"melioidosis"
+]
+},
+"BW": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Districts/subdistricts of Bobirwa, Boteti, Chobe, Ghanzi, Mahalapye, Ngamiland,… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"BY": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"BZ": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas"
+]
+},
+"CD": {
+"vax": [
+"hep A",
+"hep B*",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"plague",
+"CCHF",
+"ebola",
+"marburg",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"CF": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"CG": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"ebola",
+"tick-bite fever"
+]
+},
+"CH": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"CL": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"chagas"
+]
+},
+"CM": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"CN": {
+"vax": [
+"hep A",
+"hep B",
+"JE*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF"
+]
+},
+"CO": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All areas <1,700 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"CR": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "",
+"mal": "Present in the provinces of Alajuela and Limón — AP, doxy, mefl, taf, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"CU": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"CV": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"CY": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"CZ": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"DE": {
+"vax": [
+"hep A*",
+"hep B*",
+"polio*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"DJ": {
+"vax": [
+"hep A",
+"hep B",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"DK": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"DM": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever"
+]
+},
+"DO": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "",
+"mal": "Primarily in the provinces of Azua, Elias Piña, La Altagracia, San Juan, and… — AP, doxy, mefl, taf, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"melioidosis"
+]
+},
+"DZ": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"schistosomiasis"
+]
+},
+"EC": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: some areas",
+"mal": "Areas <1,500 m elevation in the provinces of Cotopaxi, Esmeraldas,… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"EE": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"EG": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"ER": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec. · YF cert: if from YF country",
+"mal": "All areas <2,200 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"ES": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis"
+]
+},
+"ET": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All areas <2,500 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"FI": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"FJ": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"FM": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"FR": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis"
+]
+},
+"GA": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"ebola",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"GB": {
+"vax": [
+"hep A*",
+"hep B*",
+"polio*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"GD": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"GE": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"GH": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"GM": {
+"vax": [
+"hep A",
+"hep B*",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"GN": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: all arrivals",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"CCHF",
+"ebola",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"GQ": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"GR": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"GT": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Primarily in the departments of Alta Verapaz, Baja Verapaz, Escuintla, Izabal,… — AP, doxy, mefl, taf, prim, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"GW": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"GY": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"HN": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "throughout and on the island of Roat á n and other Bay Islands — AP, doxy, mefl, taf, CQ",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"HR": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"HT": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf, CQ",
+"risks": [
+"dengue",
+"zika",
+"melioidosis"
+]
+},
+"HU": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"ID": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All areas of eastern Indonesia, including the town of Labuan Bajo and the… — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"IE": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"IL": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"IN": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "throughout, including the cities of Bombay and New Delhi — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"CCHF",
+"melioidosis"
+]
+},
+"IQ": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"schistosomiasis",
+"CCHF"
+]
+},
+"IR": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Previously, March–November in rural areas of Fars Province, Sistan-Baluchestan… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"melioidosis"
+]
+},
+"IS": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"IT": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis"
+]
+},
+"JM": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"JO": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"JP": {
+"vax": [
+"hep A*",
+"hep B*",
+"JE*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue"
+]
+},
+"KE": {
+"vax": [
+"hep A",
+"hep B*",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All areas <2,500 m elevation; rare cases in the highly urbanized central part… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"marburg",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"KG": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"KH": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Primarily isolated to pockets in rural and forested areas — AP, doxy, taf, prim (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"KI": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"KM": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue"
+]
+},
+"KN": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"KP": {
+"vax": [
+"hep A",
+"hep B",
+"JE*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Southern provinces — AP, doxy, mefl, taf, prim, CQ",
+"risks": []
+},
+"KR": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"typhoid*"
+],
+"yf": "",
+"mal": "Limited to the months of March–December in rural areas in the northern parts of… — AP, doxy, mefl, taf, prim, CQ",
+"risks": []
+},
+"KW": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis"
+]
+},
+"KZ": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"LA": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "Present in the southern part of the country in the provinces of Attapeu,… — AP, doxy, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"LB": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"LC": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever"
+]
+},
+"LI": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "",
+"mal": "present — bite avoidance only",
+"risks": []
+},
+"LK": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"melioidosis"
+]
+},
+"LR": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"lassa",
+"ebola"
+]
+},
+"LS": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"LT": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"LU": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"LV": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"LY": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"MA": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"schistosomiasis"
+]
+},
+"MC": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"MD": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"ME": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"MG": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All; except in Antananarivo where malaria transmission is rare — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"plague",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"MH": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"MK": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"ML": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"MM": {
+"vax": [
+"hep A",
+"hep B",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All areas — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"MN": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"MR": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All; except in the regions of Dakhlet Nouadhibou and Tiris Zemmour where there… — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"MT": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"MU": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"melioidosis"
+]
+},
+"MV": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"MW": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"MX": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "",
+"mal": "Campeche, Chiapas, and the southern part of Chihuahua state — AP, doxy, mefl, taf, prim, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"MY": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"JE*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Zoonotic transmission of P. knowlesi malaria occurs in rural, forested areas — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"MZ": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"NA": {
+"vax": [
+"hep A",
+"hep B",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "In the regions of Kavango, Kunene, Ohangwena, Omaheke, Omusati, Oshana,… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"NE": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"NG": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"NI": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Región Autónoma Atlántico Norte and Región Autónoma Atlántico Sur — AP, doxy, mefl, taf, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas"
+]
+},
+"NL": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"NO": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"NP": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Sudurpashchim and Karnali provinces in areas <2,000m elevation — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"leishmaniasis"
+]
+},
+"NR": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue"
+]
+},
+"NZ": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"OM": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF"
+]
+},
+"PA": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "The provinces of Bocas del Toro, Chiriquí, Colón, Darién, Panamá, Panamá Oeste,… — AP, doxy, mefl, taf, prim, CQ (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"PE": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All areas of the country <2,500 m elevation east of the Andes, including the… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"PG": {
+"vax": [
+"hep A",
+"hep B",
+"JE*",
+"polio*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "throughout in areas <2,000 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"melioidosis"
+]
+},
+"PH": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B",
+"JE*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Province of Palawan and the Mindanao Island group — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"PK": {
+"vax": [
+"chikungunya*",
+"hep A",
+"hep B*",
+"JE*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All areas <2,500 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"CCHF",
+"melioidosis"
+]
+},
+"PL": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"PT": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"PW": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"PY": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas"
+]
+},
+"QA": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue"
+]
+},
+"RO": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis"
+]
+},
+"RS": {
+"vax": [
+"hep A",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"RU": {
+"vax": [
+"hep A",
+"hep B*",
+"JE*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"CCHF"
+]
+},
+"RW": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec. · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"SA": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Asir and Jazan Regions near the Yemen border only — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF"
+]
+},
+"SB": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"SC": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"SD": {
+"vax": [
+"hep A",
+"hep B*",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"SE": {
+"vax": [
+"hep A*",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"SG": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"melioidosis"
+]
+},
+"SI": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"SK": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"SL": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"lassa",
+"ebola",
+"marburg",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"SM": {
+"vax": [
+"hep A*",
+"hep B"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"SN": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"SO": {
+"vax": [
+"hep A",
+"hep B",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec.",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"SR": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "No indigenous cases since 2021 Previously, primarily in Sipaliwini District,… — bite avoidance only",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"chagas"
+]
+},
+"SS": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"CCHF",
+"ebola",
+"tick-bite fever"
+]
+},
+"ST": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec. · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis"
+]
+},
+"SV": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"chagas",
+"melioidosis"
+]
+},
+"SY": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"schistosomiasis"
+]
+},
+"SZ": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Eastern areas bordering Mozambique and South Africa, including the entire… — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"TD": {
+"vax": [
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"TG": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B",
+"mening.*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"leishmaniasis",
+"schistosomiasis",
+"lassa",
+"tick-bite fever"
+]
+},
+"TH": {
+"vax": [
+"chikungunya*",
+"cholera*",
+"hep A",
+"hep B*",
+"JE*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Primarily the provinces that border Burma, Cambodia, and Malaysia — AP, doxy, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"melioidosis"
+]
+},
+"TJ": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF",
+"melioidosis"
+]
+},
+"TM": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF"
+]
+},
+"TN": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"schistosomiasis"
+]
+},
+"TO": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"TR": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF",
+"melioidosis"
+]
+},
+"TT": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: some areas",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"melioidosis"
+]
+},
+"TV": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue"
+]
+},
+"TW": {
+"vax": [
+"hep A",
+"hep B",
+"JE*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"dengue",
+"melioidosis"
+]
+},
+"TZ": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec. · YF cert: if from YF country",
+"mal": "All areas below 1,800 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"CCHF",
+"tick-bite fever"
+]
+},
+"UA": {
+"vax": [
+"hep A",
+"hep B*",
+"rabies (dogs)"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"CCHF"
+]
+},
+"UG": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"mening.*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"CCHF",
+"ebola",
+"marburg",
+"tick-bite fever"
+]
+},
+"UY": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"chagas"
+]
+},
+"UZ": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "",
+"mal": "",
+"risks": [
+"leishmaniasis",
+"CCHF",
+"melioidosis"
+]
+},
+"VC": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika",
+"tick-bite fever"
+]
+},
+"VE": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid*"
+],
+"yf": "YF vax: all ≥9 mo",
+"mal": "All areas <1,700 m elevation and Angel Falls — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis",
+"schistosomiasis",
+"chagas",
+"melioidosis"
+]
+},
+"VN": {
+"vax": [
+"hep A",
+"hep B",
+"JE*",
+"typhoid"
+],
+"yf": "",
+"mal": "Rural areas only; rare cases in the Mekong and Red River Deltas — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"dengue",
+"zika",
+"schistosomiasis",
+"melioidosis"
+]
+},
+"VU": {
+"vax": [
+"hep A",
+"hep B",
+"typhoid"
+],
+"yf": "",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"WS": {
+"vax": [
+"hep A",
+"hep B*",
+"typhoid"
+],
+"yf": "YF cert: if from YF country",
+"mal": "",
+"risks": [
+"dengue",
+"zika"
+]
+},
+"XK": {
+"vax": [
+"hep A",
+"hep B*"
+],
+"yf": "",
+"mal": "",
+"risks": []
+},
+"YE": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "",
+"mal": "All areas <2,500 m elevation — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"zika",
+"leishmaniasis"
+]
+},
+"ZA": {
+"vax": [
+"cholera*",
+"hep A",
+"hep B*",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "Along the border with Mozambique and Zimbabwe KwaZulu-Natal Province:… — AP, doxy, mefl, taf (some areas: bites only)",
+"risks": [
+"schistosomiasis",
+"CCHF",
+"tick-bite fever",
+"melioidosis"
+]
+},
+"ZM": {
+"vax": [
+"hep A",
+"hep B*",
+"polio*",
+"rabies (dogs)",
+"typhoid"
+],
+"yf": "YF vax: gen. not rec. · YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"tick-bite fever"
+]
+},
+"ZW": {
+"vax": [
+"hep A",
+"hep B",
+"rabies (dogs)",
+"typhoid*"
+],
+"yf": "YF cert: if from YF country",
+"mal": "All — AP, doxy, mefl, taf",
+"risks": [
+"dengue",
+"schistosomiasis",
+"CCHF",
+"marburg",
+"tick-bite fever"
+]
+}
+}

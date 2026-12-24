@@ -1,0 +1,311 @@
+@page PH-00 | PHOTOGRAPHY | Light, glass and silver: making a record when there is no cloud to upload it to.
+@jp 写真
+@opt kind=opener
+@opt joke=The answer is f/8 and be there. (42 was taken.)
+@opt index=exposure;EV;exposure triangle;stop
+@raw <div class="opener-num">PH</div>
+First principles: a photograph is a measured dose of light. One **stop** doubles or halves it. Aperture, shutter and ISO each move the dose in stops and each charge a price: depth, motion, noise.
+|# THE EXPOSURE TRIANGLE
+|h dial | one stop more light | price
+| aperture | f/8 → f/5.6 | less depth of field
+| shutter | 1/250 → 1/125 | more motion blur
+| ISO | 100 → 200 | more noise or grain
+1. **Motion matters?** Set the shutter first: handheld ≥ 1/(focal length × crop); action 1/500+.
+2. **Depth matters?** Set the aperture first: f/8–f/11 deep, f/1.4–f/2.8 shallow.
+3. **ISO fills the gap,** last and only as far as needed. Grain beats blur.
+|# TYPICAL SCENE EV AT ISO 100
+|h EV | scene
+| >15–16 | full sun, snow, sand
+| >13–14 | hazy sun, light overcast
+| >12 | heavy overcast, open shade
+| >10–11 | sunset; storefronts at night
+| >7–8 | bright interior; floodlit stadium
+| >5–6 | home interior at night
+| >2–3 | floodlit buildings, campfire faces
+| >−3 to −2 | landscape by full moon
+| >−6 | Milky Way, no moon
+== FORMULA
+> EV = log₂(N² ⁄ t) at ISO 100 · +1 EV per ISO doubling · f/16 at 1/125 = EV 15
+@see PH-01, PH-02
+
+@page PH-01 | SUNNY 16 & FRIENDS | A light meter you cannot leave at home: the sun.
+@opt index=sunny 16;looney 11;500 rule;night exposure
+== FORMULA
+> Bright sun: f/16 at shutter 1/ISO
+~ Sunlight on Earth is nearly constant; clouds are the only dimmer. Full sun ≈ EV 15 at ISO 100.
+|# SUNNY 16: SHUTTER BY ISO (nearest marked speed)
+|. code
+|h light | f/ | 50 | 100 | 200 | 400 | 800 | 1600 | 3200
+| snow, sand | f/22 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+| bright sun | f/16 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+| hazy sun | f/11 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+| overcast | f/8 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+| heavy overcast | f/5.6 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+| shade, sunset | f/4 | >1/60 | >1/125 | >1/250 | >1/500 | >1/1000 | >1/2000 | >1/4000
+|# NIGHT RULES OF THUMB
+|h rule | setting | note
+| Looney 11 | f/11 at 1/ISO | the full Moon itself (sunlit rock)
+| full-moon landscape | f/4, ISO 400, 30–60 s | bracket ±1 stop
+| 500 rule | t ≤ 500 ⁄ (focal × crop) s | stars stay dots: 24 mm FF → 20 s
+| fireworks | f/8–f/11, ISO 100, bulb 2–8 s | tripod, focus ∞
+| light trails | f/11, ISO 100, 10–30 s | tripod
+~ The 500 rule is generous on modern high-resolution sensors; use 300 for pin-sharp stars.
+|# THE MOON BY PHASE (start at Looney 11, then bracket)†
+|h phase | f/11 at 1/ISO, then
+| gibbous | +½ to +1 stop
+| quarter | +1 to +2 stops
+| crescent | +2 to +3 stops
+|# TWILIGHT · sun below the horizon
+|h phase | sun | for the camera
+| golden hour | ≈ +6° to −4°† | warm, low, long shadows
+| civil | 0–6° | blue hour; read without lamps
+| nautical | 6–12° | horizon fades; bright stars out
+| astronomical | 12–18° | sky still glows faintly
+@see PH-00, PH-02
+
+@page PH-02 | STOPS: APERTURE, SHUTTER, ISO | Every number on the dial, and why it is that number.
+@opt index=f-stop;shutter speed;third stops;equivalent exposure
+== FORMULA
+> N = focal length ⁄ aperture diameter · light ∝ 1 ⁄ N² · one stop = ×√2 in N
+|# MARKED VALUES
+|. cond
+|h step | aperture
+| full | 1 · 1.4 · 2 · 2.8 · 4 · 5.6 · 8 · 11 · 16 · 22 · 32
+| 1/2 | 1.2 · 1.7 · 2.4 · 3.4 · 4.8 · 6.7 · 9.5 · 13 · 19 · 27
+| 1/3 | 1.1 1.2 · 1.6 1.8 · 2.2 2.5 · 3.2 3.5 · 4.5 5 · 6.3 7.1 · 9 10 · 13 14 · 18 20 · 25 29
+| shutter | 30 · 15 · 8 · 4 · 2 · 1 · 1/2 · 1/4 · 1/8 · 1/15 · 1/30 · 1/60 · 1/125 · 1/250 · 1/500 · 1/1000 · 1/2000 · 1/4000 · 1/8000
+| ISO | 50 · 100 · 200 · 400 · 800 · 1600 · 3200 · 6400 · 12800
+|# EV AT ISO 100 = log₂(N²/t)
+|. mono
+|h N \ t | 1/8 | 1/15 | 1/30 | 1/60 | 1/125 | 1/250 | 1/500 | 1/1000
+| f/2 | >5 | >6 | >7 | >8 | >9 | >10 | >11 | >12
+| f/2.8 | >6 | >7 | >8 | >9 | >10 | >11 | >12 | >13
+| f/4 | >7 | >8 | >9 | >10 | >11 | >12 | >13 | >14
+| f/5.6 | >8 | >9 | >10 | >11 | >12 | >13 | >14 | >15
+| f/8 | >9 | >10 | >11 | >12 | >13 | >14 | >15 | >16
+| f/11 | >10 | >11 | >12 | >13 | >14 | >15 | >16 | >17
+| f/16 | >11 | >12 | >13 | >14 | >15 | >16 | >17 | >18
+~ Any cell with the same EV is the same exposure: f/8 at 1/250 = f/5.6 at 1/500 = f/11 at 1/125. Marked values are rounded; true f/11 is 11.3, 1/125 is 1/128.
+|# ND FILTERS · each stop doubles the time
+|h name | density | stops | 1/125 s becomes
+| ND2 | >0.3 | >1 | >1/60
+| ND4 | >0.6 | >2 | >1/30
+| ND8 | >0.9 | >3 | >1/15
+| ND64 | >1.8 | >6 | >½ s
+| ND1000 | >3.0 | >10 | >8 s
+| polariser | — | 1.5–2 | ≈ 1/40
+~ **Equivalence:** same picture across formats = same angle of view and the same f-number ÷ crop. FF 50 mm f/2.8 ≈ APS-C 33 mm f/1.8 ≈ Micro 4/3 25 mm f/1.4 in depth of field.
+@see PH-00, PH-03
+
+@page PH-03 | DEPTH OF FIELD & ZONE FOCUS | Focus at H: sharp from H/2 to infinity.
+@opt index=depth of field;hyperfocal;circle of confusion;diffraction;zone focusing;scale focus;street photography;macro
+== FORMULA
+> H = f² ⁄ (N · c) + f · near = H·s ⁄ (H + s) · far = H·s ⁄ (H − s)
+~ c (circle of confusion): full frame / 35 mm film 0.030 mm · APS-C 0.020 mm · Micro 4/3 0.015 mm. Lengths in m. ≈ ⅓ of the zone lies in front of the focus point, ⅔ behind.
+|# HYPERFOCAL DISTANCE H (m) · FULL FRAME (c = 0.030 mm)
+|. mono
+|h lens | f/2.8 | f/4 | f/5.6 | f/8 | f/11 | f/16
+| 21 mm | >5.3 | >3.7 | >2.6 | >1.9 | >1.4 | >0.9
+| 24 mm | >6.9 | >4.8 | >3.5 | >2.4 | >1.8 | >1.2
+| 28 mm | >9.4 | >6.6 | >4.7 | >3.3 | >2.4 | >1.7
+| 35 mm | >15 | >10 | >7.3 | >5.1 | >3.7 | >2.6
+| 50 mm | >30 | >21 | >15 | >10 | >7.6 | >5.3
+|# HYPERFOCAL DISTANCE H (m) · APS-C, ×1.5 (c = 0.020 mm)
+|. mono
+|h lens | f/2.8 | f/4 | f/5.6 | f/8 | f/11 | f/16
+| 16 mm | >4.6 | >3.2 | >2.3 | >1.6 | >1.2 | >0.8
+| 18 mm | >5.8 | >4.1 | >2.9 | >2.0 | >1.5 | >1.0
+| 23 mm | >9.5 | >6.6 | >4.7 | >3.3 | >2.4 | >1.7
+| 27 mm | >13 | >9.1 | >6.5 | >4.6 | >3.3 | >2.3
+| 35 mm | >22 | >15 | >11 | >7.7 | >5.6 | >3.9
+| 56 mm | >56 | >39 | >28 | >20 | >14 | >9.9
+|# ZONE FOCUS AT f/8 · SHARP ZONE (m) · set f/8, set distance, tape the ring
+|. mono
+|h format · lens | @ 1.5 m | @ 2 m | @ 3 m | @ 5 m
+| FF 28 mm | >1.0–2.8 | >1.2–5.1 | >1.6–34 | >2.0–∞
+| FF 35 mm | >1.2–2.1 | >1.4–3.3 | >1.9–7.2 | >2.5–185
+| FF 50 mm | >1.3–1.8 | >1.7–2.5 | >2.3–4.2 | >3.4–9.6
+| APS-C 18 mm | >0.9–5.6 | >1.0–95 | >1.2–∞ | >1.5–∞
+| APS-C 23 mm | >1.0–2.7 | >1.2–5.0 | >1.6–30 | >2.0–∞
+| APS-C 35 mm | >1.3–1.9 | >1.6–2.7 | >2.2–4.9 | >3.0–14
+~ f/5.6: zone ≈ ⅔ as deep; f/11: ≈ 1.4× deeper. No distance scale? Autofocus on something that far, switch to manual, tape the ring.
+!! DIFFRACTION
+> Past f/11 on full frame (f/8 APS-C, f/5.6 Micro 4/3) the whole image softens. Landscapes: f/8–f/11, not f/22.
+@see PH-04
+
+@page PH-04 | FOCAL LENGTH, CROP & ANGLE OF VIEW | A 50 mm lens is always 50 mm; the sensor decides how much of it you keep.
+@opt index=focal length;crop factor;angle of view;equivalent focal length
+|# ANGLE OF VIEW (FULL FRAME) AND EQUIVALENTS
+|. mono
+|h mm | diag | horiz | ×1.5 | ×1.6 | ×2 | ×2.7
+| >14 | >114° | >104° | >21 | >22 | >28 | >38
+| >16 | >107° | >97° | >24 | >26 | >32 | >43
+| >18 | >100° | >90° | >27 | >29 | >36 | >49
+| >21 | >92° | >81° | >32 | >34 | >42 | >57
+| >24 | >84° | >74° | >36 | >38 | >48 | >65
+| >28 | >75° | >65° | >42 | >45 | >56 | >76
+| >35 | >63° | >54° | >52 | >56 | >70 | >94
+| >40 | >57° | >48° | >60 | >64 | >80 | >108
+| >50 | >47° | >40° | >75 | >80 | >100 | >135
+| >56 | >42° | >36° | >84 | >90 | >112 | >151
+| >85 | >29° | >24° | >128 | >136 | >170 | >230
+| >100 | >24° | >20° | >150 | >160 | >200 | >270
+| >135 | >18° | >15° | >202 | >216 | >270 | >364
+| >200 | >12° | >10° | >300 | >320 | >400 | >540
+| >300 | >8° | >7° | >450 | >480 | >600 | >810
+| >400 | >6° | >5° | >600 | >640 | >800 | >1080
+== FORMULA
+> equivalent focal length = focal length × crop · AOV = 2·atan(d ⁄ 2f), d = 43.3 mm (diag), 36 mm (horiz)
+|# WHAT EACH RANGE IS FOR (FF EQUIVALENT)
+|h mm | use
+| < 35 | environment, architecture, interiors
+| 40–60 | normal: roughly what the eye attends to
+| 85–135 | portrait: flattering compression, working distance
+| 200 + | reach: wildlife, sport, details across the street
+~ ×1.5 = Fujifilm X and Nikon DX · ×1.6 = Canon APS-C · ×2 = Micro 4/3 · ×2.7 = 1-inch. A 35 mm lens on an X-T5 frames like 52 mm on film.
+|# WIDTH OF THE FRAME (m) · FULL FRAME, HORIZONTAL = distance × 36 ⁄ f
+|. mono
+|h lens | 1 m | 3 m | 10 m | 30 m | 100 m
+| 24 mm | >1.5 | >4.5 | >15 | >45 | >150
+| 35 mm | >1.0 | >3.1 | >10 | >31 | >103
+| 50 mm | >0.7 | >2.2 | >7.2 | >22 | >72
+| 85 mm | >0.4 | >1.3 | >4.2 | >13 | >42
+| 200 mm | >0.2 | >0.5 | >1.8 | >5.4 | >18
+@see PH-03, CV-01
+
+@page PH-05 | METERING & WHITE BALANCE | The meter assumes the world is mid-gray. You know better.
+@opt index=metering;18% gray;exposure compensation;white balance;Kelvin
+|# WHEN THE METER LIES
+|h scene | meter does | you dial
+| snow, beach, white dress | underexposes (gray snow) | +1 to +2 EV
+| black cat, dark rock | overexposes | −1 to −2 EV
+| backlit subject | silhouettes the subject | +1.5 EV or spot on the face
+| spot on a stage | burns the actor | −1 to −2 EV
+1. **Meter a known midtone:** grass, weathered asphalt, clear north sky (N. hemisphere), a gray card.
+2. **Palm method:** meter your palm in the subject's light, then open up about **1 stop** for light skin; measure your own offset once against a gray card.
+3. Lock it (AE-L or manual) and recompose.
+|# COLOUR TEMPERATURE
+|h source | K | camera preset
+| candle | >1 800–1 900 | tungsten (still warm)
+| incandescent / tungsten | >2 700–3 200 | tungsten
+| warm-white LED | >2 700–3 000 | tungsten
+| fluorescent (cool white) | >4 000–4 500 | fluorescent
+| daylight, flash | >5 000–5 600 | daylight / flash
+| overcast | >6 000–7 000 | cloudy
+| open shade | >7 000–9 000 | shade
+~ RAW: ignore white balance in the field. JPEG and video bake it in: shoot a gray card or white paper once per light. Mixed light: pick the source that matters.
+|# ZONE SYSTEM (Adams) · one zone = one stop
+|h zone | tone | example
+| 0 · I | black · near-black | open doorway at night
+| II | first hint of texture | deep shadow
+| III | dark with full detail | dark cloth, dark soil
+| IV | dark midtone | open shade on a face, dark foliage
+| V | {r:middle grey, 18 %} | grey card, clear north sky, weathered wood
+| VI | light midtone | average light skin, shadow on snow
+| VII | light with detail | very light skin, pale stone
+| VIII | white with texture | textured snow, white shirt
+| IX · X | white · paper white | glare, light sources
+~ Meter a dark rock, then decide it is zone III: close down 2 stops. The meter places everything on V.
+@see PH-00, PH-06
+
+@page PH-06 | FLASH | Flash exposure is aperture and distance; the shutter only decides how much ambient leaks in.
+@opt index=flash;guide number;sync speed;fill flash;inverse square
+== FORMULA
+> GN = distance × N (ISO 100) · N = GN ⁄ distance · light ∝ 1 ⁄ d² · GN × √2 per ISO doubling
+|# APERTURE N FOR GUIDE NUMBER × DISTANCE (ISO 100)
+|. mono
+|h d \ GN | 12 | 20 | 28 | 36 | 45 | 60
+| 1 m | >12 | >20 | >28 | >36 | >45 | >60
+| 1.5 m | >8.0 | >13 | >19 | >24 | >30 | >40
+| 2 m | >6.0 | >10 | >14 | >18 | >22 | >30
+| 3 m | >4.0 | >6.7 | >9.3 | >12 | >15 | >20
+| 4 m | >3.0 | >5.0 | >7.0 | >9.0 | >11 | >15
+| 5 m | >2.4 | >4.0 | >5.6 | >7.2 | >9.0 | >12
+| 7 m | >1.7 | >2.9 | >4.0 | >5.1 | >6.4 | >8.6
+| 10 m | >1.2 | >2.0 | >2.8 | >3.6 | >4.5 | >6.0
+1. **Sync speed** (focal-plane shutters): usually 1/180–1/250 s. Faster gives a black band unless high-speed sync (HSS/FP) is on.
+2. **Fill flash:** expose for ambient, then flash at −1 to −2 EV.
+3. **Bounce** off a white ceiling or wall: effective GN drops ≈ 2 stops, light improves ≫ 2 stops.
+4. **Drag the shutter** (1/30–1/60) indoors to keep the room lit behind the subject.
+~ GN is in metres at ISO 100 and at the stated zoom head setting; manufacturers quote it at the longest zoom, so the real number is usually lower.
+|# INVERSE SQUARE · light from 1 m
+|h distance | 1.4 m | 2 m | 2.8 m | 4 m | 5.6 m
+| light | >½ | >¼ | >⅛ | >1/16 | >1/32
+| stops | >−1 | >−2 | >−3 | >−4 | >−5
+|# GELS ON THE FLASH
+| full CTO | daylight → tungsten (≈ 3 200 K): match lamps indoors
+| ½ CTO | ≈ 3 800 K†: warm skin in shade
+| full CTB | tungsten → daylight
+| window green | match fluorescent tubes
+|# NO FLASH? FILL FROM
+| white sheet, foil, car sunshade | bounce sun into shadows (≈ 1–2 stops)
+| phone torch, headlights, fire | hard, warm; move it off the lens axis
+@see PH-02, PH-05
+
+@page PH-07 | FILM | What to load, when to push it, and when the meter stops telling the truth.
+@opt index=film;push processing;reciprocity failure;HP5;Tri-X;Portra
+|# STOCKS
+|h film | ISO | use
+| Kodak Ektar 100 | 100 | finest-grain colour negative; saturated landscapes
+| Kodak Portra 160 / 400 | 160 · 400 | skin tones, wide latitude
+| CineStill 800T | 800 (tungsten) | night, neon; halation glow
+| Ilford HP5 Plus | 400 | B&W workhorse; pushes to 1600–3200
+| Kodak Tri-X 400 | 400 | contrasty classic B&W grain
+| Ilford Delta 3200 | 1000 (rate 3200) | dark rooms, concerts; big grain
+| Kodak Ektachrome E100 | 100 | slide; meter exactly, little latitude
+| Kodak Gold 200 | 200 | cheap daylight colour
+| Ilford XP2 Super | 400 | B&W in C-41 colour chemistry
+== FORMULA
+> push: rate 400 film at 800 (+1) or 1600 (+2) and tell the lab · pull: overexpose, underdevelop
+~ Push = more speed and contrast, more grain, less shadow detail. Colour negative tolerates +2 to +3 stops of overexposure better than any underexposure.
+|# RECIPROCITY · ILFORD HP5 PLUS: Tc = Tm^1.31
+|. mono
+|h metered | expose
+| >1 s | >1.0 s
+| >2 s | >2.5 s
+| >4 s | >6.1 s
+| >8 s | >15 s
+| >15 s | >35 s
+| >30 s | >86 s
+| >60 s | >213 s
+|# RECIPROCITY · KODAK TRI-X
+|. mono
+|h metered | open up | or expose
+| 1 s | +1 stop | 2 s
+| 10 s | +2 stops | 50 s
+| 100 s | +3 stops | 1 200 s
+~ From the manufacturers' datasheets. Colour stocks: check the datasheet; slide film fails fastest. Bracket all night exposures.
+@see PH-02, PH-01
+
+@page PH-08 | COMPOSITION & CAMERA CARE | The few rules that survive contact with reality, and how to keep the machine alive.
+@opt index=composition;rule of thirds;camera care;condensation;batteries
+|# COMPOSITION
+|h rule | do
+| thirds | put the subject on a third line, horizon on the top or bottom third
+| fill the frame | take a step closer; then another
+| leading lines | roads, rivers, fences into the subject
+| light first | early and late sun; side light for texture
+| background | check the edges and behind the head before you press
+| eye level | for children and animals: get down to theirs
+| odd numbers | three or five objects look natural; two compete
+|# FIELD CARE
+|h problem | fix
+| cold | batteries lose capacity below 0 °C: carry spares inside your jacket, swap and rewarm
+| condensation | going cold → warm: seal the camera in a bag before you go in, open it 1 h later
+| sand, dust | change lenses inside a bag or not at all; blow, never wipe, the sensor
+| rain | plastic bag + rubber band over the lens hood; dry with the bag open, not with heat
+| salt spray | wipe with a cloth damp with fresh water, then dry
+| film in heat | keep below 25 °C; never in a parked car; X-ray: carry on, ask for hand check above ISO 800
+|# FREEZE MOTION · rule of thumb, subject crossing the frame
+|h subject | shutter
+| people walking | >1/125 s
+| running, cycling | >1/500 s
+| cars, birds in flight | >1/1000–1/2000 s
+| water as silk | >½–2 s, tripod
+|# HANDHELD WITHOUT BLUR
+|h rule | do
+| reciprocal | 1/(focal length × crop) s: 50 mm on APS-C (×1.5) → 1/75 → use 1/80
+| high-res sensor | double that speed
+| stabilisation | gains vary by maker and lens: test yours at 1/(f) ÷ 2, ÷ 4, ÷ 8
+? Take the picture. The best camera is the one with a battery in it.
+@see PH-00, SV-00

@@ -1,0 +1,756 @@
+@page CV-00 | MEASURES | Seven base units, twenty-four prefixes, and every conversion you will argue about.
+@jp 単位
+@opt kind=opener
+@opt joke=The answer is 42; the unit is your problem.
+@raw <div class="opener-num">CV</div>
+Every number here is computed from exact definitions: inch = 25.4 mm, pound = 0.453 592 37 kg, US gallon = 231 in³. The metric system was built from first principles (the metre from the Earth, the kilogram from water); imperial was built from feet. Both now rest on seven constants.
+|# SI BASE UNITS (2019 DEFINITIONS)
+|h unit | measures | fixed by
+| s second | time | Cs-133 hyperfine 9 192 631 770 Hz
+| m metre | length | speed of light c
+| kg kilogram | mass | Planck constant h
+| A ampere | current | elementary charge e
+| K kelvin | temperature | Boltzmann constant k
+| mol mole | amount | Avogadro N_A
+| cd candela | luminous intensity | 540 THz efficacy 683 lm/W
+@cols
+|# SI PREFIXES
+|h  | name | 10ⁿ
+| Q | quetta | >30
+| R | ronna | >27
+| Y | yotta | >24
+| Z | zetta | >21
+| E | exa | >18
+| P | peta | >15
+| T | tera | >12
+| G | giga | >9
+| M | mega | >6
+| k | kilo | >3
+| h | hecto | >2
+| da | deca | >1
+@col
+|h  | name | 10ⁿ
+| d | deci | >-1
+| c | centi | >-2
+| m | milli | >-3
+| µ | micro | >-6
+| n | nano | >-9
+| p | pico | >-12
+| f | femto | >-15
+| a | atto | >-18
+| z | zepto | >-21
+| y | yocto | >-24
+| r | ronto | >-27
+| q | quecto | >-30
+@endcols
+@see CV-01, CV-11, MA-14
+
+@page CV-01 | LENGTH | Both directions, every line. Exact where the law says so.
+@opt index=length;inch;foot;mile;nautical mile;kilometre
+|# EXACT FACTORS
+|h unit | = metric | metric = | 
+| 1 in | >25.4 mm | >1 cm | >0.3937 in
+| 1 ft | >30.48 cm | >1 m | >3.2808 ft
+| 1 yd | >0.9144 m | >1 m | >1.0936 yd
+| 1 mi | >1.609 344 km | >1 km | >0.6214 mi
+| 1 nmi | >1.852 km | >1 km | >0.5400 nmi
+| 1 fathom | >1.8288 m | >1 µm | >0.001 mm
+@cols3
+|# KM → MI
+|h km | mi
+| 1 | >0.62
+| 2 | >1.24
+| 3 | >1.86
+| 5 | >3.11
+| 10 | >6.21
+| 15 | >9.32
+| 20 | >12.43
+| 21.0975 | >13.11
+| 25 | >15.53
+| 30 | >18.64
+| 42.195 | >26.22
+| 50 | >31.07
+| 100 | >62.14
+| 500 | >310.69
+| 1000 | >621.37
+@col
+|# MI → KM
+|h mi | km
+| 1 | >1.61
+| 2 | >3.22
+| 3 | >4.83
+| 5 | >8.05
+| 10 | >16.09
+| 15 | >24.14
+| 20 | >32.19
+| 25 | >40.23
+| 26.219 | >42.20
+| 30 | >48.28
+| 50 | >80.47
+| 60 | >96.56
+| 100 | >160.93
+| 500 | >804.67
+| 1000 | >1 609.34
+@col
+|# FT → M
+|h ft | m
+| 1 | >0.30
+| 2 | >0.61
+| 3 | >0.91
+| 5 | >1.52
+| 6 | >1.83
+| 10 | >3.05
+| 20 | >6.10
+| 50 | >15.24
+| 100 | >30.48
+| 500 | >152.40
+| 1000 | >304.80
+| 5000 | >1 524.00
+| 10000 | >3 048.00
+| 20000 | >6 096.00
+| 29032 | >8 848.95
+@endcols
+@cols
+|# HEIGHT FT/IN → CM
+|h ft in | cm
+| 5′0″ | >152
+| 5′3″ | >160
+| 5′6″ | >168
+| 5′9″ | >175
+| 6′0″ | >183
+| 6′3″ | >190
+@col
+|# CM → IN
+|h cm | in
+| 1 | >0.39
+| 5 | >1.97
+| 10 | >3.94
+| 20 | >7.87
+| 50 | >19.69
+| 100 | >39.37
+@endcols
+~ Half marathon 21.0975 km, marathon 42.195 km = 26.219 mi. Everest 8 849 m = 29 032 ft. A nautical mile is one minute of latitude.
+@see CV-02, CV-06
+
+@page CV-02 | AREA & VOLUME | Land in hectares, fuel in litres, arguments in acres.
+@opt index=area;volume;acre;hectare;gallon;litre
+|# AREA
+|h unit | = metric | metric = | 
+| 1 in² | >6.4516 cm² | >1 cm² | >0.1550 in²
+| 1 ft² | >929.03 cm² | >1 m² | >10.7639 ft²
+| 1 yd² | >0.8361 m² | >1 m² | >1.1960 yd²
+| 1 acre | >4 046.9 m² | >1 ha | >2.4711 acre
+| 1 mi² | >2.5900 km² | >1 km² | >0.3861 mi²
+| 1 mi² | >640 acre | >1 km² | >100 ha
+|# VOLUME
+|h unit | = metric | metric = | 
+| 1 US gal | >3.7854 L | >1 L | >0.2642 US gal
+| 1 UK gal | >4.5461 L | >1 L | >0.2200 UK gal
+| 1 US qt | >0.9464 L | >1 L | >1.0567 US qt
+| 1 US fl oz | >29.57 mL | >1 UK fl oz | >28.41 mL
+| 1 ft³ | >28.32 L | >1 m³ | >35.31 ft³
+| 1 in³ | >16.387 mL | >1 bbl oil | 158.99 L (42 US gal)
+@cols3
+|# L → US GAL
+|h L | gal
+| 1 | >0.26
+| 2 | >0.53
+| 5 | >1.32
+| 10 | >2.64
+| 20 | >5.28
+| 40 | >10.57
+| 50 | >13.21
+| 60 | >15.85
+| 80 | >21.13
+| 100 | >26.42
+@col
+|# US GAL → L
+|h gal | L
+| 1 | >3.79
+| 2 | >7.57
+| 3 | >11.36
+| 5 | >18.93
+| 10 | >37.85
+| 12 | >45.42
+| 15 | >56.78
+| 20 | >75.71
+| 25 | >94.64
+| 50 | >189.27
+@col
+|# ACRE → HA
+|h acre | ha
+| 0.25 | >0.101
+| 0.5 | >0.202
+| 1 | >0.405
+| 2 | >0.809
+| 5 | >2.023
+| 10 | >4.047
+| 20 | >8.094
+| 40 | >16.187
+| 100 | >40.469
+| 640 | >258.999
+@endcols
+~ US gallon = 231 in³ exactly; UK gallon = 4.546 09 L exactly. The 20 % gap ruins every transatlantic fuel comparison: L/100 km = 235.2 ÷ mpg(US) = 282.5 ÷ mpg(UK).
+|# LAND, TIMBER, WATER
+|h unit | = metric | unit | = metric
+| 1 cord firewood | >3.62 m³ | 1 board-foot | >2.36 L
+| 1 cubic yard | >0.7646 m³ | 1 acre-foot | >1 233.5 m³
+~ **Rain:** 1 mm on 1 m² = 1 L (SV-21).
+@see CV-01, CV-09, CV-10
+
+@page CV-03 | MASS & WEIGHT | Kilograms are mass. Pounds are mass pretending to be force.
+@opt index=mass;weight;pound;kilogram;ounce;stone;ton
+|# EXACT FACTORS
+|h unit | = metric | metric = | 
+| 1 oz | >28.3495 g | >1 g | >0.03527 oz
+| 1 lb | >453.592 g | >1 kg | >2.20462 lb
+| 1 stone | >6.3503 kg | >1 kg | >0.1575 st
+| 1 short ton | >907.18 kg | >1 t | >2 204.6 lb
+| 1 long ton | >1 016.05 kg | >1 troy oz | >31.1035 g
+| 1 grain | >64.798 91 mg | >1 carat | >200 mg
+@cols3
+|# KG → LB
+|h kg | lb
+| 1 | >2.2
+| 2 | >4.4
+| 5 | >11.0
+| 10 | >22.0
+| 15 | >33.1
+| 20 | >44.1
+| 23 | >50.7
+| 25 | >55.1
+| 30 | >66.1
+| 40 | >88.2
+| 50 | >110.2
+| 60 | >132.3
+| 70 | >154.3
+| 80 | >176.4
+| 90 | >198.4
+| 100 | >220.5
+| 120 | >264.6
+| 150 | >330.7
+@col
+|# LB → KG
+|h lb | kg
+| 1 | >0.45
+| 2 | >0.91
+| 5 | >2.27
+| 10 | >4.54
+| 15 | >6.80
+| 20 | >9.07
+| 25 | >11.34
+| 30 | >13.61
+| 40 | >18.14
+| 50 | >22.68
+| 100 | >45.36
+| 120 | >54.43
+| 140 | >63.50
+| 160 | >72.57
+| 180 | >81.65
+| 200 | >90.72
+| 250 | >113.40
+| 300 | >136.08
+@col
+|# OZ → G
+|h oz | g
+| 0.25 | >7.1
+| 0.5 | >14.2
+| 1 | >28.3
+| 2 | >56.7
+| 3 | >85.0
+| 4 | >113.4
+| 5 | >141.7
+| 6 | >170.1
+| 8 | >226.8
+| 10 | >283.5
+| 12 | >340.2
+| 16 | >453.6
+| 20 | >567.0
+| 24 | >680.4
+| 32 | >907.2
+| 40 | >1 134.0
+| 48 | >1 360.8
+| 64 | >1 814.4
+@endcols
+## RULE OF THUMB
+> kg → lb: **double it, add 10 %** (70 kg → 140 + 14 = 154 lb). lb → kg: halve it, subtract 10 %.
+~ Typical checked bag limit 23 kg = 50.7 lb; carry-on 7–10 kg. 1 L of water = 1 kg = 2.2 lb.
+|# STONE (UK BODY WEIGHT) · 1 st = 14 lb
+| 8 st | >50.8 kg | 10 st | >63.5 kg | 12 st | >76.2 kg | 14 st | >88.9 kg | 16 st | >101.6 kg
+~ 1 grain = 64.8 mg (aspirin "5 gr" = 325 mg) · 1 dram (avdp) = 1.772 g · 1 pennyweight = 1.555 g. On the Moon you weigh 0.165×, Mars 0.38×; mass is unchanged.
+@see CV-02, CV-09
+
+@page CV-04 | TEMPERATURE | −40 is the same in both. Everything else needs arithmetic.
+@opt index=temperature;Celsius;Fahrenheit;Kelvin;oven;gas mark
+== FORMULAS
+> °F = °C × 9/5 + 32 · °C = (°F − 32) × 5/9 · K = °C + 273.15
+@cols3
+|# °C → °F
+|h °C | °F
+| -40 | >-40
+| -35 | >-31
+| -30 | >-22
+| -25 | >-13
+| -20 | >-4
+| -15 | >5
+| -10 | >14
+| -5 | >23
+| 0 | >32
+| 5 | >41
+| 10 | >50
+| 15 | >59
+| 20 | >68
+| 25 | >77
+| 30 | >86
+| 35 | >95
+| 40 | >104
+@col
+|# °C → °F
+|h °C | °F
+| 45 | >113
+| 50 | >122
+| 60 | >140
+| 70 | >158
+| 80 | >176
+| 90 | >194
+| 100 | >212
+| 120 | >248
+| 140 | >284
+| 150 | >302
+| 160 | >320
+| 170 | >338
+| 180 | >356
+| 190 | >374
+| 200 | >392
+| 220 | >428
+| 250 | >482
+@col
+|# °F → °C
+|h °F | °C
+| -40 | >-40.0
+| -20 | >-28.9
+| 0 | >-17.8
+| 10 | >-12.2
+| 20 | >-6.7
+| 32 | >0.0
+| 40 | >4.4
+| 50 | >10.0
+| 60 | >15.6
+| 70 | >21.1
+| 80 | >26.7
+| 90 | >32.2
+| 98.6 | >37.0
+| 100 | >37.8
+| 212 | >100.0
+| 350 | >176.7
+| 450 | >232.2
+@endcols
+|# OVEN
+|h gas | °C | °F | gas | °C | °F
+| 1 | >140 | >275 | >5 | >190 | >375
+| 2 | >150 | >300 | >6 | >200 | >400
+| 3 | >170 | >325 | >7 | >220 | >425
+| 4 | >180 | >350 | >8 | >230 | >450
+~ Body 37 °C (98.6 °F) · fever ≥ 38 °C (100.4 °F) · hypothermia < 35 °C (95 °F) · water boils 100 °C at sea level (CV-07).
+|# FIXED POINTS WORTH KNOWING
+|h | °C | °F
+| pasteurise: hold 30 min · or 15 s | >63 · 72 | >145 · 162
+| bread done inside | >88–99 | >190–210
+| sugar soft ball · hard crack | >112–116 · 149–154 | >234–241 · 300–309
+| aluminium · copper · iron melt | >660 · 1 085 · 1 538 | >1 220 · 1 984 · 2 800
+@see CV-05, EM-15, EM-16
+
+@page CV-05 | WIND CHILL & HEAT INDEX | What the air feels like to skin, computed, not guessed.
+@opt index=wind chill;heat index;frostbite;heat stress
+|# WIND CHILL (°C) · AIR TEMPERATURE ACROSS, WIND km/h DOWN
+|. num
+|h km/h | 5 | 0 | -5 | -10 | -15 | -20 | -25 | -30 | -35 | -40
+| 5 | >4 | >-2 | >-7 | >-13 | >-19 | >-24 | >!-30 | >!-36 | >!-41 | >!-47
+| 10 | >3 | >-3 | >-9 | >-15 | >-21 | >-27 | >!-33 | >!-39 | >!-45 | >!-51
+| 15 | >2 | >-4 | >-11 | >-17 | >-23 | >!-29 | >!-35 | >!-41 | >!-48 | >!-54
+| 20 | >1 | >-5 | >-12 | >-18 | >-24 | >!-30 | >!-37 | >!-43 | >!-49 | >!-56
+| 25 | >1 | >-6 | >-12 | >-19 | >-25 | >!-32 | >!-38 | >!-44 | >!-51 | >!-57
+| 30 | >0 | >-6 | >-13 | >-20 | >-26 | >!-33 | >!-39 | >!-46 | >!-52 | >!-59
+| 40 | >-1 | >-7 | >-14 | >-21 | >-27 | >!-34 | >!-41 | >!-48 | >!-54 | >!-61
+| 50 | >-1 | >-8 | >-15 | >-22 | >!-29 | >!-35 | >!-42 | >!-49 | >!-56 | >!-63
+| 80 | >-3 | >-10 | >-17 | >-24 | >!-31 | >!-38 | >!-45 | >!-52 | >!-60 | >!-67
+~ Red ≤ −28 °C (risk below). Environment Canada / NWS 2001 formula.
+|# HEAT INDEX (°F) · AIR °F ACROSS, RELATIVE HUMIDITY % DOWN
+|. num
+|h RH % | 80 | 84 | 88 | 92 | 96 | 100 | 104 | 108
+| 40 | >80 | >83 | >88 | >94 | >101 | >!109 | >!119 | >!130
+| 50 | >81 | >85 | >91 | >99 | >!108 | >!118 | >!131 | >—
+| 60 | >82 | >88 | >95 | >!105 | >!116 | >!129 | >— | >—
+| 70 | >83 | >90 | >100 | >!112 | >!126 | >— | >— | >—
+| 80 | >84 | >94 | >!106 | >!121 | >— | >— | >— | >—
+| 90 | >86 | >98 | >!113 | >!131 | >— | >— | >— | >—
+~ Red ≥ 103 °F danger (NWS). 80 °F = 26.7 °C · 90 = 32.2 · 100 = 37.8 · 108 = 42.2.
+@cols
+|# WIND CHILL RISK (Env. Canada)
+|h °C | risk · skin freezes in
+| −10 to −27 | moderate · cover up
+| −28 to −39 | {r:10–30 min}
+| −40 to −47 | {r:5–10 min}
+| ≤ −48 | {r:< 5 min}
+@col
+|# HEAT INDEX RISK (NWS)
+|h °F | category
+| 80–90 | caution
+| 90–103 | extreme caution
+| 103–124 | {r:danger}
+| ≥ 125 | {r:extreme danger}
+@endcols
+@see CV-04, EM-15, EM-16
+
+@page CV-06 | SPEED, PACE & WIND | Knots for boats and planes, Beaufort for everyone on deck.
+@opt index=speed;pace;knots;Beaufort scale;mph;km/h
+@cols3
+|# KM/H → MPH
+|h km/h | mph
+| 5 | >3.1
+| 10 | >6.2
+| 20 | >12.4
+| 30 | >18.6
+| 50 | >31.1
+| 60 | >37.3
+| 80 | >49.7
+| 100 | >62.1
+| 120 | >74.6
+| 130 | >80.8
+@col
+|# MPH → KM/H
+|h mph | km/h
+| 5 | >8.0
+| 10 | >16.1
+| 20 | >32.2
+| 30 | >48.3
+| 40 | >64.4
+| 50 | >80.5
+| 60 | >96.6
+| 65 | >104.6
+| 70 | >112.7
+| 80 | >128.7
+@col
+|# KNOT → KM/H
+|h kn | km/h
+| 1 | >1.9
+| 5 | >9.3
+| 10 | >18.5
+| 15 | >27.8
+| 20 | >37.0
+| 30 | >55.6
+| 50 | >92.6
+| 100 | >185.2
+| 250 | >463.0
+| 500 | >926.0
+@endcols
+|# RUNNING PACE (per km) → TIMES
+|. num
+|h /km | /mi | km/h | 5K | 10K | half | marathon
+| 3:30 | >5:38 | >17.1 | >17:30 | >35:00 | >1:13:50 | >2:27:41
+| 4:00 | >6:26 | >15.0 | >20:00 | >40:00 | >1:24:23 | >2:48:47
+| 4:30 | >7:15 | >13.3 | >22:30 | >45:00 | >1:34:56 | >3:09:53
+| 5:00 | >8:03 | >12.0 | >25:00 | >50:00 | >1:45:29 | >3:30:58
+| 5:30 | >8:51 | >10.9 | >27:30 | >55:00 | >1:56:02 | >3:52:04
+| 6:00 | >9:39 | >10.0 | >30:00 | >1:00:00 | >2:06:35 | >4:13:10
+| 7:00 | >11:16 | >8.6 | >35:00 | >1:10:00 | >2:27:41 | >4:55:22
+| 8:00 | >12:52 | >7.5 | >40:00 | >1:20:00 | >2:48:47 | >5:37:34
+|# BEAUFORT SCALE (WMO)
+|h F | name | knots | km/h | on land
+| 0 | calm | >< 1 | >< 1 | smoke rises straight
+| 1 | light air | >1–3 | >1–5 | smoke drifts
+| 2 | light breeze | >4–6 | >6–11 | leaves rustle
+| 3 | gentle breeze | >7–10 | >12–19 | twigs move; flags extend
+| 4 | moderate | >11–16 | >20–28 | dust, small branches
+| 5 | fresh | >17–21 | >29–38 | small trees sway; whitecaps
+| 6 | strong | >22–27 | >39–49 | umbrellas hard; wires whistle
+| 7 | near gale | >28–33 | >50–61 | whole trees move
+| 8 | gale | >34–40 | >62–74 | twigs break; walking hard
+| 9 | strong gale | >41–47 | >75–88 | slight structural damage
+| 10 | storm | >48–55 | >89–102 | trees uprooted
+| 11 | violent storm | >56–63 | >103–117 | widespread damage
+| 12 | hurricane force | >≥ 64 | >≥ 118 | devastation
+@see CV-01, SV-16
+
+@page CV-07 | PRESSURE & ALTITUDE | Tyres in psi or bar, weather in hPa, blood in mmHg, water boils lower up high.
+@opt index=pressure;psi;bar;tyre pressure;altitude;boiling point
+|# FACTORS
+|h unit | = kPa | unit | = kPa
+| 1 bar | >100 | >1 psi | >6.8948
+| 1 atm | >101.325 | >1 mmHg | >0.1333
+| 1 hPa = 1 mbar | >0.1 | >1 inHg | >3.3864
+| 1 kgf/cm² | >98.0665 | >1 bar | >14.50 psi
+@cols
+|# TYRES PSI → BAR
+|h psi | bar | kPa
+| 20 | >1.38 | >138
+| 24 | >1.65 | >165
+| 26 | >1.79 | >179
+| 28 | >1.93 | >193
+| 30 | >2.07 | >207
+| 32 | >2.21 | >221
+| 34 | >2.34 | >234
+| 36 | >2.48 | >248
+| 38 | >2.62 | >262
+| 40 | >2.76 | >276
+| 44 | >3.03 | >303
+| 50 | >3.45 | >345
+| 60 | >4.14 | >414
+| 80 | >5.52 | >552
+| 100 | >6.89 | >689
+@col
+|# STANDARD ATMOSPHERE
+|h alt m | hPa | H₂O boils
+| 0 | >1 013 | >100.0 °C
+| 500 | >955 | >98.3 °C
+| 1000 | >899 | >96.7 °C
+| 1500 | >846 | >95.0 °C
+| 2000 | >795 | >93.4 °C
+| 2500 | >747 | >91.7 °C
+| 3000 | >701 | >90.0 °C
+| 3500 | >658 | >88.4 °C
+| 4000 | >616 | >86.7 °C
+| 4500 | >577 | >85.0 °C
+| 5000 | >540 | >83.3 °C
+| 6000 | >472 | >80.0 °C
+| 7000 | >411 | >76.6 °C
+| 8000 | >356 | >73.2 °C
+| 8849 | >314 | >70.3 °C
+@endcols
+~ ISA model (ICAO); boiling point from the Antoine equation. Weather varies pressure ±3 %. Above 3 000 m cooking times roughly double; boil water 3 min to disinfect above 2 000 m (SV-05).
+~ Blood pressure in mmHg: 120/80 normal; ≥ 180/120 urgent. Diving: +1 atm per 10 m of seawater.
+|# READING THE BAROMETER & THE DEEP
+|h rule | number
+| altimeter near sea level | 1 hPa ≈ 8.3 m
+| falling > 3 hPa in 3 h | wind and rain likely within hours†
+| rising slowly, high and steady | settled weather
+| seawater depth 10 · 20 · 30 m | 2 · 3 · 4 atm absolute
+| lungful of air from 10 m up | doubles in volume: breathe out
+| fly after diving (DAN) | wait ≥ 12 h, ≥ 18 h after repeat dives
+@see EM-17, SV-05
+
+@page CV-08 | ENERGY & POWER | A calorie on a food label is a kilocalorie. A horsepower is three different things.
+@opt index=energy;power;calorie;kWh;BTU;horsepower;joule
+|# ENERGY
+|h unit | = joules | unit | = joules
+| 1 cal (thermochem.) | >4.184 | 1 kcal (food Cal) | >4 184
+| 1 kWh | >3.6 MJ | >1 BTU (IT) | >1 055.1
+| 1 Wh | >3 600 | >1 therm | >105.5 MJ
+| 1 eV | >1.602 177e−19 | >1 t TNT | >4.184 GJ
+| 1 ft·lbf | >1.3558 | >1 kWh | >3 412 BTU
+|# POWER
+|h unit | = watts | unit | = watts
+| 1 hp (mech., US/UK) | >745.7 | 1 PS (metric hp) | >735.5
+| 1 BTU/h | >0.2931 | 1 ton refrig. | >3 517
+| 1 kW | >1.341 hp | >1 kcal/h | >1.163
+|# ENERGY DENSITY (TYPICAL)
+|h fuel / store | MJ/kg | per volume
+| gasoline / petrol | >≈ 46 | >≈ 34 MJ/L
+| diesel | >≈ 45 | >≈ 38 MJ/L
+| propane / butane | >≈ 46–49 | LPG ≈ 25 MJ/L
+| ethanol | >≈ 30 | >≈ 21 MJ/L
+| hydrogen | >≈ 120–142 | 700 bar ≈ 5 MJ/L
+| wood, dry | >≈ 16–19 | 
+| charcoal | >≈ 28–30 | 
+| coal | >≈ 24–35 | 
+| fat (food) | >≈ 37 | >9 kcal/g
+| carbohydrate, protein | >≈ 17 | >4 kcal/g
+| Li-ion battery | >≈ 0.5–1.0 | >150–270 Wh/kg
+| AA alkaline cell | >≈ 0.4 | >≈ 3 Wh each
+~ A person at rest ≈ 80–100 W; a hard day of work ≈ 3 500 kcal = 14.6 MJ = 4 kWh. A litre of diesel ≈ 10.6 kWh: that is why oil won.
+|# HEATING WATER, BY THE NUMBERS (1 kg = 1 L)
+|h job | energy | ideal fuel
+| 1 L, 20 → 100 °C | 335 kJ · 0.093 kWh | 7 g gas · 20 g wood
+| 1 kg snow, −10 °C → water | 355 kJ | 8 g gas
+| … then to the boil | 774 kJ total | 17 g gas
+~ Real stoves deliver 40–60 % of that heat, an open fire ≈ 10 %†: budget ≈ 15 g of canister gas or ≈ 200 g of dry wood per litre boiled†. Melting snow doubles the fuel bill; start with a little water in the pot so it doesn't scorch. 1 kWh lifts a tonne 367 m.
+@see CV-10, MA-15
+
+@page CV-09 | COOKING MEASURES | Cups are volume, recipes are weight, and a stick of butter is 113 g.
+@opt index=cooking;cup;tablespoon;teaspoon;butter;flour
+|# VOLUME (US CUSTOMARY)
+|h unit | mL | also
+| 1 tsp | >4.93 | ⅓ tbsp
+| 1 tbsp | >14.79 | 3 tsp · ½ fl oz
+| 1 fl oz | >29.57 | >2 tbsp
+| ¼ cup | >59.1 | >4 tbsp
+| ⅓ cup | >78.9 | 5 tbsp + 1 tsp
+| ½ cup | >118.3 | >8 tbsp
+| 1 cup | >236.6 | 16 tbsp · 8 fl oz
+| 1 pint | >473.2 | >2 cups
+| 1 quart | >946.4 | >4 cups
+| metric cup (AU/NZ/CA) | >250 | 
+| UK pint | >568.3 | >20 UK fl oz
+| metric tbsp (AU 20 mL) | >15 / 20 | 
+|# 1 US CUP WEIGHS (APPROX.)
+|h ingredient | g | ingredient | g
+| water, milk | >237–245 | butter | 227 (2 sticks)
+| flour, all-purpose | >120–130 | sugar, granulated | >200
+| sugar, brown packed | >210–220 | sugar, powdered | >115–125
+| rice, uncooked | >185–200 | rolled oats | >80–90
+| honey, syrup | >320–340 | oil | >215–220
+| salt, table | >≈ 290 | cocoa powder | >85–100
+~ Spoon flour into the cup and level it; scooping packs 20 % more. 1 large egg ≈ 50 g without shell. Doneness: poultry 74 °C (165 °F); ground meat 71 °C (160 °F); beef/lamb steaks 63 °C (145 °F) + rest (USDA).
+|# SUBSTITUTIONS
+|h for | use
+| 1 tsp baking powder | ¼ tsp baking soda + ½ tsp cream of tartar
+| 1 cup buttermilk | 1 tbsp vinegar or lemon juice + milk to 1 cup, wait 5 min
+| 1 cup self-raising flour | 1 cup flour + 1½ tsp baking powder + ¼ tsp salt
+| 1 egg (baking) | 1 tbsp ground flax + 3 tbsp water, rest 5 min
+| 1 cup sugar | ¾ cup honey; cut other liquid by ¼ cup
+|# GRAINS & PULSES · water : dry, simmer time†
+| white rice 1.5–2 : 1 · 15–20 min | brown rice 2–2.5 : 1 · 40–45 min
+| rolled oats 2 : 1 · 5 min | quinoa 2 : 1 · 15 min
+| red lentils 3 : 1 · 20 min | dried beans: soak 8 h, 3 : 1 · 1–2 h
+@see CV-02, CV-03, CV-04
+
+@page CV-10 | FUEL ECONOMY | Lower is better in litres per 100 km; higher is better in mpg. Hence the arguments.
+@opt index=fuel economy;mpg;L/100 km;kWh/100 km;EV efficiency
+== FORMULAS
+> L/100 km = 235.215 ÷ mpg(US) = 282.481 ÷ mpg(UK) · mpg(UK) = 1.201 × mpg(US)
+@cols
+|# L/100 km →
+|. num
+|h L/100 | mpg US | mpg UK | km/L
+| 3 | >78.4 | >94.2 | >33.3
+| 4 | >58.8 | >70.6 | >25.0
+| 4.5 | >52.3 | >62.8 | >22.2
+| 5 | >47.0 | >56.5 | >20.0
+| 5.5 | >42.8 | >51.4 | >18.2
+| 6 | >39.2 | >47.1 | >16.7
+| 6.5 | >36.2 | >43.5 | >15.4
+| 7 | >33.6 | >40.4 | >14.3
+| 7.5 | >31.4 | >37.7 | >13.3
+| 8 | >29.4 | >35.3 | >12.5
+| 9 | >26.1 | >31.4 | >11.1
+| 10 | >23.5 | >28.2 | >10.0
+| 11 | >21.4 | >25.7 | >9.1
+| 12 | >19.6 | >23.5 | >8.3
+| 14 | >16.8 | >20.2 | >7.1
+| 16 | >14.7 | >17.7 | >6.2
+| 20 | >11.8 | >14.1 | >5.0
+| 25 | >9.4 | >11.3 | >4.0
+@col
+|# MPG (US) →
+|. num
+|h mpg US | L/100 | km/L
+| 10 | >23.5 | >4.25
+| 15 | >15.7 | >6.38
+| 18 | >13.1 | >7.65
+| 20 | >11.8 | >8.50
+| 22 | >10.7 | >9.35
+| 25 | >9.4 | >10.63
+| 28 | >8.4 | >11.90
+| 30 | >7.8 | >12.75
+| 32 | >7.4 | >13.60
+| 35 | >6.7 | >14.88
+| 40 | >5.9 | >17.01
+| 45 | >5.2 | >19.13
+| 50 | >4.7 | >21.26
+| 60 | >3.9 | >25.51
+@endcols
+|# ELECTRIC VEHICLES
+|. num
+|h kWh/100 km | mi/kWh | Wh/mi | km/kWh
+| 12 | >5.18 | >193 | >8.3
+| 14 | >4.44 | >225 | >7.1
+| 16 | >3.88 | >257 | >6.2
+| 18 | >3.45 | >290 | >5.6
+| 20 | >3.11 | >322 | >5.0
+| 22 | >2.82 | >354 | >4.5
+| 25 | >2.49 | >402 | >4.0
+| 30 | >2.07 | >483 | >3.3
+~ Trip cost = distance × (L/100 km ÷ 100) × price per litre. 1 L of gasoline ≈ 9.4 kWh of heat; an EV turns ≈ 85–90 % of battery energy into motion, an engine ≈ 20–35 %.
+@see CV-08
+
+@page CV-11 | PAPER · NUMERALS · BIG NUMBERS | A4 is one-sixteenth of a square metre, and halves forever.
+@opt index=paper sizes;A4;letter;Roman numerals;short scale;long scale
+@cols
+|# ISO 216 (mm)
+|h  | A | B
+| 0 | >841 × 1189 | >1000 × 1414
+| 1 | >594 × 841 | >707 × 1000
+| 2 | >420 × 594 | >500 × 707
+| 3 | >297 × 420 | >353 × 500
+| 4 | >210 × 297 | >250 × 353
+| 5 | >148 × 210 | >176 × 250
+| 6 | >105 × 148 | >125 × 176
+| 7 | >74 × 105 | >88 × 125
+| 8 | >52 × 74 | >62 × 88
+| 9 | >37 × 52 | >44 × 62
+| 10 | >26 × 37 | >31 × 44
+@col
+|# NORTH AMERICA (in · mm)
+|h size | in | mm
+| Letter | >8.5 × 11 | >216 × 279
+| Legal | >8.5 × 14 | >216 × 356
+| Tabloid | >11 × 17 | >279 × 432
+| Executive | >7.25 × 10.5 | >184 × 267
+| Index card | >3 × 5 | >76 × 127
+| Business card | >3.5 × 2 | >89 × 51
+| ID-1 card | >3.370 × 2.125 | >85.60 × 53.98
+| C4 envelope |  | 229 × 324 (A4 flat)
+| DL envelope |  | 110 × 220 (A4 ⅓)
+| this book |  | >95 × 165
+@endcols
+@cols
+|# ROMAN NUMERALS
+| I | >1 | XL | >40
+| V | >5 | L | >50
+| X | >10 | XC | >90
+| IV | >4 | C | >100
+| IX | >9 | CD | >400
+| XIV | >14 | D | >500
+| XIX | >19 | CM | >900
+| MMXXVI | >2026 | M | >1000
+@col
+|# BIG NUMBERS
+|h 10ⁿ | short (EN) | long (EU)
+| 6 | million | million
+| 9 | billion | milliard
+| 12 | trillion | billion
+| 15 | quadrillion | billiard
+| 18 | quintillion | trillion
+@endcols
+~ East Asia counts in 10⁴ steps: 万 10⁴ · 億 10⁸ · 兆 10¹². A0 = 1 m²; each A size has sides in ratio 1 : √2, so halving keeps the shape. 80 g/m² A4 sheet weighs 5 g.
+|# DIGITS IN OTHER SCRIPTS · 0 1 2 3 4 5 6 7 8 9
+| Arabic (East) | ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩
+| Persian, Urdu | ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹
+| Devanagari (Hindi) | ० १ २ ३ ४ ५ ६ ७ ८ ९
+| Bengali | ০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ৯
+| Thai | ๐ ๑ ๒ ๓ ๔ ๕ ๖ ๗ ๘ ๙
+| Chinese, Japanese | 〇 一 二 三 四 五 六 七 八 九 · 十 10 · 百 100 · 千 1 000
+~ Arabic-script numbers run left to right even inside right-to-left text. Prices on Chinese menus may use 两 for “two”.
+@see CV-00, LG-00
+
+@page CV-12 | TIME & CALENDAR | Seconds are defined by caesium; weeks by the Babylonians; weekdays by arithmetic.
+@opt index=time;calendar;leap year;day of week;ISO 8601;Unix time
+|# TIME UNITS
+|h unit | seconds | unit | seconds
+| 1 min | >60 | >1 day | >86 400
+| 1 h | >3 600 | >1 week | >604 800
+| 1 year (365 d) | >31 536 000 | 1 Julian year | >31 557 600
+| 1 tropical yr | >≈ 365.2422 d | 1 Gregorian yr | >365.2425 d
+## LEAP YEARS
+> Divisible by 4 → leap; by 100 → not; by 400 → leap. 2000 was, 2100 will not be. 2028, 2032, 2036 are.
+[] DAY OF THE WEEK, IN YOUR HEAD (DOOMSDAY)
+> These dates fall on the same weekday every year: 4/4, 6/6, 8/8, 10/10, 12/12, 5/9, 9/5, 7/11, 11/7, last day of Feb, 3/14. **2026: Saturday. 2027: Sunday. 2028: Tuesday.** Each year +1 day, leap years +2. Count from the nearest doomsday.
+|# DOOMSDAY BY YEAR
+|h year | day | year | day
+| 2024 | Thu | >2029 | Wed
+| 2025 | Fri | >2030 | Thu
+| 2026 | Sat | >2031 | Fri
+| 2027 | Sun | >2032 | Sun
+| 2028 | Tue | >2033 | Mon
+## ISO 8601 & UNIX
+> Write dates **2026-12-08**, times **14:32Z** or **14:32+01:00**. Unix time counts seconds since 1970-01-01T00:00Z; signed 32-bit overflows at 2038-01-19T03:14:07Z.
+~ ISO week 1 contains the year's first Thursday. Zulu (Z) = UTC. Time zones: WD-05.
+|# OTHER CALENDARS · 2026 CE
+|h calendar | year | new year
+| Islamic (Hijri, lunar) | 1448 AH | ≈ 16 Jun 2026†
+| Hebrew (lunisolar) | 5787 | 12 Sep 2026
+| Chinese (lunisolar) | Horse | 17 Feb 2026
+| Persian (solar) | 1405 | 21 Mar 2026
+| Thai solar | 2569 BE | 1 Jan (CE + 543)
+| Ethiopian | 2019 | 11 Sep 2026
+@see WD-05

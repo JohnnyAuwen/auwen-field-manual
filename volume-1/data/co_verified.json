@@ -1,0 +1,1962 @@
+{
+"AL": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "129",
+"amb": "127",
+"fire": "128"
+}
+},
+"AD": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "110",
+"amb": "116",
+"fire": "118"
+}
+},
+"AT": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/133",
+"amb": "144",
+"fire": "122"
+}
+},
+"BY": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "102",
+"amb": "103",
+"fire": "101"
+}
+},
+"BE": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "101/112",
+"amb": "112",
+"fire": "112"
+}
+},
+"BA": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "122",
+"amb": "124",
+"fire": "123"
+}
+},
+"BG": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/166",
+"amb": "112/150",
+"fire": "112/160"
+}
+},
+"HR": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/192",
+"amb": "112/194",
+"fire": "112/193"
+}
+},
+"CY": {
+"drive": "Left",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/199",
+"amb": "112/199",
+"fire": "112/199"
+}
+},
+"CZ": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/158",
+"amb": "112/155",
+"fire": "112/150"
+}
+},
+"DK": {
+"drive": "Right",
+"plugs": "C/E/F/K",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"EE": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"FI": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"FR": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "112/15",
+"fire": "112/18"
+}
+},
+"DE": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "110",
+"amb": "112",
+"fire": "112"
+}
+},
+"GR": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "100/112",
+"amb": "166/112",
+"fire": "199/112"
+}
+},
+"HU": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/107",
+"amb": "112/104",
+"fire": "112/105"
+}
+},
+"IS": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"IE": {
+"drive": "Left",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/999",
+"amb": "112/999",
+"fire": "112/999"
+}
+},
+"IT": {
+"drive": "Right",
+"plugs": "C/F/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"XK": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "192",
+"amb": "194",
+"fire": "193"
+}
+},
+"LV": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"LI": {
+"drive": "Right",
+"plugs": "C/J",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "144",
+"fire": "118"
+}
+},
+"LT": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"LU": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"MT": {
+"drive": "Left",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"MD": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"MC": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "112/18",
+"fire": "112/18"
+}
+},
+"ME": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "122/112",
+"amb": "124/112",
+"fire": "123/112"
+}
+},
+"NL": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"MK": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "192/112",
+"amb": "194/112",
+"fire": "193/112"
+}
+},
+"NO": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "113",
+"fire": "110"
+}
+},
+"PL": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "997/112",
+"amb": "999/112",
+"fire": "998/112"
+}
+},
+"PT": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"RO": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"RU": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "102/112",
+"amb": "103/112",
+"fire": "101/112"
+}
+},
+"SM": {
+"drive": "Right",
+"plugs": "C/F/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/113",
+"amb": "118",
+"fire": "115"
+}
+},
+"RS": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "192/112",
+"amb": "194",
+"fire": "193"
+}
+},
+"SK": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/158",
+"amb": "112/155",
+"fire": "112/150"
+}
+},
+"SI": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "113",
+"amb": "112",
+"fire": "112"
+}
+},
+"ES": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"SE": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"CH": {
+"drive": "Right",
+"plugs": "C/J",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "144",
+"fire": "118"
+}
+},
+"UA": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "102",
+"amb": "103",
+"fire": "101"
+}
+},
+"GB": {
+"drive": "Left",
+"plugs": "D/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999/112",
+"amb": "999/112",
+"fire": "999/112"
+}
+},
+"VA": {
+"drive": "Right",
+"plugs": "C/F/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"AM": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/911",
+"amb": "112/911",
+"fire": "112/911"
+}
+},
+"AZ": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112/102",
+"amb": "112/103",
+"fire": "112/101"
+}
+},
+"BH": {
+"drive": "Right",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"GE": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"IR": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "110",
+"amb": "115",
+"fire": "125"
+}
+},
+"IQ": {
+"drive": "Right",
+"plugs": "C/D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/911",
+"amb": "112/911",
+"fire": "112/911"
+}
+},
+"IL": {
+"drive": "Right",
+"plugs": "C/H",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "100",
+"amb": "101",
+"fire": "102"
+}
+},
+"JO": {
+"drive": "Right",
+"plugs": "B/C/D/F/G/J",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"KW": {
+"drive": "Right",
+"plugs": "C/G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"LB": {
+"drive": "Right",
+"plugs": "A/B/C/D/G",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "999/112",
+"amb": "140",
+"fire": "175"
+}
+},
+"OM": {
+"drive": "Right",
+"plugs": "G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "9999",
+"amb": "9999",
+"fire": "9999"
+}
+},
+"QA": {
+"drive": "Right",
+"plugs": "D/F/G/L",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"SA": {
+"drive": "Right",
+"plugs": "G",
+"power": "230 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"SY": {
+"drive": "Right",
+"plugs": "C/E/L",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "110",
+"fire": "113"
+}
+},
+"TR": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112/911",
+"amb": "112/911",
+"fire": "112/911"
+}
+},
+"AE": {
+"drive": "Right",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "998",
+"fire": "997"
+}
+},
+"YE": {
+"drive": "Right",
+"plugs": "A/D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "194",
+"amb": "191",
+"fire": "191"
+}
+},
+"AF": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "119",
+"amb": "112",
+"fire": "119"
+}
+},
+"BD": {
+"drive": "Left",
+"plugs": "A/C/D/G",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"BT": {
+"drive": "Left",
+"plugs": "C/D/F/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "113",
+"amb": "112",
+"fire": "110"
+}
+},
+"BN": {
+"drive": "Left",
+"plugs": "G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "993",
+"amb": "991",
+"fire": "995"
+}
+},
+"KH": {
+"drive": "Right",
+"plugs": "A/C/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "119",
+"fire": "118"
+}
+},
+"CN": {
+"drive": "Right",
+"plugs": "A/I",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "110",
+"amb": "120",
+"fire": "119"
+}
+},
+"IN": {
+"drive": "Left",
+"plugs": "C/D/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"ID": {
+"drive": "Left",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"JP": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "100 V \u00b7 50/60 Hz",
+"em": {
+"police": "110",
+"amb": "119",
+"fire": "119"
+}
+},
+"KZ": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"KG": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"LA": {
+"drive": "Right",
+"plugs": "A/B/C/E/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "191",
+"amb": "195",
+"fire": "190"
+}
+},
+"MY": {
+"drive": "Left",
+"plugs": "C/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"MV": {
+"drive": "Left",
+"plugs": "D/G/J/K/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"MN": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "105",
+"amb": "105",
+"fire": "105"
+}
+},
+"MM": {
+"drive": "Right",
+"plugs": "A/C/D/F/G/I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"NP": {
+"drive": "Left",
+"plugs": "C/D/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "100",
+"amb": "102",
+"fire": "101"
+}
+},
+"KP": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 60 Hz",
+"em": {
+"police": "",
+"amb": "",
+"fire": "110/8119"
+}
+},
+"PK": {
+"drive": "Left",
+"plugs": "C/D/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "15",
+"amb": "115/1122",
+"fire": "16"
+}
+},
+"PH": {
+"drive": "Right",
+"plugs": "A/B/C",
+"power": "230 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"SG": {
+"drive": "Left",
+"plugs": "C/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "995",
+"fire": "995"
+}
+},
+"KR": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 60 Hz",
+"em": {
+"police": "112",
+"amb": "119",
+"fire": "119"
+}
+},
+"LK": {
+"drive": "Left",
+"plugs": "D/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "119",
+"amb": "110",
+"fire": "110"
+}
+},
+"TW": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "110 V \u00b7 60 Hz",
+"em": {
+"police": "110",
+"amb": "119",
+"fire": "119"
+}
+},
+"TJ": {
+"drive": "Right",
+"plugs": "C/F/I",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"TH": {
+"drive": "Left",
+"plugs": "A/B/C/O",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "191",
+"amb": "1669",
+"fire": "199"
+}
+},
+"TL": {
+"drive": "Left",
+"plugs": "C/E/F/I",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"TM": {
+"drive": "Right",
+"plugs": "B/C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "02",
+"amb": "03",
+"fire": "01"
+}
+},
+"UZ": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "102",
+"amb": "103",
+"fire": "101"
+}
+},
+"VN": {
+"drive": "Right",
+"plugs": "A/B/C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "113",
+"amb": "115",
+"fire": "114"
+}
+},
+"DZ": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "1548",
+"amb": "14",
+"fire": "14"
+}
+},
+"AO": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "113",
+"amb": "112/116",
+"fire": "115"
+}
+},
+"BJ": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "112",
+"fire": "118"
+}
+},
+"BW": {
+"drive": "Left",
+"plugs": "D/G/M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "997",
+"fire": "998"
+}
+},
+"BF": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "112",
+"fire": "18"
+}
+},
+"BI": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "112",
+"fire": "118"
+}
+},
+"CM": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"CV": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "132",
+"amb": "130",
+"fire": "131"
+}
+},
+"CF": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "1220",
+"fire": "118"
+}
+},
+"TD": {
+"drive": "Right",
+"plugs": "C/D/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "2251-4242",
+"fire": "18"
+}
+},
+"KM": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "772-03-73",
+"fire": "18"
+}
+},
+"CG": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "",
+"fire": "118"
+}
+},
+"CD": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "",
+"fire": "118"
+}
+},
+"DJ": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "19",
+"fire": "18"
+}
+},
+"EG": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112/122",
+"amb": "123",
+"fire": "180"
+}
+},
+"GQ": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "114",
+"amb": "115",
+"fire": "112"
+}
+},
+"ER": {
+"drive": "Right",
+"plugs": "C/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "113",
+"amb": "114",
+"fire": "116"
+}
+},
+"SZ": {
+"drive": "Left",
+"plugs": "M",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "977",
+"fire": "933"
+}
+},
+"ET": {
+"drive": "Right",
+"plugs": "C/E/F/L",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"GA": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "1730",
+"amb": "1300",
+"fire": "18"
+}
+},
+"GM": {
+"drive": "Right",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "116",
+"fire": "118"
+}
+},
+"GH": {
+"drive": "Right",
+"plugs": "D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"GN": {
+"drive": "Right",
+"plugs": "C/F/K",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "18",
+"fire": "442-020"
+}
+},
+"GW": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"CI": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "110/111",
+"amb": "185",
+"fire": "180"
+}
+},
+"KE": {
+"drive": "Left",
+"plugs": "G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "112/999",
+"amb": "112/999",
+"fire": "112/999"
+}
+},
+"LS": {
+"drive": "Left",
+"plugs": "M",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "123",
+"amb": "121",
+"fire": "122"
+}
+},
+"LR": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"LY": {
+"drive": "Right",
+"plugs": "C/F/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "1515",
+"amb": "1515",
+"fire": "1515"
+}
+},
+"MG": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "124",
+"fire": "118"
+}
+},
+"MW": {
+"drive": "Left",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "997",
+"amb": "998",
+"fire": "999"
+}
+},
+"ML": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "15",
+"fire": "18"
+}
+},
+"MR": {
+"drive": "Right",
+"plugs": "C/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "101",
+"fire": "118"
+}
+},
+"MU": {
+"drive": "Left",
+"plugs": "C/E/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "114",
+"fire": "115"
+}
+},
+"MA": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "19",
+"amb": "15",
+"fire": "15"
+}
+},
+"MZ": {
+"drive": "Left",
+"plugs": "C/F/M",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "119",
+"amb": "117",
+"fire": "198"
+}
+},
+"NA": {
+"drive": "Left",
+"plugs": "D/M",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "10111",
+"amb": "",
+"fire": ""
+}
+},
+"NE": {
+"drive": "Right",
+"plugs": "A/B/C/D/E/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "15",
+"fire": "18"
+}
+},
+"NG": {
+"drive": "Right",
+"plugs": "D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"RW": {
+"drive": "Right",
+"plugs": "C/E/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "912",
+"fire": "112"
+}
+},
+"ST": {
+"drive": "Right",
+"plugs": "C/F",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "112",
+"fire": "112"
+}
+},
+"SN": {
+"drive": "Right",
+"plugs": "C/D/E/K",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "17",
+"amb": "18",
+"fire": "1515"
+}
+},
+"SC": {
+"drive": "Left",
+"plugs": "G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "112/999",
+"amb": "112/999",
+"fire": "112/999"
+}
+},
+"SL": {
+"drive": "Right",
+"plugs": "D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "019",
+"amb": "999",
+"fire": "999"
+}
+},
+"SO": {
+"drive": "Right",
+"plugs": "C/G",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "888",
+"amb": "999",
+"fire": "555"
+}
+},
+"ZA": {
+"drive": "Left",
+"plugs": "C/M/N",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "10111",
+"amb": "10177",
+"fire": "10177"
+}
+},
+"SS": {
+"drive": "Right",
+"plugs": "C/D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"SD": {
+"drive": "Right",
+"plugs": "C/D/F/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"TZ": {
+"drive": "Left",
+"plugs": "D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "114",
+"fire": "115"
+}
+},
+"TG": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "117",
+"amb": "8200",
+"fire": "118"
+}
+},
+"TN": {
+"drive": "Right",
+"plugs": "C/E",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "197",
+"amb": "190",
+"fire": "198"
+}
+},
+"UG": {
+"drive": "Left",
+"plugs": "G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "911",
+"fire": "112"
+}
+},
+"ZM": {
+"drive": "Left",
+"plugs": "C/D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"ZW": {
+"drive": "Left",
+"plugs": "D/G",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"AG": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "230 V \u00b7 60 Hz",
+"em": {
+"police": "911/999",
+"amb": "911/999",
+"fire": "911/999"
+}
+},
+"AR": {
+"drive": "Right",
+"plugs": "C/I",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"BS": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911/919",
+"amb": "911/919",
+"fire": "911/919"
+}
+},
+"BB": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "115 V \u00b7 50 Hz",
+"em": {
+"police": "211",
+"amb": "511",
+"fire": "311"
+}
+},
+"BZ": {
+"drive": "Right",
+"plugs": "A/B/G",
+"power": "110 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"BO": {
+"drive": "Right",
+"plugs": "A/B/C",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"BR": {
+"drive": "Right",
+"plugs": "C/N",
+"power": "127 V \u00b7 60 Hz",
+"em": {
+"police": "190",
+"amb": "192",
+"fire": "193"
+}
+},
+"CA": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"CL": {
+"drive": "Right",
+"plugs": "C/F/L",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "133",
+"amb": "131",
+"fire": "132"
+}
+},
+"CO": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "112",
+"amb": "125",
+"fire": "119"
+}
+},
+"CR": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"CU": {
+"drive": "Right",
+"plugs": "A/B/C/L",
+"power": "110 V \u00b7 60 Hz",
+"em": {
+"police": "106",
+"amb": "104",
+"fire": "105"
+}
+},
+"DM": {
+"drive": "Left",
+"plugs": "D/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"DO": {
+"drive": "Right",
+"plugs": "A/B/C",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"EC": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"SV": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "115 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "132",
+"fire": "913"
+}
+},
+"GD": {
+"drive": "Left",
+"plugs": "G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"GT": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "110",
+"amb": "122/123",
+"fire": "122/123"
+}
+},
+"GY": {
+"drive": "Left",
+"plugs": "A/B/D/G",
+"power": "120 V \u00b7 60/50 Hz",
+"em": {
+"police": "911",
+"amb": "913",
+"fire": "912"
+}
+},
+"HT": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "110 V \u00b7 60 Hz",
+"em": {
+"police": "114",
+"amb": "116",
+"fire": "115"
+}
+},
+"HN": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "195",
+"fire": "198"
+}
+},
+"JM": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "110 V \u00b7 50 Hz",
+"em": {
+"police": "119",
+"amb": "110",
+"fire": "110"
+}
+},
+"MX": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"NI": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "118",
+"amb": "128",
+"fire": "115"
+}
+},
+"PA": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"PY": {
+"drive": "Right",
+"plugs": "A/B/C/N",
+"power": "220 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"PE": {
+"drive": "Right",
+"plugs": "A/B/C",
+"power": "220 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"KN": {
+"drive": "Left",
+"plugs": "A/B/D/G",
+"power": "230 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"LC": {
+"drive": "Left",
+"plugs": "A/B/G",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "911/999",
+"amb": "911/999",
+"fire": "911/999"
+}
+},
+"VC": {
+"drive": "Left",
+"plugs": "A/B/G",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999/911",
+"amb": "999/911",
+"fire": "999/911"
+}
+},
+"SR": {
+"drive": "Left",
+"plugs": "C/F",
+"power": "127 V \u00b7 60 Hz",
+"em": {
+"police": "115",
+"amb": "115",
+"fire": "115"
+}
+},
+"TT": {
+"drive": "Left",
+"plugs": "A/B",
+"power": "115 V \u00b7 60 Hz",
+"em": {
+"police": "999/911",
+"amb": "811",
+"fire": "990"
+}
+},
+"US": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"UY": {
+"drive": "Right",
+"plugs": "C/F/I/L",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"VE": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911/171",
+"amb": "911/171",
+"fire": "911/171"
+}
+},
+"AU": {
+"drive": "Left",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "000",
+"amb": "000",
+"fire": "000"
+}
+},
+"FJ": {
+"drive": "Left",
+"plugs": "I",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"KI": {
+"drive": "Left",
+"plugs": "I",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "100/999",
+"amb": "100/999",
+"fire": "100/999"
+}
+},
+"MH": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"FM": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"NR": {
+"drive": "Left",
+"plugs": "I",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "110",
+"amb": "111",
+"fire": "112"
+}
+},
+"NZ": {
+"drive": "Left",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "111",
+"amb": "111",
+"fire": "111"
+}
+},
+"PW": {
+"drive": "Right",
+"plugs": "A/B",
+"power": "120 V \u00b7 60 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"PG": {
+"drive": "Left",
+"plugs": "I",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "112",
+"amb": "111",
+"fire": "110"
+}
+},
+"WS": {
+"drive": "Left",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "999",
+"amb": "999",
+"fire": "999"
+}
+},
+"SB": {
+"drive": "Left",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911/999",
+"amb": "911/999",
+"fire": "911/999"
+}
+},
+"TO": {
+"drive": "Left",
+"plugs": "I",
+"power": "240 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"TV": {
+"drive": "Left",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "911",
+"amb": "911",
+"fire": "911"
+}
+},
+"VU": {
+"drive": "Right",
+"plugs": "I",
+"power": "230 V \u00b7 50 Hz",
+"em": {
+"police": "111",
+"amb": "112",
+"fire": "113"
+}
+}
+}

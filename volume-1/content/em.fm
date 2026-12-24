@@ -1,0 +1,792 @@
+@page EM-00 | EMERGENCY MEDICINE | First principle: nobody invents anything while bleeding out.
+@jp 救急
+@opt kind=opener
+@opt joke=Don't panic. Then do the numbered things, in order.
+@raw <div class="opener-num">EM</div>
+No ambulance is coming, and nobody in the room knows more than you do. Everything in this book assumes a living reader, so the living comes first. These pages are built for shaking hands: numbered steps, one action per number, red where a mistake kills. Read every page **once, calmly, now**, so that later you only have to look.
+## THE ORDER OF THINGS (DRCABCDE)
+> **D**anger to you? **R**esponse? **C**atastrophic bleeding → **A**irway → **B**reathing → **C**irculation → **D**isability → **E**xposure. Fix each before moving on.
+~ Checked against AHA/AAP 2025 CPR & ECC Guidelines and ERC 2025 where they agree. Not a substitute for a course: take one. A book cannot feel for a pulse.
+|# WHICH PAGE? WHAT YOU SEE → WHERE TO GO
+|h you see | go to
+| not breathing normally | {r:EM-03} adult · EM-04 child
+| breathing, will not wake | EM-05
+| cannot speak or cough | {r:EM-06}
+| blood spurting or pooling | {r:EM-07} · EM-08
+| pale, cold, sweaty, fast pulse | EM-09
+| burn | EM-11
+| fall, crash, knock to the head | EM-12
+| chest pain · face droop · slurred speech | EM-13
+| swelling or wheeze after a sting or food | EM-14
+| hot and confused | EM-15
+| cold; shivering, or shivering stopped | EM-16
+| headache or breathless at altitude | EM-17
+| broken bone, sprain, dislocation | EM-20
+| vomiting, diarrhoea, poison swallowed | EM-22
+| baby coming | EM-24
+| shaken, numb, panicking afterwards | EM-26
+@see EM-01, EM-03, EM-07
+
+@page EM-01 | CALL FOR HELP | Say where first. Everything else second.
+@opt index=112;911;999;emergency numbers;dispatcher
+1. **Call.** {r:**112**} works across Europe and on most GSM phones worldwide, often with no SIM. **911** in North America, **999** UK/IE, **000** Australia, **110/119** Japan. Country cards (CO) list each number.
+2. **WHERE first.** Country, town, street, landmark, or grid/coordinates. Dispatch cannot send help to a *what*.
+3. **WHAT happened**, in one sentence: “car crash, two hurt.”
+4. **WHO**: how many, how bad, conscious? Then your callback number.
+5. **Stay on the line.** Put the phone on speaker and keep working. Let the dispatcher hang up first.
+6. **Send someone to the road** to wave responders in.
+|# WHAT TO SAY — FILL THE BLANKS
+|h say | example
+| where | 2 km N of Kuopio, Route 5, km post 412
+| what | car off road into trees
+| who | 2 adults; 1 not breathing
+| you | name + callback number (e.g. Johnny, +1 555 0100); "I am staying here"
+## NO SIGNAL?
+> Climb. Even one bar sends SMS. Many networks accept **text-to-112/911** (pre-register in the EU/UK). Satellite SOS on recent phones: go outside, clear sky, follow the on-screen aim. Then signal (NV-05).
+~ Coordinates read aloud: degrees, minutes, then N/S, E/W. Spell names with NATO (NV-07).
+|# HANDOVER TO PARAMEDICS · MIST
+| M | mechanism: what happened, when
+| I | injuries found
+| S | signs: pulse, breathing, AVPU, with times
+| T | treatment given, with times (tourniquet time!)
+|# HISTORY · SAMPLE
+| S | signs and symptoms
+| A | allergies
+| M | medications
+| P | past illness, pregnancy
+| L | last food and drink
+| E | events leading up to it
+@see EM-02, NV-05, CO-00
+
+@page EM-02 | SCENE, TRIAGE, PRIMARY SURVEY | You are no use to anyone as patient number two.
+@opt index=triage;primary survey;ABCDE;scene safety
+!! FIRST RULE
+> Look before you touch: traffic, fire, electricity, gas, water, unstable ground, hostile people, animals. If the scene can kill you, it will. Make it safe or wait.
+1. **Count patients, note mechanism.** Falls, crashes and blasts predict hidden injuries.
+2. **Delegate the call**: point at one person: “You. Call 112. Come back and tell me.”
+3. **Catastrophic bleeding first** (EM-07), then **A**irway open? **B**reathing normal? **C**irculation: pulse, skin color, other bleeding? **D**isability: AVPU, pupils, moves all limbs? **E**xposure: find every wound, then cover against cold.
+4. **Unresponsive + not breathing normally → CPR now** (EM-03).
+5. **Breathing but unresponsive → recovery position** (EM-05).
+|# TRIAGE WHEN HELP IS SCARCE (START, simplified)
+|h tag | who | means
+| !RED | not breathing well, big bleed, shock, can't obey commands | now
+| YELLOW | serious but stable; can't walk | next
+| GREEN | walking wounded | later
+| BLACK | not breathing after airway opened | expectant
+|# AVPU — LEVEL OF CONSCIOUSNESS
+| A | Alert | eyes open, talks
+| V | Voice | responds to voice only
+| P | Pain | responds to pain only
+| U | Unresponsive | nothing
+~ Re-triage often: patients change colour. Tie the colour on a wrist.
+|# TRAUMA ORDER · MARCH (TCCC)
+|h | what | do
+| M | massive bleeding | press, pack, tourniquet (EM-07/08)
+| A | airway | jaw thrust, recovery position (EM-05)
+| R | respiration | chest wound → seal it; breathing worse → burp the seal
+| C | circulation | other bleeds, pulse, skin; shock (EM-09)
+| H | hypothermia · head | insulate under and over; GCS (EM-12)
+~ Then **head to toe**, front and back, both hands; check gloves for blood after each pass. Write findings with times.
+@see EM-03, EM-07
+
+@page EM-03 | CPR — ADULT | Unresponsive and not breathing normally: push hard, push fast.
+@jp 心肺蘇生
+@opt index=CPR;chest compressions;AED;defibrillator;agonal breathing;Stayin' Alive
+@fig cpr
+1. **Shout, call 112, send for an AED.** On your own with a phone: speaker on, start.
+2. **Heel of hand, center of chest** (lower half of breastbone), other hand on top, arms straight, shoulders over hands.
+3. **Depth {r:5–6 cm}. Rate {r:100–120/min}.** Full recoil. Pauses under 10 s.
+4. **30 : 2** if trained and willing; otherwise hands-only, nonstop.
+5. **AED** as soon as it arrives: on, pads on bare chest, follow the voice, nobody touches during analysis or shock. Restart compressions immediately after.
+!! AGONAL GASPS
+> Occasional snorts or gasps are **not** breathing. Start compressions.
+~ Tempo: “Stayin' Alive” (103 bpm). Swap compressors every 2 min. Stop only for signs of life, a professional, or exhaustion.
+|# AED: AWKWARD CHESTS
+| wet | pull clear of water, wipe the chest dry
+| lump under collarbone | pacemaker: put the pad beside it, not on it
+|# SPECIAL CASES (ERC 2025, AHA 2025)
+| drowning | **5 rescue breaths first**, then 30 : 2
+| opioid overdose | naloxone if you have it; never instead of CPR
+| very cold | pulse check up to 1 min; not dead until warm
+| visibly pregnant | push the bump to her left with one hand while others compress
+@see EM-04, EM-05, EM-01
+
+@page EM-04 | CPR — CHILD & INFANT | Same rate. Gentler depth. Breaths matter more.
+@opt index=infant CPR;child CPR;pediatric
+@fig infantcpr
+|h | infant <1 y | child 1 y–puberty
+| hands | heel of 1 hand, or 2 thumbs encircling | 1 or 2 hands
+| depth | ~4 cm (⅓ chest) | ~5 cm (⅓ chest)
+| rate | 100–120/min | 100–120/min
+| 1 rescuer | 30 : 2 | 30 : 2
+| 2 rescuers | 15 : 2 | 15 : 2
+| breaths | cover mouth + nose; puffs | mouth; tilt head gently
+1. **Alone with no phone?** Give **2 minutes of CPR first**, then go for help. Children arrest from lack of oxygen, so breaths count.
+2. **Open the airway:** infant head *neutral* (sniffing), child slightly tilted.
+3. **Each breath ~1 s**, just enough to see the chest rise.
+4. **AED:** child pads if available; adult pads are fine if not. On an infant, front-and-back placement.
+~ 2025 AHA/AAP: the two-finger infant technique is retired; it rarely reaches depth.
+|# A CHILD IS SERIOUSLY ILL IF (WHO IMCI danger signs)
+| drinking | cannot drink or breastfeed
+| vomiting | vomits everything
+| seizure | convulsions now or during this illness
+| alertness | lethargic, floppy, hard to wake
+| breathing | chest pulls in, grunting, blue lips
+~ Any one sign → hospital now. Babies under 3 months with a temperature of 38 °C or more see a doctor the same day (NICE).
+@see EM-03, EM-06
+
+@page EM-05 | RECOVERY POSITION | Breathing but unresponsive: keep the airway open, let fluids drain.
+@opt index=recovery position;unconscious;vomit
+@fig recovery
+1. **Near arm** out at right angle, elbow bent, palm up.
+2. **Far hand** across the chest, back of hand against the near cheek. Hold it there.
+3. **Far knee up**, foot flat. Pull the knee toward you: they roll onto their side.
+4. **Top leg** bent at hip and knee at right angles so they can't roll forward.
+5. **Tilt head back**, mouth angled down. Recheck breathing every minute.
+!! SPINE?
+> Suspected neck injury and breathing fine: leave them on their back, hold the head. Vomiting or alone and leaving to get help: roll them anyway, keeping head, neck and body in line. Airway beats spine.
+~ Pregnant: **left** side. Stops breathing normally → on the back, CPR.
+|# OTHER POSITIONS · AWAKE PATIENTS
+|h problem | position
+| breathless (asthma, heart) | sitting up, leaning forward on a table
+| chest pain | half-sitting, knees bent (W)
+| shock | flat on the back, insulated
+| late pregnancy, faint | on her left side
+## DRUNK OR DRUGGED, CAN'T BE WOKEN
+> An emergency, not “sleeping it off”. Recovery position, stay, check breathing. Call 112 if it is slow (< 10/min), noisy or irregular, or skin is cold or blue.
+@see EM-03, EM-12
+
+@page EM-06 | CHOKING | Can they cough? Let them. Can't? Act now.
+@opt index=choking;Heimlich;abdominal thrusts;back blows;airway obstruction
+@fig choking
+1. **“Are you choking?”** Coughing or talking: encourage coughing, stay close.
+2. **Silent, can't breathe:** lean them forward, **5 sharp back blows** between the shoulder blades, heel of hand.
+3. **5 abdominal thrusts:** fist above navel, below ribs, other hand over it, sharply **in and up**.
+4. **Alternate 5 and 5** until it comes out or they collapse.
+5. **Collapses:** lower to the floor, call 112, **start CPR**. Look in the mouth before breaths; remove only what you can **see**.
+|h who | sequence
+| adult / child | 5 back blows ⇄ 5 abdominal thrusts
+| infant <1 y | 5 back blows ⇄ 5 chest thrusts (heel of hand), face down along your forearm
+| pregnant / large | 5 back blows ⇄ 5 chest thrusts
+| yourself | thrust your belly onto a chair back
+~ No blind finger sweeps. Anyone who needed thrusts sees a doctor: they bruise organs. (AHA 2025, ERC 2025.)
+## DROWNING (ERC 2025)
+> Reach or throw, don't go. Once out: unresponsive and not breathing normally → **5 rescue breaths**, then CPR 30 : 2. Don't try to drain water from the lungs; expect vomit and roll them to clear it. Keep them warm.
+|# AFTER ANY WATER RESCUE
+| cough, breathless, chest pain, confused within 8 h | hospital, even if they felt better
+@see EM-03, EM-04
+
+@page EM-07 | SEVERE BLEEDING | The most preventable death in trauma. Minutes matter.
+@jp 止血
+@opt index=bleeding;hemorrhage;pressure;wound packing;junctional
+!! TIME
+> A torn thigh artery can kill in **3–5 minutes**. Act first, ask later.
+1. **Press hard** on the wound with gauze, cloth, a shirt: both hands, straight arms, body weight. Don't peek.
+2. **Soaked through? Add more on top.** Never lift the first layer; it holds the clot.
+3. **Limb still bleeding → tourniquet** (EM-08). Don't hesitate: TQs save limbs and lives.
+4. **Neck, armpit, groin** (no tourniquet fits): **pack the wound**. Push gauze into the cavity, finger by finger, until full. Then press **3+ minutes** (10 for plain gauze).
+5. **Chest or belly:** pressure on the visible bleed, keep still, keep warm, evacuate fast.
+6. **Then treat for shock** (EM-09) and keep them warm on an insulated surface.
+|# IS IT LIFE-THREATENING?
+| spurting or pulsing | yes
+| pooling, soaking clothes fast | yes
+| bleeding through dressings | yes
+| any amputation | yes
+| steady ooze that slows under pressure | no — dress it (EM-10)
+~ Gloves if you have them; plastic bag on your hand if you don't. Blood on you is a later problem; blood outside them is a now problem.
+|# SPECIAL BLEEDS
+|h situation | do
+| amputated part | wrap in damp gauze, seal in a bag, bag on ice; never ice directly
+| impaled object | leave it in; pad around it, bandage over the padding
+| nosebleed | sit up, lean forward, pinch soft part 10 min (EM-23)
+| scalp | bleeds hard, rarely fatal: firm pressure, then check the skull
+| varicose vein | lie down, leg up high, press
+| vomit/cough blood, black stool | internal: nothing by mouth, evacuate
+| pinned > 15 min (crush) | release, treat shock, evacuate: kidneys at risk
+@see EM-08, EM-09, EM-10
+
+@page EM-08 | TOURNIQUET | High and tight. Tight means the bleeding stops.
+@opt index=tourniquet;windlass;CAT;improvised tourniquet
+@fig tourniquet
+1. **5–7 cm (2–3 in) above the wound**, on the limb toward the body. Never on a joint (elbow, knee): go above it.
+2. **Can't find the wound** or in danger: **high and tight**, at the top of the limb, over clothes. Refine later.
+3. **Tighten the windlass until the bleeding stops** and the pulse below is gone. Lock it.
+4. **Write the time** on the tourniquet or the forehead: {r:**TQ 14:32**}.
+5. **Still bleeding?** Put a second one directly above the first.
+6. **Never loosen** it to check. Medical staff remove it.
+## IMPROVISED
+> Band **≥ 4 cm wide** (cravat, folded belt, triangular bandage), stick as a windlass, second tie to lock. Cord, wire and zip ties cut instead of compressing. A real tourniquet is better; carry one.
+~ It hurts. That is normal; don't loosen it because they complain. Under 2 hours, limb loss from the TQ itself is rare.
+~ Once on, it stays on: in the field, only a trained medic “converts” a tourniquet to a pressure dressing, and not after 2 hours. Mark **T** and the time on the forehead.
+~ Groin, armpit and neck (junctional) wounds can't take a limb tourniquet: pack the wound tightly and press hard for 3 min or more (EM-07). Still bleeding past one tourniquet: add a second just above it.
+@see EM-07, EM-09
+
+@page EM-09 | SHOCK | Organs starving for blood. The body hides it, then can't.
+@opt index=shock;hypovolemia;lethal triad
+1. **Recognize:** pale, cool, clammy skin · fast weak pulse · fast shallow breathing · thirst · anxiety → confusion → unresponsive. Capillary refill > 2 s.
+2. **Stop the cause** (EM-07). Nothing else on this page matters if bleeding continues.
+3. **Lay flat.** Do not raise the legs if there is head, chest, belly, spine, pelvic or leg injury, or breathing trouble.
+4. **Keep warm**, top and bottom. Cold + acidic blood + failed clotting = the {r:lethal triad}.
+5. **Nothing by mouth.** Moisten lips only.
+6. **Evacuate.** Shock needs blood and IV fluids you don't carry.
+~ Talk to them. Calm voice, simple tasks (“squeeze my hand”). You are part of the treatment.
+## ANAPHYLACTIC SHOCK
+> Different cause, same collapse: see EM-14. Epinephrine first, position second.
+|# BLOOD LOSS · adult ≈ 70 kg (ATLS classes)
+|h class | lost | pulse | mind
+| I | < 15 % · < 750 ml | < 100 | a bit anxious
+| II | 15–30 % · 0.75–1.5 l | 100–120 | anxious
+| III | 30–40 % · 1.5–2 l | 120–140 | confused, BP falls
+| IV | > 40 % · > 2 l | > 140 | {r:lethargic}
+~ **Shock index** = pulse ÷ systolic BP; > 1.0 suggests major loss. The young, fit, and those on beta-blockers hide it until late.
+|# NOT BLEEDING? OTHER CAUSES
+| anaphylaxis | trigger, swelling, wheeze → adrenaline, EM-14
+| heart | chest pain, breathless → sit up, EM-13
+| sepsis | infection + confused, fast breathing, mottled skin → hospital today
+| spinal cord | after injury: warm, dry, slow pulse → EM-12
+| chest | after trauma: breathless, one side not moving → evacuate now
+|# OBSERVATION LOG · every 5 min, write it down
+|h time | pulse | breaths | AVPU | skin
+| . | . | . | . | .
+| . | . | . | . | .
+| . | . | . | . | .
+@see EM-07, EM-14
+
+@page EM-10 | WOUNDS & INFECTION | Bleeding is today's problem. Infection is tomorrow's.
+@opt index=wound;infection;tetanus;irrigation;blister
+1. **Bleeding first** (EM-07).
+2. **Irrigate hard:** clean drinkable water, ½ liter or more, squirted under pressure (bag with a pinhole). Pick out debris.
+3. **Close only clean, fresh cuts** (< 6–8 h) with strips. Dirty, deep, bites, punctures: leave open, dress, evacuate.
+4. **Cover:** non-stick dressing, change daily or when soaked.
+5. **Infection signs:** spreading redness, heat, swelling, pus, fever, **red streaks up the limb** → evacuate now.
+6. **Tetanus:** dirty wound and > 5 years since a booster → a shot within days.
+|# DRESSING CHOICE
+| scrape, burn | non-stick + gauze
+| deep gash | pack, press, bandage firmly
+| puncture | irrigate, leave open
+| blister | pad around it, don't pop
+| animal bite | irrigate 15 min; rabies risk? evacuate
+~ Rabies: any mammal bite or bat contact in an endemic country = vaccine course, even weeks later. Wash with soap and water at once.
+|# RABIES EXPOSURE · WHO CATEGORIES
+|h cat | contact | action
+| I | touching, feeding, licks on intact skin | wash; nothing else
+| II | nibbles on bare skin, scratches without bleeding | wash · vaccine now
+| III | bites or scratches through the skin, licks on broken skin, any bat contact | {r:wash · vaccine + immunoglobulin}
+~ Wash every bite for 15 min with soap and running water. Rabies is almost always fatal once symptoms start; it is preventable until then.
+## TICKS
+> Fine tweezers, grip the tick as close to the skin as possible, pull straight up with steady pressure. No twisting, burning or oils. Clean the skin, note the date. Watch 30 days for an expanding rash or fever.
+|# TETANUS SHOT (CDC) · Td or Tdap
+|h wound | ≥ 3 doses | < 3 or unknown
+| clean, minor | booster if last ≥ 10 y ago | vaccine
+| dirty, puncture, bite, burn | booster if last ≥ 5 y ago | {r:vaccine + TIG}
+@see EM-07, EM-11
+
+@page EM-11 | BURNS & THE RULE OF NINES | Cool it, cover it, count it.
+@jp 熱傷
+@opt index=burns;rule of nines;scald;chemical burn;electrical burn
+@fig nines
+1. **Cool with cool running water, 20 min** (up to 3 h after). No ice, butter or toothpaste.
+2. **Remove rings, watches, tight clothes** before swelling. Leave stuck fabric.
+3. **Cover loosely** with cling film (lengthwise, not wrapped tight) or a clean non-fluffy cloth.
+4. **Keep the rest of them warm.** Cooling a big burn chills the patient.
+5. **Evacuate:** > 10 % (adult) or > 5 % (child), full thickness, face/hands/feet/genitals/joints, circumferential, chemical, electrical, or any airway sign (soot, hoarse voice).
+~ Palm of the patient's hand with fingers ≈ **1 %**. Count only blistered or worse; redness alone does not count.
+|# HOW DEEP?
+|h depth | looks | feels
+| superficial | red, dry, no blisters (sunburn) | painful
+| partial thickness | blisters, wet, pink | very painful
+| full thickness | white, leathery or charred | {r:painless}: nerves gone
+@see EM-10, EM-09
+
+@page EM-12 | HEAD, NECK & SPINE | Hold the head still. Watch for change.
+@opt index=head injury;concussion;spine;neck
+1. **Suspect spine** after falls > own height, diving, vehicle crashes, any head injury with confusion.
+2. **Hold the head** in line with both hands, kneeling at the top. Don't let them nod or turn.
+3. **Airway beats spine:** vomiting or not breathing → log-roll or reposition anyway.
+4. **Head wounds bleed a lot.** Firm pressure; avoid pressing on a soft or deformed skull.
+|# RED FLAGS AFTER A HEAD KNOCK → EVACUATE
+| repeated vomiting | worsening headache
+| drowsy, confused | unequal pupils
+| seizure | clear fluid from nose/ear
+| slurred speech | weakness one side
+| > 65 y or on blood thinners | lost consciousness at all
+~ Concussed: no sleeping pills, no alcohol, someone checks on them every few hours the first night.
+|# GLASGOW COMA SCALE · GCS = E + V + M (3–15)
+|h | eyes (E) | voice (V) | movement (M)
+| 6 | · | · | obeys commands
+| 5 | · | oriented | localizes pain
+| 4 | open by themselves | confused | withdraws from pain
+| 3 | open to voice | wrong words | abnormal flexion
+| 2 | open to pressure | sounds only | extends
+| 1 | none | none | none
+~ **8 or less: they cannot protect their airway.** AVPU is the quick version: Alert · responds to Voice · to Pain · Unresponsive. "P" is roughly GCS 8.
+|# NEXUS · THE NECK MAY BE CLEARED ONLY IF ALL FIVE ARE TRUE
+| 1 | no tenderness on the midline of the neck
+| 2 | no new numbness, weakness or tingling
+| 3 | normally alert
+| 4 | not intoxicated
+| 5 | no painful distracting injury elsewhere
+~ Any one fails: keep the head still and evacuate. In doubt, protect.
+@see EM-02, EM-05
+
+@page EM-13 | HEART ATTACK & STROKE | Time is muscle. Time is brain.
+@opt index=heart attack;stroke;FAST;aspirin;myocardial infarction
+## HEART ATTACK
+> Chest pressure or squeezing > a few minutes, or coming and going; pain into arm, neck, jaw, back; breathless, sweaty, sick. Women, diabetics, elderly: often **just** breathless, tired or sick.
+1. **Call 112.** Sit them half-upright (W position), knees bent.
+2. **Aspirin 300 mg** (or 4 × 81 mg) **chewed**, if not allergic, no bleeding disorder, conscious.
+3. **Collapse → CPR + AED** (EM-03).
+## STROKE — BE FAST
+|h | check | sign
+| B | Balance | sudden loss, dizzy
+| E | Eyes | sudden vision loss
+| F | Face | smile: one side droops
+| A | Arms | raise both: one drifts
+| S | Speech | slurred, wrong words
+| T | Time | call now; **note the time** symptoms began
+~ Stroke: no aspirin (might be a bleed), nothing by mouth. The time of onset decides the hospital's options. Write it down.
+## LOOKS LIKE A STROKE: CHECK SUGAR
+> Diabetic and confused, sweaty, odd? If they can swallow: **15–20 g fast sugar** (glucose tablets, ≈ 150 ml juice or non-diet soda). Re-check after 15 min; repeat once. Then a snack. Unconscious: nothing by mouth, recovery position, call.
+|# SEIZURE
+| do | protect the head, clear the area, **time it**, recovery position once it stops
+| don't | hold them down, put anything in the mouth
+| call 112 if | > 5 min · first seizure · injured · in water · pregnant · does not wake between seizures
+|# CHEST PAIN: THE OTHER KILLERS · all → 112
+| tearing pain through to the back | aortic dissection: no aspirin
+| breathless, fast pulse after a long trip or a swollen calf | blood clot in the lung
+| sudden sharp pain, breathless, one side quiet | collapsed lung
+~ Their own **nitroglycerin**: help them use it; not if faint or after sildenafil-type pills.
+@see EM-03, EM-01
+
+@page EM-14 | BITES, STINGS & ANAPHYLAXIS | Epinephrine first. Antihistamines are for later.
+@opt index=anaphylaxis;epinephrine;EpiPen;snake bite;bee sting;allergy
+1. **Anaphylaxis = airway, breathing or circulation trouble** after a trigger: swollen lips/tongue, wheeze, hoarse voice, faint, pale, often hives.
+2. **Epinephrine auto-injector into the outer thigh** through clothing, hold as labeled. Note the time.
+3. **Call 112.** Sit up if breathing is hard; lie flat with legs up if faint. Never stand them up.
+4. **No better in 5 min → second dose** (other thigh).
+5. **Snake bite:** keep still and calm, splint the limb, remove rings, mark swelling edge + time. No cutting, sucking, ice or tourniquet. Australian snakes: firm **pressure-immobilization** bandage, whole limb.
+6. **Bee sting:** scrape the stinger out sideways at once.
+|# ALLERGY: MILD OR ANAPHYLAXIS?
+|h sign | means | do
+| hives, itch, puffy eyes only | mild | antihistamine, watch, keep adrenaline at hand
+| hoarse, wheeze, throat tight, can't swallow | {r:anaphylaxis} | {r:adrenaline now}
+| pale, floppy, faint, collapse | {r:anaphylaxis} | {r:adrenaline now, lie flat}
+| vomiting, belly pain after an insect sting | {r:anaphylaxis} | {r:adrenaline now}
+~ Symptoms can come back hours later: everyone given adrenaline goes to hospital.
+|# DOSES (adrenaline/epinephrine 1 mg/ml IM)
+|h | auto-injector
+| adult & > 30 kg | 0.3 mg
+| child 15–30 kg | 0.15 mg
+~ Marine stings: vinegar for box jellyfish (Indo-Pacific); hot water (as hot as tolerated, ~45 °C) for most fish spines and other jellyfish pain.
+|# OTHER BITES & STINGS
+|h what | do
+| dog, cat, human | soap + running water 15 min; cat and human bites need antibiotics; rabies EM-10
+| funnel-web (Aus.) | pressure bandage + splint, as for snakes
+| stingray, weever, stonefish | hot water 30–90 min, hospital for stonefish
+| any dirty bite | tetanus booster if > 5 years
+@see EM-09, EM-01
+
+@page EM-15 | HEAT ILLNESS | Hot and confused is an emergency. Cool first, transport second.
+@opt index=heat stroke;heat exhaustion;hyperthermia;cramps
+|h | heat exhaustion | heat stroke
+| skin | sweaty, pale, clammy | hot; may be dry or sweaty
+| mind | normal, tired | {r:confused}, odd, seizure, collapse
+| temp | < 40 °C | ≥ 40 °C
+| fix | shade, lie down, fluids + salt | {r:cool now, call 112}
+1. **Heat stroke: cool first.** Best: immerse to the neck in cold water. Next: soak with water and fan hard, ice packs in neck, armpits, groin.
+2. **Cool until confusion clears** (≈ 39 °C if you have a thermometer), then stop.
+3. **Only give drinks** if fully awake and able to swallow.
+4. **Heat exhaustion:** shade, legs up, sip water with salt (½ tsp per liter) or oral rehydration salts.
+~ Prevention: drink to thirst plus a bit, salt in food, rest 12:00–15:00 local. Dark urine = behind on water.
+|# THE HEAT SPECTRUM, MILD TO LETHAL
+|h | signs | do
+| heat rash | prickly red spots | cool, loose clothes
+| cramps | painful spasms | rest, stretch, salty fluids
+| syncope | faints on standing | lie down, legs up, fluids
+| exhaustion | see table above | shade, fluids + salt
+| stroke | confused, ≥ 40 °C | {r:cold water now}
+## TOO MUCH WATER
+> Hours of sweating, drinking well beyond thirst, then headache, vomiting or confusion **with a normal temperature**: suspect low blood sodium. Stop the water, salty snacks if alert, evacuate. Never force fluids.
+|# WHO FALLS FIRST (CDC)
+| age | infants, small children, over 65
+| body | obese, unfit, ill with fever or diarrhoea, previous heat stroke
+| drugs | alcohol, diuretics, antihistamines, antipsychotics, stimulants
+| work | heavy labour in protective gear, first hot days of the year
+~ Acclimatise over 1–2 weeks. Drink at most **1.5 l per hour** and **12 l per day** (TB MED 507). A parked car can warm by **≈ 10 °C in 10 min**†: nobody stays in it.
+@see EM-16, SV-05
+
+@page EM-16 | COLD: HYPOTHERMIA & FROSTBITE | Shivering is good news. Shivering that stops is not.
+@opt index=hypothermia;frostbite;cold;shivering
+|h stage | core °C | looks like | do
+| mild | 35–32 | shivering, clumsy, “umbles” | dry, insulate, feed, move
+| moderate | 32–28 | shivering stops, confused | handle gently, horizontal, wrap
+| severe | < 28 | unresponsive, slow pulse | {r:CPR if no signs of life; evacuate}
+1. **Stop the loss:** out of wind and wet, insulate from the ground, wet clothes off (cut them), dry layers on.
+2. **Hypothermia wrap:** sleeping bag + vapor barrier (plastic) + warm bottles at chest, armpits, back. Not on limbs.
+3. **Moderate or worse:** keep horizontal, no rubbing, no walking. Rough handling can stop the heart.
+4. **Sweet warm drinks** only if alert and swallowing.
+## FROSTBITE
+> White, hard, numb. Rewarm only if it **won't refreeze**: 37–39 °C water, 30 min. Don't rub. Blisters: leave them. Walk out on frozen feet rather than thaw and refreeze.
+|# FROSTBITE DEPTH
+|h | looks like | after rewarming
+| frostnip | white, numb, soft | full recovery; warm it now
+| superficial | white or grey, skin hard, tissue below soft | clear blisters within 24 h
+| deep | hard, wood-like, numb | {r:blood blisters, black skin; hospital}
+## COLD WATER: 1 – 10 – 1
+> **1 minute** of cold shock: float, control your breathing, don't thrash. **10 minutes** of useful movement: get out or secure yourself. About **1 hour** before hypothermia makes you unconscious. Keep your head and chest out of the water.
+~ Trench foot needs no frost: days in wet, cold socks. Dry the feet and change socks every day.
+~ “No one is dead until warm and dead”: cold patients survive long CPR.
+|# WIND CHILL · EXPOSED SKIN FREEZES IN (Environment Canada)
+| −28 to −39 °C | 10–30 min | −48 to −54 °C | 2–5 min
+| −40 to −47 °C | 5–10 min | −55 °C and colder | {r:under 2 min}
+@see EM-15, SV-03
+
+@page EM-17 | ALTITUDE ILLNESS | Climb high, sleep low. Never ascend with symptoms.
+@opt index=altitude sickness;AMS;HAPE;HACE
+|h | sign | do
+| AMS | headache + nausea, fatigue, poor sleep; > 2 500 m | rest, don't go up
+| HACE | confused, staggering (heel-toe test fails) | {r:descend now}
+| HAPE | breathless at rest, cough, gurgling, blue lips | {r:descend now}
+1. **Above 3 000 m** raise sleeping altitude ≤ 500 m/night, rest day every 3–4 days.
+2. **Symptoms → stop.** Not better or worse in 24 h → descend.
+3. **Descend 300–1 000 m** for HACE/HAPE, even at night. Don't wait for a helicopter.
+4. **Drugs** (if carried & prescribed): acetazolamide prevents AMS; dexamethasone for HACE; nifedipine for HAPE; oxygen for all.
+~ Fitness gives no protection. Rule of thumb: if you feel ill at altitude, it's altitude until proven otherwise.
+|# LAKE LOUISE AMS SCORE (2018) · score each 0–3
+| headache | 0 none · 1 mild · 2 moderate · 3 severe
+| stomach | appetite, nausea, vomiting
+| fatigue | weakness, tiredness
+| dizziness | light-headedness
+~ **AMS = recent ascent + headache + total ≥ 3.** 3–5 mild · 6–9 moderate · 10–12 severe.
+|# THE AIR UP THERE · standard atmosphere
+|h altitude | pressure | O₂ vs sea level
+| 1 500 m | 846 hPa | 83 %
+| 2 500 m | 747 hPa | 74 %
+| 3 500 m | 658 hPa | 65 %
+| 4 500 m | 577 hPa | 57 %
+| 5 500 m | 505 hPa | 50 %
+| 7 000 m | 411 hPa | 41 %
+| 8 849 m | 314 hPa | 31 %
+~ Oxygen stays 20.9 % of the air; its pressure is what falls. Real pressure varies with latitude, season and weather.
+~ Sleeping altitude is what counts, not the highest point of the day. Normal up high, not AMS: faster breathing, more urine, breathing that pauses for seconds at night. Skip alcohol and sleeping pills the first nights: they slow breathing.
+@see EM-16, SV-01
+
+@page EM-18 | VITAL SIGNS | Normal ranges. Write the numbers down with the time.
+@opt index=vital signs;heart rate;pulse;respiratory rate;blood pressure;temperature
+|h age | heart /min | breaths /min | syst. BP
+| neonate ≤ 1 mo | 100–205 | 30–53 | 67–84
+| infant 1–12 mo | 100–180 | 30–53 | 72–104
+| toddler 1–2 y | 98–140 | 22–37 | 86–106
+| preschool 3–5 y | 80–120 | 20–28 | 89–112
+| school 6–11 y | 75–118 | 18–25 | 97–115
+| teen 12–15 y | 60–100 | 12–20 | 110–131
+| adult | 60–100 | 12–20 | 90–120
+~ Awake ranges (AHA PALS); asleep, lower.
+|# TEMPERATURE
+| fever | ≥ 38.0 °C | 100.4 °F
+| normal | 36.5–37.5 °C | 97.7–99.5 °F
+| hypothermia | < 35 °C | < 95 °F
+|# THE SET TO RECORD (every 5–15 min)
+| time · pulse (rate, regular?) · breathing (rate, effort) · skin (color, temp, moist) · AVPU · pupils · BP if you can · what you did
+|# NEWS2 EARLY WARNING SCORE (adult, RCP 2017)
+|. news
+|h | 3 | 2 | 1 | 0 | 1 | 2 | 3
+| breaths/min | ≤ 8 | · | 9–11 | 12–20 | · | 21–24 | ≥ 25
+| SpO₂ % | ≤ 91 | 92–93 | 94–95 | ≥ 96 | · | · | ·
+| on oxygen | · | yes | · | no | · | · | ·
+| syst. BP | ≤ 90 | 91–100 | 101–110 | 111–219 | · | · | ≥ 220
+| pulse | ≤ 40 | · | 41–50 | 51–90 | 91–110 | 111–130 | ≥ 131
+| mind | · | · | · | alert | · | · | C V P U
+| temp °C | ≤ 35.0 | · | 35.1–36.0 | 36.1–38.0 | 38.1–39.0 | ≥ 39.1 | ·
+~ Total **5–6 or any single 3: urgent review. 7+: emergency.** C = new confusion; V, P, U from AVPU. SpO₂ scale 1 shown; patients with known CO₂ retention use scale 2.
+## TAKE A PULSE
+> Wrist (radial) or neck (carotid, one side). Count 15 s × 4. No radial pulse but carotid present → blood pressure is low.
+|# ADULT BP mmHg (AHA/ACC 2017) · higher class wins · {r:crisis > 180 / > 120}
+| normal | < 120 / < 80 | elevated | 120–129 / < 80
+| stage 1 | 130–139 / 80–89 | stage 2 | ≥ 140 / ≥ 90
+@see EM-02, EM-09
+
+@page EM-19 | FIRST-AID KIT | What to carry, and what each thing is for.
+@opt index=first aid kit;IFAK;medications
+@cols
+|# TRAUMA
+| tourniquet (CAT/SOF-T) | 1–2
+| compressed / hemostatic gauze | 2
+| pressure bandage 10 cm | 1
+| trauma shears | 1
+| nitrile gloves | 4 pr
+| chest seal | 1
+| SAM splint | 1
+| triangular bandage | 2
+| space blanket | 1
+@col
+|# EVERYDAY
+| adhesive strips, closure strips | 20
+| non-stick pads, tape | 6 / 1
+| blister kit | 1
+| tweezers, tick card | 1
+| antiseptic / irrigation syringe | 1
+| oral rehydration salts | 6
+| thermometer | 1
+| pen + waterproof card | 1
+| CPR face shield | 1
+@endcols
+|# MEDICATIONS (check allergies, labels, your doctor)
+|h drug | for
+| paracetamol / acetaminophen | pain, fever
+| ibuprofen | pain, swelling (not with bleeding, ulcer, late pregnancy)
+| aspirin 300 mg | suspected heart attack only (EM-13)
+| loperamide | diarrhoea without fever or blood
+| cetirizine · loratadine | hay fever, hives; not for anaphylaxis
+| hydrocortisone 1 % cream | itchy rash, bites
+| oral rehydration salts | diarrhoea, vomiting, heat
+| epinephrine auto-injector | if prescribed: carry 2
+## NO ORS? WHO HOME RECIPE
+> **1 litre** clean water + **6 level teaspoons** sugar + **½ level teaspoon** salt. Stir to dissolve. Sip often. Make fresh every 24 h.
+~ Doses: EM-25. Write expiry dates on the lid; check and refill after every use. Practise with your tourniquet until you can apply it one-handed in under a minute.
+|# NO KIT? IMPROVISE
+|h item | from
+| tourniquet | triangular bandage, belt or tie + stick (EM-08)
+| gauze, pads | clean cotton T-shirt, sanitary pads, nappies
+| chest seal | plastic bag or wrap taped on all sides; lift a corner if breathing worsens
+| splint, sling | rolled magazine, sleeping mat, shirt tail pinned up
+| irrigation | clean drinking water in a bag, pinhole in a corner
+| gloves | plastic bags over the hands
+~ Store drugs below 25 °C; epinephrine left in a hot car may fail.
+@see EM-25, EM-07, SV-17
+
+@page EM-20 | FRACTURES, SPRAINS & SPLINTS | Splint it where it lies. Check the hand or foot beyond it, then check again.
+@opt index=fracture;broken bone;splint;sprain;dislocation;open fracture;pelvis;Ottawa ankle rules;CSM;stretcher;litter;carry
+1. **Look for:** deformity, swelling, point tenderness, grating, can't bear weight or use it. Unsure? Treat as broken.
+2. **Check CSM beyond the injury:** circulation (colour, warmth, pulse), sensation, movement. Write it down with the time.
+3. **Splint in the position found**, padded, including the joint above and the joint below. Only if the limb beyond is cold and pulseless: one gentle pull in line to straighten, then splint.
+4. **Recheck CSM** after splinting and every 30 min. Numb, blue or cold → loosen.
+5. **Open fracture** (bone through skin): rinse off gross dirt, cover with a moist clean dressing, splint, {r:evacuate: infection risk is high}; antibiotics as soon as available.
+|# SPECIAL CASES
+| thigh (femur) | can lose 1–1.5 L of blood inside the thigh†: treat for shock (EM-09); traction splint if trained
+| pelvis | pain in hips or groin after a fall or crash: {r:bind a sheet round the hips at the level of the bony points at the top of the thighs}, knees and ankles tied together; don't rock the pelvis
+| ribs | let them breathe; no tight strapping; cough with a pillow hugged; worsening breathlessness = EM-02
+| spine | EM-12
+| dislocation | splint as found. Far from help (days), a finger may be eased back with steady in-line pull; shoulders, hips and knees: only if trained (FM 21-76)
+|# IMPROVISED SPLINTS & SLINGS
+| rigid | sticks, rolled sleeping mat or magazines, tent poles, SAM splint; pad every gap
+| soft | pillow or rolled blanket around an ankle; tape a finger to its neighbour (buddy strap)
+| leg to leg | pad between, tie at thighs, knees, ankles: not over the break
+| sling | triangular bandage, or pin the shirt-tail hem up over the arm
+## SPRAIN OR BREAK? OTTAWA ANKLE RULES
+> X-ray (or treat as broken) if there is bone tenderness at the back edge or tip of either ankle bone over the lowest 6 cm, or the person **can't take 4 steps** (limping counts) both straight after and when examined. Otherwise: rest, ice 20 min at a time, compression, elevation, then move gently within pain.
+@see EM-21, EM-09, EM-12
+
+@page EM-21 | CARRIES & EVACUATION | Moving a casualty is a decision, not a reflex. Plan it, then lift together.
+@opt index=evacuation;carry;drag;stretcher;litter;fireman's carry;moving a casualty;rescue
+@fig carry
+|# STAY OR EVACUATE?
+| {r:evacuate now} | worsening consciousness, breathing or bleeding · chest or belly injury, suspected internal bleeding · open fracture, femur, pelvis, spine with symptoms · spreading infection, high fever, severe dehydration
+| can wait | stable and alert, pain controlled · simple fracture splinted with good CSM · sprains, minor wounds · mild illness improving within 24 h: keep them warm, fed and watched
+|# ONE RESCUER
+| blanket or clothes drag | grab the shoulders of the jacket or a blanket under them; pull head first, in line with the spine: the safest single-rescuer move
+| fireman's carry | over one shoulder, your arm between their legs holding their wrist; not for spine injuries
+| pack-strap | their arms over your shoulders, wrists held at your chest: long distance, conscious casualty
+|# LITTER RULES
+| team | 4 carriers (6 for distance), one in charge who calls every lift and step
+| test | lift it with a carrier in it before the patient
+| strap | pad and tie the casualty on; feet first on the flat, head uphill on any slope
+| improvise | two jackets buttoned with sleeves turned inside, poles through the sleeves; or a rope laced zigzag between poles
+~ Helicopter: NV-06. Tape times and treatment to their chest (MIST, EM-01).
+@see EM-20, NV-06, EM-01
+
+@page EM-22 | DIARRHOEA, DEHYDRATION & POISONING | Diarrhoea kills by drying you out. Oral rehydration fixes most of it.
+@opt index=diarrhoea;diarrhea;dehydration;oral rehydration;ORS;zinc;cholera;poisoning;overdose;naloxone;activated charcoal;poison control
+|# HOW DRY? (WHO)
+|h | some dehydration | severe dehydration
+| alertness | restless, irritable | {r:lethargic or unconscious}
+| eyes | sunken | {r:sunken}
+| thirst | drinks eagerly | {r:drinks poorly or can't}
+| skin pinch (belly) | goes back slowly | {r:very slowly, > 2 s}
+~ Two or more signs in a column put the person in that column. Severe = IV fluids or a nasogastric tube if at all possible; give ORS by mouth on the way.
+|# HOW MUCH ORS (WHO Plan A · after each loose stool)
+|. num
+| under 2 years | >50–100 mL | 2–10 years | >100–200 mL
+| older children, adults | >as much as wanted | some dehydration (Plan B) | >75 mL/kg over 4 h
+~ Recipe: EM-19 (1 L water + 6 level tsp sugar + ½ level tsp salt). Small sips: a teaspoon every 1–2 min if vomiting. **Keep breastfeeding and eating.** Children: zinc 10 mg/day (under 6 months) or 20 mg/day for 10–14 days (WHO).
+|# GET HELP IF
+| blood in the stool · high fever · signs of severe dehydration · can't keep fluids down · infant under 6 months · lasting > 14 days · "rice-water" stools in a cholera area (litres per day: ORS in big volumes, isolate, 0.5 % chlorine for soiled things, CR-15)
+!! POISONING
+> **Call a poison centre** (US 1-800-222-1222; elsewhere via 112/911). Bring the container. {r:Do not make them vomit.} Corrosives (lye, acid, bleach): don't neutralize; rinse the mouth. Activated charcoal only on advice, within 1 h, and never for corrosives, petrol/kerosene, alcohols, iron or lithium. Skin or eyes: flush 20 min with running water (CR-14).
+|# OVERDOSE & INTOXICATION
+| opioids | pinpoint pupils, slow or no breathing, blue lips: **naloxone** (nasal 4 mg; repeat every 2–3 min if no response), rescue breaths, recovery position (EM-05). It can wear off before the drug: watch 2 h+
+| alcohol | can't be woken, breathing < 8/min, seizure, blue or cold skin: recovery position, never leave them alone; no coffee or cold shower
+| mushrooms | symptoms starting 6 h or more after eating suggest amatoxin: {r:hospital even if they feel better} (SV-10)
+| carbon monoxide | headache, nausea in everyone in the room: fresh air, CR-13
+@see EM-19, EM-25, SV-14
+
+@page EM-23 | EYES, EARS, NOSE & TEETH | Small injuries far from help become big ones. Here's what to do in the meantime.
+@opt index=eye injury;chemical in eye;snow blindness;nosebleed;ear;knocked out tooth;toothache;dental abscess;lost filling;clove oil;broken jaw
+|# EYES
+| chemical | flush at once with running water, **20 min** (alkali, lye, cement, lime: 30–60 min), lids held open, from the nose side outward; then medical care
+| grit | don't rub. Blink under water, flush, or pull the upper lid down over the lower lashes. Embedded or on the coloured part: don't dig; cover and evacuate
+| penetrating object | {r:don't remove it.} Shield with a cup taped over the eye, no pressure; cover the other eye too (eyes move together)
+| snow blindness | gritty, painful eyes hours after sun on snow or water: dark place, cool cloths, no rubbing; heals in 1–3 days. Prevent: sunglasses, or slits cut in bark or card
+| black eye | cold compress; check vision and that both eyes move. Double vision, blood in the eye, or a sunken eye → evacuate
+|# NOSE & EARS
+| nosebleed | sit up, lean **forward**, pinch the soft part **10–15 min** without letting go; no head back. More than 30 min, or after a head injury → help
+| insect in ear | tilt that ear up, a few drops of cooking oil to drown it, then flush with warm water. Not if the eardrum may be burst (pain, discharge)
+| object in ear | tip the head and shake gently; don't poke after it
+|# TEETH (IADT)
+| knocked-out adult tooth | hold by the crown, not the root. Rinse 10 s in milk or saline, **push it back in within minutes**, bite on cloth. Can't? Store in milk, saline or the person's cheek; dentist within 1 h. {r:Never replant a baby tooth}
+| broken tooth | rinse, cover sharp edges with wax or sugar-free gum; temporary filling kit (zinc oxide + eugenol)
+| toothache | rinse with warm salt water; ibuprofen + paracetamol together (EM-25); a drop of clove oil on cotton against the tooth
+| abscess | throbbing pain, swelling of gum or face, bad taste: warm salt rinses, pain relief, dentist; {r:swelling of the floor of the mouth, neck or round the eye, or trouble swallowing or breathing = emergency}
+| broken jaw | teeth don't meet; support the jaw with a bandage over the head, keep airway clear (lean forward), evacuate
+| keeping teeth | brush twice a day with fluoride paste; no brush: a chewed twig (miswak, neem)
+@see EM-25, EM-10, EM-19
+
+@page EM-24 | EMERGENCY CHILDBIRTH | Most babies deliver themselves. Your job is clean hands, a warm towel and patience.
+@opt index=childbirth;delivery;labour;labor;umbilical cord;placenta;newborn;postpartum bleeding;breech;cord prolapse
+~ **Birth is near** when contractions are 2–3 min apart, she feels an urge to push, or the head shows. First labours average 12–18 h, later ones 6–8 h†. Call for help.
+1. **Prepare:** wash hands, gloves; clean towels, a warm room, a sheet under her. She chooses the position: semi-sitting, on her side or on all fours.
+2. **Head:** let it come slowly, supported by a flat hand; don't pull. Cord round the neck: loop it over the head if loose; if tight, let the baby somersault out through it.
+3. **Shoulders:** the next contraction turns the baby. Guide the head gently down for the top shoulder, then up for the bottom one. Hold firmly in a towel: babies are slippery. Note the time.
+4. **Baby:** dry vigorously, swap the wet towel, **skin-to-skin** on her chest, cover both and the baby's head.
+5. **Not breathing after drying (≈ 30–60 s)?** Head level (neutral), give **5 slow breaths** over mouth and nose (2–3 s each, chest rises), then about 30 breaths/min. No heartbeat or < 60/min after 30 s of good breaths: compressions with two thumbs, **3 compressions : 1 breath** (ERC/AHA 2025).
+6. **Cord:** wait at least **1–3 min** (WHO). Tie tightly with clean string ≈ 10 and 15 cm from the baby; cut between with a boiled blade. Help a few hours away? Leave it uncut, placenta wrapped beside the baby.
+7. **Placenta:** comes in 5–30 min with mild contractions. {r:Never pull on the cord.} Keep it for inspection.
+|# BLEEDING AFTER BIRTH (> 500 mL · soaking a towel)
+| 1 | rub the top of the womb firmly through the belly (below the navel) until it feels hard like a grapefruit; repeat
+| 2 | put the baby to the breast (releases oxytocin); empty her bladder
+| 3 | lie her flat, legs up, keep warm, evacuate: {r:this is the commonest cause of maternal death}
+|# GET HELP AT ONCE
+| buttocks, foot or arm first | let it deliver without pulling; hands off until the shoulders are born
+| cord appears first (prolapse) | her knees to chest, bottom up; push the baby's head gently off the cord; keep the cord warm and moist
+| stuck shoulders | knees pulled right back to her chest, pressure just above the pubic bone
+| fits, severe headache, blurred vision | eclampsia: on her side, protect from injury
+@see EM-03, EM-04, EM-25
+
+@page EM-25 | MEDICATIONS & DOSES | Weight-based for children. Labels outrank this page. The dose makes the poison.
+@opt index=medication doses;paracetamol dose;acetaminophen;ibuprofen dose;aspirin;loperamide;antihistamine;diphenhydramine;child weight;expired medicines;shelf life
+|# COMMON OVER-THE-COUNTER DOSES
+| **paracetamol** (acetaminophen) | **adult** 500–1 000 mg every 4–6 h, {r:max 4 g/day} (3 g if liver disease, heavy drinking or < 50 kg) · **child** 15 mg/kg every 4–6 h, max 4 doses/day. Overdose wrecks the liver with no early symptoms: count combination cold remedies
+| **ibuprofen** | **adult** 200–400 mg every 6–8 h with food, max 1 200 mg/day (OTC) · **child** 6 months+: 5–10 mg/kg every 6–8 h, max 40 mg/kg/day. Not with stomach ulcer, kidney disease, dehydration, late pregnancy
+| **aspirin** | **adult** 300 mg chewed once for a suspected heart attack (EM-13). {r:Not under 16 (Reye's syndrome).} Bleeding risk
+| **loperamide** | **adult** 4 mg, then 2 mg after each loose stool, max 8 mg/day (OTC). Children: only on medical advice. Not with fever or blood in the stool
+| **cetirizine · loratadine** | **adult** 10 mg once a day · **child** 6–11 y 5–10 mg. Mostly non-drowsy
+| **diphenhydramine** | **adult** 25–50 mg every 4–6 h; drowsy, dangerous in overdose; children by label only. Not for anaphylaxis
+| **oral rehydration salts** | EM-22: the most important drug on this page
+~ Sources: WHO Model Formulary, product labels (FDA/MHRA OTC monographs). Always check allergies, pregnancy, other medicines. Ibuprofen and paracetamol may be taken together or alternated.
+|# CHILD WEIGHT WHEN YOU CAN'T WEIGH (APLS)†
+|. num
+| 0–12 months | >(0.5 × months) + 4 kg | 1–5 years | >(2 × years) + 8 kg | 6–12 years | >(3 × years) + 7 kg
+~ **mL to give = (mg/kg × kg) ÷ (mg per mL).** 15 mg/kg paracetamol, 12 kg child = 180 mg; 120 mg/5 mL suspension = 24 mg/mL → **7.5 mL**. Use a syringe, not a spoon; write the time of every dose.
+|# OLD MEDICINES
+| tablets, capsules | many keep most of their strength for years past expiry if kept cool, dry and sealed (US FDA/DoD SLEP)†: potency, not poison, is the usual loss. Store below 25 °C, not in a car or bathroom
+| {r:replace on time} | insulin, epinephrine auto-injectors, nitroglycerin, liquid antibiotics, eye drops, vaccines, anything cloudy, discoloured or smelling of vinegar (aspirin)
+@see EM-19, EM-22, EM-13
+
+@page EM-26 | PSYCHOLOGICAL FIRST AID | Look, listen, link. Not therapy: make them safe enough to think.
+@jp 心のケア
+@opt index=psychological first aid;panic attack;grief;suicide;grounding;breathing;PFA;children's reactions
+|# LOOK · LISTEN · LINK (WHO PFA)
+|h | do | don't
+| **look** | scene safe? urgent physical needs? who is frozen, lost, unable to care for self? | rush in before it is safe
+| **listen** | name yourself; sit at their level; ask what they need; allow silence; name the feeling | force the story; "I know how you feel"; promises
+| **link** | water, food, warmth, phone, news, their people; one problem at a time | take over; vanish
+[]
+> **Normal in the first days:** shaking, crying, numbness, poor sleep, nightmares, anger, guilt, replaying it. **Most recover on their own** within weeks with sleep, food, company and a useful job; forced debriefing can harm. {r:Red flags} (stay with them, get help): talk of killing self or others, disoriented, not eating or drinking for a day, hallucinating, heavy drink or drugs.
+|# PANIC ATTACK (PEAKS IN ≈ 10 MIN, THEN PASSES)
+1. **Say it plainly:** "This is a panic attack. It is horrible, not dangerous, and it will pass. I'm staying."
+2. **Long out-breath:** in through the nose 4 s, out through pursed lips 6–8 s, for 2–3 min. No paper bag.
+3. **Ground:** name 5 things seen, 4 touched, 3 heard, 2 smelled, 1 tasted. Feet flat, push into the floor.
+4. **Body first?** Chest pain over 40, diabetes, asthma, first-ever attack → medical (EM-13).
+|# CHILDREN
+|h age | may show | help by
+| < 5 | clinging, bedwetting, tantrums | stay with carers; routine; hold; simple words
+| 6–11 | questions, fears, re-enacting in play | short honest answers; small jobs
+| 12–18 | withdrawal, risk-taking, anger | treat as near-adults; real jobs; watch for drink/drugs
+| **suicide** | ask directly: "Are you thinking of killing yourself?" It does **not** plant the idea. Yes → plan? means? Remove them; **don't leave them alone**.
+| **grief** | waves, not stages. Food, chores, paperwork beat advice; say the dead person's name. **Helpers:** eat, sleep in shifts, rotate off the worst jobs.
+~ Sources: WHO *PFA: Guide for Field Workers* (2011); NCTSN/NCPTSD *PFA Field Operations Guide*; IASC.
+@see EM-02, EM-13, EM-28
+
+@page EM-27 | MEDICINAL PLANTS | Some work, most are folklore, a few kill. Graded by evidence, not by vibes.
+@jp 薬草
+@opt index=medicinal plants;herbal medicine;willow bark;aloe;honey;ginger;comfrey;yarrow;plantain;pine needle tea;St John's wort;cranberry;Artemisia;quinine
+|# GRADE · **A** good trials · **B** some trials · **C** tradition only · **✗** useless or harmful
+|h plant | for | grade | how · {r:danger}
+| willow bark | pain, fever | B | inner-bark tea, simmer 10 min · {r:aspirin rules: no children, bleeding, pregnancy}
+| aloe vera gel | minor burns | B | clear gel on a cooled burn · {r:not the yellow latex}
+| honey | wounds, burns; cough | A–B | thin layer under a dressing; 1–2 tsp · {r:never under 1 yr (botulism)}
+| ginger | nausea, motion | B | 1–2 g fresh root/day as tea · {r:blood thinners}
+| cranberry | **prevents** bladder infection | B | daily juice/capsule · does not treat one
+| St John's wort | mild depression | B | standard extract · {r:interacts with the pill, warfarin, antidepressants, HIV drugs}
+| pine needles, rose hips | scurvy (vitamin C) | A | steep, don't boil, 10 min · {r:yew (flat needles, red berries) kills}
+| plantain leaf | stings, bites | C | chewed poultice
+| yarrow | small bleeds | C | crushed leaf · {r:hemlock lookalike (SV-10)}
+| chamomile · echinacea | sleep · colds | C | tea · ragweed/daisy allergy
+| comfrey | sprains, skin only | B | ointment on intact skin · {r:liver damage if eaten}
+| garlic | "natural antibiotic" | ✗ | eat it; {r:raw on skin burns}
+| cinchona bark | malaria (quinine) | ✗ DIY | {r:dose unknowable; deafness, arrhythmia}
+| *Artemisia annua* tea | malaria | ✗ | {r:WHO: unreliable dose, breeds resistance}
+[]
+> **Rules:** be 100 % sure of the ID (SV-09); one plant at a time; small dose first; stop at rash, vomiting or palpitations. **Not** for pregnancy, breastfeeding, small children, or anyone on warfarin, lithium, digoxin, transplant or HIV drugs. A herb is a drug with an unknown dose.
+~ Sources: NIH NCCIH *Herbs at a Glance*; Cochrane (honey for cough 2018, honey for wounds 2015, cranberry 2023, St John's wort 2008); WHO on *Artemisia* (2019).
+@see SV-09, SV-10, EM-28
+
+@page EM-28 | WHEN THE MEDICINE RUNS OUT | Expired is usually weaker, rarely dangerous. No medicine at all is where the old skills come back.
+@jp 薬切れ
+@opt index=expired medication;drug names US vs international;paracetamol;acetaminophen;salbutamol;albuterol;insulin storage;medication shortage;hypoglycaemia
+|# EXPIRED MEDICINES (US FDA/DoD SHELF LIFE EXTENSION PROGRAM)
+|h form | after the date
+| tablets, capsules | most keep 80–100 % potency for years if cool, dry, dark (88 % of tested lots extended, avg 5½ yr)
+| adrenaline pen | weaker, not toxic: **use an expired one if it's all you have**
+| insulin | ≈ 28 days unrefrigerated at ≤ 30 °C; a wet clay pot cools it
+| fragile ones | {r:replace / discard:} nitroglycerin, liquid antibiotics, eye drops; old brown tetracycline; anything cloudy or sticky
+|# SAME DRUG, DIFFERENT NAME (US → INTERNATIONAL INN)
+|h US | INN | US | INN
+| acetaminophen | paracetamol | albuterol | salbutamol
+| epinephrine | adrenaline | norepinephrine | noradrenaline
+| meperidine | pethidine | glyburide | glibenclamide
+| trimethoprim-sulfa | co-trimoxazole | amoxicillin-clavulanate | co-amoxiclav
+~ Carry a list of every medicine by **generic name, strength, dose** + allergies, in English and the local language (LG).
+|# NO-DRUG FALLBACKS
+|h problem | do
+| diarrhoea | ORS: 1 L water + 6 level tsp sugar + ½ level tsp salt (WHO); a cup per loose stool (EM-22)
+| low blood sugar | 15 g sugar (3–4 tsp, 150 mL juice); recheck 15 min; repeat; then food
+| wounds | irrigate with lots of drinkable water; dirty ones stay open; honey (EM-10) · toothache: clove oil
+| burns | cool running water 20 min; cling film; no ice, butter or toothpaste (EM-11)
+~ **Never stop suddenly:** steroids (prednisolone), anti-epileptics, beta-blockers, benzodiazepines, many antidepressants. Withdrawal can kill or cause fits: taper, and ask how while you still can.
+~ Heat and damp age drugs faster than time: original sealed packs, cool and dark. The bathroom cabinet is the worst place.
+~ Sources: Lyon et al., *J Pharm Sci* 2006 (SLEP); FDA; WHO INN & ORS; ADA.
+@see EM-25, EM-22, EM-27
+
+@page EM-29 | BLOOD & BODY NUMBERS | The numbers a medic carries in their head, carried on paper instead.
+@jp 血液
+@opt index=blood types;transfusion compatibility;blood volume;child weight estimate;fluid bolus;maintenance fluids;ETT size;glucose units;mg/dL mmol/L;burns palm rule
+|# RED-CELL COMPATIBILITY · WHO CAN RECEIVE FROM WHOM
+|h recipient ↓ donor → | O− | O+ | A− | A+ | B− | B+ | AB− | AB+
+| O− (7 %) | ● | | | | | | |
+| O+ (37 %) | ● | ● | | | | | |
+| A− (6 %) | ● | | ● | | | | |
+| A+ (36 %) | ● | ● | ● | ● | | | |
+| B− (2 %) | ● | | | | ● | | |
+| B+ (9 %) | ● | ● | | | ● | ● | |
+| AB− (1 %) | ● | | ● | | ● | | ● |
+| AB+ (3 %) | ● | ● | ● | ● | ● | ● | ●
+~ O− = universal red-cell donor; AB+ = universal recipient. **Plasma is the reverse** (AB plasma suits everyone). % = US population (American Red Cross); frequencies differ by region (B is ≈ 25–30 % in India, Rh− < 1 % in East Asia). Field transfusion needs typing **and** cross-match: a drop of donor cells in recipient serum must not clump.
+|# BLOOD VOLUME · LOSS
+| blood volume | adult ≈ 70 mL/kg (≈ 5 L at 70 kg); child ≈ 75–80; infant ≈ 80–85
+| loss | < 15 % little effect · 15–30 % fast pulse, anxious · 30–40 % falling BP, confused · > 40 % unconscious, dying
+|# CHILDREN (APLS FORMULAS · ESTIMATES ONLY)
+|h | formula | example
+| weight 0–12 mo | (0.5 × months) + 4 kg | 6 mo ≈ 7 kg
+| weight 1–5 yr | (2 × years) + 8 kg | 3 yr ≈ 14 kg
+| weight 6–12 yr | (3 × years) + 7 kg | 8 yr ≈ 31 kg
+| fluid bolus | 10 mL/kg (trauma, sepsis), reassess | 14 kg → 140 mL
+| maintenance fluid | 4 mL/kg/h first 10 kg · 2 for next 10 · 1 for each kg above | 25 kg → 65 mL/h
+| low glucose | 2 mL/kg of 10 % dextrose (IV) | or sugar by mouth if awake
+| tube size (uncuffed) | age ÷ 4 + 4 mm | 4 yr → 5.0 mm
+|# UNITS THAT GET PEOPLE KILLED
+| glucose | mmol/L × 18 = mg/dL. Normal fasting 4–6 mmol/L (72–108 mg/dL); **< 4 low**, > 11 after food = diabetes likely
+| haemoglobin | g/dL × 10 = g/L. Normal ≈ 12–16 (women), 13–17 (men) g/dL
+| burns | the patient's **palm with fingers ≈ 1 %** of their body surface (EM-11)
+~ Red Cross · AABB · ATLS · APLS / RCUK · Holliday–Segar · WHO.
+@see EM-09, EM-11, EM-18, EM-25

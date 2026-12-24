@@ -1,0 +1,76 @@
+@page WD-T1 | TRAVEL ADVISORIES & MANNERS | The number is national; the risk is local.
+@opt index=travel advisory;faux pas;etiquette;haggling
+|# U.S. STATE DEPARTMENT LEVELS
+|h level | means
+| **1** exercise normal precautions | go; read the country notes as usual
+| **2** exercise increased caution | go, sharper: crime, unrest or weak infrastructure
+| **3** reconsider travel | serious risk: go only with a reason and a plan
+| !**4** do not travel | war, collapse or targeting of foreigners
+~ Other governments use other scales (the UK FCDO uses plain-language advice). A level-2 country can contain a level-4 region: read the regional breakdown and the date. Many travel-insurance policies restrict cover at level 3+. At level 4 the embassy may already have left; your exit plan is your own.
+|# FASTEST WAYS TO OFFEND
+|h where | don't
+| Japan, Korea | tip; it reads as a bribe
+| Middle East, S. Asia, much of Africa | eat, greet, give or take with the left hand
+| most of Asia, Middle East, Nordics | wear shoes inside homes and temples; copy the host
+| Thailand, Middle East | point your feet at people or Buddhas; touch heads (Thailand)
+| China, Japan, Vietnam | stand chopsticks upright in rice (funeral offering)
+| everywhere | photograph people without asking; anything military, ever
+| souks, street markets | pay the first price; haggling is expected (never in malls, Japan)
+|# SCAMS THAT TRAVEL WELL
+|h scam | defence
+| broken meter, "fixed price" taxi | agree the fare or meter before the door shuts; use the app or the official rank
+| fake police checking your wallet | real police rarely ask for cash; offer to walk to the station
+| distraction: spill, petition, "dropped ring" | hand on the bag, walk on; the helper is the thief's partner
+| tea house, bar or gem "friend" | you choose the venue; ask the price first
+| ATM skimmers, card-swap | bank-branch ATMs, cover the PIN, card never out of sight
+? Meta-rule: copy the most conservative person in the room. Nobody was ever deported for being too polite.
+@see WD-00, LG-00
+
+@page WD-T2 | BORDERS, SCHENGEN & DOCUMENTS | 90 days in any rolling 180. The calendar is the trap.
+@opt index=Schengen;90/180;passport validity;EES;ETIAS;documents;STEP
+## SCHENGEN 90/180
+> 90 days inside any rolling 180-day window, all Schengen states counted as one bucket. Count back 180 days from today: under 90 days inside, you may enter; at 90 you must leave.
+1. **Passport:** issued within the last **10 years** and valid **3 months** beyond your planned exit. An old renewed passport can fail the 10-year test.
+2. **Schengen states (Dec 2026):** EU minus Ireland and Cyprus, plus Iceland, Liechtenstein, Norway, Switzerland. Bulgaria and Romania fully in since 1 Jan 2025. Cyprus: accession pending a Council vote.
+3. **EES:** the EU Entry/Exit System replaced passport stamps (fully operational 10 April 2026): fingerprints and a face photo at the first crossing.
+4. **ETIAS** (online travel authorisation for visa-free visitors) was not yet operating in December 2026; the EU plans Q2 2027. Check before you fly.
+5. **Overstay:** fines, removal and entry bans of years.
+~ **Three copies** (paper in another bag, encrypted cloud, offline PDFs on the phone) of: passport photo page, visas, insurance policy and hotline, prescriptions (generic names, not brands), emergency contacts. Carry 2 spare passport photos. Register the trip with your government (US: STEP; UK: FCDO alerts).
+### LOST PASSPORT
+1. Police report where it happened: you'll need the number.
+2. Your embassy or consulate: emergency travel document; bring photos, ID copies, the police report and your ticket.
+|# AT CUSTOMS
+| cash | declare ≥ €10 000 (EU) or US$10 000 (US) in any currency, per traveller
+| medicines | original packs + prescription; some decongestants (pseudoephedrine) and codeine products are banned in Japan and elsewhere: check the embassy site
+| food, plants, soil | declare everything in Australia and New Zealand; fines are on the spot
+| weapons, ammunition | never without permits, for every country you transit
+| drones, sat-phones | restricted or banned in some countries (sat-phones: India and others)
+@see WD-T3, FM-01
+
+@page WD-T3 | PHONE ABROAD & TRAVEL HEALTH | Roaming is a tax on the unprepared. So is malaria.
+@opt index=SIM;eSIM;roaming;vaccines;malaria;yellow fever;rabies
+1. **Unlock** the phone at home: a carrier-locked phone takes no foreign SIM or eSIM.
+2. **eSIM:** buy before departure, install on Wi-Fi, activate on landing. Keep the home line for SMS codes.
+3. **Local SIM:** cheapest data; a passport is often required to buy one.
+4. **Roaming off** on the home line: one background sync can cost more than the trip. Airplane mode + Wi-Fi is the only free state.
+5. **No SIM:** emergency calls still connect on most networks. Download offline maps first.
+|# HEALTH CHECKLIST: SEE A TRAVEL CLINIC 6–8 WEEKS OUT
+|h item | note
+| routine | tetanus, measles, hepatitis A/B: the boring ones people skip
+| yellow fever | proof (yellow card, ICVP) required to enter some countries in Africa and S. America
+| malaria | sub-Saharan Africa, parts of S. & SE Asia, Amazonia: prophylaxis starts before entry, continues after exit
+| rabies | pre-exposure doses for long rural stays and animal work; any bite → wash 15 min, clinic same day
+| typhoid, cholera, JE | by destination and season
+| meds | generic names, prescription copy, original packs
+|# ON THE ROAD
+| food | boil it, cook it, peel it, or forget it; ice and salads are the usual culprits
+| traveller's diarrhoea | ORS first (EM-22); see a doctor for blood, fever or > 3 days
+| mosquitoes | DEET 20–50 % or picaridin 20 % on skin, permethrin on clothes, a net at night (CDC)
+| long flights | walk every 1–2 h, flex calves, drink water: lowers clot risk
+| jet lag | daylight at the destination's morning; sleep on local time from day one
+| sun | SPF 30+, reapply after 2 h and every swim; UV rises ≈ 10 % per 1 000 m, snow reflects up to 80 % (WHO)
+| altitude | sleeping above 2 500 m: go up slowly (EM-17)
+| insurance | buy cover with medical evacuation; home health plans often pay nothing abroad
+!! NOT MEDICAL ADVICE
+> A reminder to ask, not a schedule. Requirements change; the clinic has the current ones. Record every shot on FM-01.
+@see EM-00, WD-T2

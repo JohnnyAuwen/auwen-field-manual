@@ -1,0 +1,349 @@
+
+@page EM-01 | CALL FOR HELP | 
+Say where first. Everything else second.
+**1**. **Call.****112** works across the EU and most GSM networks worldwide — even with no SIM. **911** in the Americas, **999** in the UK, Ireland, and various Commonwealth and Gulf countries. TR country cards list the local number — program it on arrival.
+**2**. **WHERE first.** Country, city, street address or landmark. Dispatch can't help a what without a where.
+**3**. **WHAT happened.** One sentence: “car crash, two injured” beats a story.
+**4**. **WHO is hurt** and how many. Then your name and callback number.
+**5**. **Stay on the line.** Let the dispatcher hang up first.
+**6**. **Send someone** to the street to flag down responders — they can't find what they can't see. Roaming or not, emergency calls route. A phone with no SIM still calls 112 in most of the world.
+@see EM-02, TR-01
+
+@page EM-02 | SCENE SAFETY & TRIAGE | 
+You are no use to anyone as patient number two.
+
+!! FIRST RULE Check the scene before you touch the patient: traffic, fire, electricity, unstable ground, hostile people, animals. If the scene can kill you, it will — secure it or wait.
+**1**. **Count patients. Note mechanism.** How many hurt, what happened — a fall, a crash, an explosion. Mechanism predicts hidden injuries.
+**2**. **Call for help before touching** — or point at one person and give them the job: “you, call 112, report back.”
+**3**. **Primary survey, in order: A**irway — open? **B**reathing — present, fast, labored? **C**irculation — major bleeding? pulse? **D**isability — conscious? moving all limbs? **E**xposure — strip enough to find the bleeding.
+**4**. **Triage when help is scarce:****RED** immediate — breathing trouble, severe bleeding, shock. YELLOW delayed — fractures, stable. GREEN minor — walking wounded. GRAY/BLACK expectant — unsurvivable with what you have. Harsh, real, and the reason the others live.
+**5**. **Treat in order:** red, then yellow, then green. Re-triage — patients change categories. Triage tags exist so the next responder knows your decision without asking. A strip of cloth works: red/yellow/green tied to a wrist.
+@see EM-01, EM-03
+
+@page EM-03 | SEVERE BLEEDING | 
+Uncontrolled bleeding is the #1 preventable killer in trauma. Minutes matter.
+
+!! TIME A femoral bleed can kill in **3–5 minutes**. Pressure first, questions later. Everything on this page happens fast or not at all.
+**1**. **Direct pressure.** Press HARD on the wound with gauze, cloth, a shirt — both hands, body weight. Don't peek.
+**2**. **Never remove soaked dressings.** Blood clots are fragile; lifting the dressing restarts the bleed. Pile more on top.
+**3**. **Limb still bleeding?** Tourniquet **5–7 cm above** the wound, never over a joint. Tighten until the bleeding **stops**, not until it slows. Can't find or expose the wound? Go **high and tight** on the limb, then refine when you can.
+**4**. **Write the time** on the tourniquet or the patient's forehead. Never loosen it to “check.”
+**5**. **Junctional wounds** (neck, armpit, groin — no tourniquet fits): **pack**
+**it.** Stuff gauze deep into the cavity, then hold hard pressure 3+ minutes.
+**6**. **Belly or pelvis:** pressure, keep them still, evacuate fast — you cannot fix this in the field.
+
+## IMPROVISED TOURNIQUET
+> Wide band only — minimum **4 cm** (a cravat, belt folded flat, torn shirt). Narrow cord cuts tissue instead of compressing it. Twist a stick as a windlass, lock it, note the time. A tourniquet hurts — that is normal. Do not loosen it because they complain.
+~ Tourniquets left 2+ hours risk limb damage — but dead from bleeding risks everything. Bleeding outranks the limb.
+@see EM-04, EM-07
+
+@page EM-04 | SHOCK | 
+Organs starving for blood. The body compensates, then it doesn't.
+**1**. **Recognize it:** pale, cool, clammy skin · fast weak pulse · fast shallow breathing · thirst · anxiety, then confusion, then unconsciousness.
+**2**. **Stop the cause first.** Bleeding control (EM-03) outranks everything here.
+**3**. **Lay them flat** — legs up ~30 cm **only if tolerated**, and **never with**
+**head, chest, belly, or spine injury, or breathing trouble.** Then flat, full stop.
+**4**. **Keep them warm.** Blanket, jacket, anything. Cold + acid blood + failed clotting is the **lethal triad** — warming is treatment, not comfort.
+**5**. **Nothing by mouth.** Not even water — aspiration risk, and surgeons hate surprises.
+**6**. **Evacuate.** Shock needs blood and fluids you don't carry. Your job is buying time. Talk to them. A calm voice lowers heart rate; a panicking rescuer raises everyone's. You are part of the treatment.
+@see EM-03, EM-13
+
+@page EM-05 | CPR & AED | 
+For the unresponsive who aren't breathing normally. Push hard, push fast.
+
+!! AGONAL GASPS Occasional snorts or gasps are **not** breathing — the brainstem misfiring. If it isn't normal breathing, start compressions.
+**1**. **Unresponsive + not breathing normally** → shout for help, call emergency, send someone for the AED.
+**2**. **Center of the chest,** heel of your hand, other hand on top. **5–6 cm**
+**deep, 100–120 per minute.** Let the chest come fully back up between pushes.
+**3**. **30 compressions : 2 breaths** if trained and willing. Hands-only is fine — blood still carries oxygen for minutes.
+**4**. **AED:** turn it on, bare the chest, stick the pads where the pictures show, **follow the voice.** Don't touch the patient during analysis or shock.
+**5**. **Don't stop** until the AED tells you to, responders take over, or you physically cannot continue.
+
+## KEEP THE BEAT
+> ~100–120 bpm: the chorus of “Stayin' Alive,” or two compressions per second. Depth matters more than perfect rhythm — 5 cm minimum on an adult.
+~ CPR rarely restarts a heart by itself — it buys the brain time until defibrillation. Every minute without CPR and defibrillation drops survival ~7–10%.
+@see EM-01, EM-06
+
+@page EM-06 | CHOKING | 
+Can they cough? Then don't touch. Can't? Act now.
+**1**. **Ask: “are you choking?”** If they can cough, speak, or breathe — encourage coughing. Do **not** slap their back or interfere.
+**2**. **Can't cough, speak, or breathe:** lean them forward, **5 hard back**
+**blows** with the heel of your hand between the shoulder blades.
+**3**. **Then 5 abdominal thrusts:** fist above the navel, below the ribs, quick **inward and upward** jerks.
+**4**. **Alternate 5 and 5** until the object comes out or they go unconscious.
+**5**. **Unconscious:** call emergency, start CPR — compressions may dislodge it.
+**6**. **Infants:** 5 back blows + 5 **chest** thrusts (two thumbs or heel of one hand, center chest). Never abdominal thrusts on an infant.
+
+!! FINGER SWEEPS Only if you can **see** the object. Blind sweeps push it deeper.
+~ Pregnant or obese patients: thrusts go on the **chest** (center of breastbone), not the belly.
+@see EM-05, EM-01
+
+@page EM-07 | WOUNDS & INFECTION | 
+Bleeding is today's problem. Infection is tomorrow's.
+**1**. **Bleeding first** (EM-03). Cleaning a wound that is still gushing is theater.
+**2**. **Clean it:** rinse hard with the cleanest water you have — pressure irrigation beats gentle dabbing. Pick out visible debris with tweezers.
+**3**. **Don't close dirty wounds.** Trapped dirt becomes an abscess. Clean minor cuts may be closed with strips within ~6 hours.
+**4**. **Cover:** sterile dressing if you have it, clean cloth if not. Change daily, sooner if soaked.
+**5**. **Watch for infection:** spreading redness, heat, swelling, pus, fever — and **red streaks up the limb** (lymphangitis) = evacuate now.
+**6**. **Tetanus:** dirty wound and more than ~5 years since a booster → needs a shot when you reach care.
+
+## CLOSURE RULE
+> Butterfly strips pull skin edges together — they are not sutures and must not go **in** the wound. If the cut gapes, bleeds through, or shows fat/ tendon: dress it, don't close it, evacuate.
+~ Honey is a legitimate field dressing — antibacterial, osmotic, and in every market on earth. Smear, cover, change daily. (Medical-grade sterile honey is the proven dressing — market honey can carry bacterial spores, so treat it as a last resort.)
+@see EM-03, EM-11
+
+@page EM-08 | BURNS | 
+Cool it, cover it, don't pop it.
+**1**. **Cool with running water, 20 minutes.** Not ice — ice damages tissue further. Cool tap water is the treatment.
+**2**. **Remove jewelry and tight clothing** near the burn before swelling starts.
+**3**. **Cover loosely** with cling film or a clean non-fluffy cloth. Cling film is ideal: transparent, non-stick, sterile-ish.
+**4**. **Don't pop blisters.** They are sterile dressings the body made for free.
+**5**. **Chemical burns:** brush off dry powder first, then irrigate 20+ minutes. **Electrical:** check entry and exit wounds; assume heart- rhythm risk and monitor.
+**6**. **Evacuate if:** burn larger than the patient's palm ×10, any white/ charred (full-thickness) area, face/hands/feet/genitals/major joints, burns encircling a limb, or any breathing difficulty — soot in nostrils, hoarse voice, singed nose hairs.
+
+## DEPTH READS
+> Red + blistered + painful = partial thickness (hurts because nerves are alive). **White/charred + painless = full thickness — nerves are dead. It**
+> **looks calmer and is worse.** Rule of palm: the patient's palm ≈ 1% of body surface.
+~ Sunburn is a real burn. Aloe soothes; the damage is already done. Shade is prevention, not treatment.
+@see EM-12, EM-07
+
+@page EM-09 | FRACTURES & SPLINTS | 
+Immobilize it like you found it. The hospital does the straightening.
+**1**. **Signs:** deformity, swelling, pain on touch, can't use it, grinding felt or heard. Assume fracture when in doubt.
+**2**. **Bleeding and shock first** — bones wait, blood doesn't.
+**3**. **Splint as found.** Do not straighten a deformed limb. Immobilize the joint **above and below** the break.
+**4**. **Improvise:** sticks, trekking poles, rolled magazine, a ski. Pad between splint and skin — clothing works.
+**5**. **Check circulation beyond the splint:** fingers/toes warm, pink, feeling present, pulse if you can find it. Re-check after splinting.
+**6**. **Open fracture** (bone through skin): cover with a sterile dressing,
+**don't push it back in**, splint, evacuate.
+**7**. **Arm injuries:** sling from a shirt, bandana, or belt — wrist slightly above elbow.
+
+!! THE EXCEPTION If there is **no pulse** below the break and help is hours away, gentle traction into alignment may restore blood flow. Wilderness-medicine last resort **only** — prolonged evacuation, no pulse below the break, and you are sure. If help is near or you are unsure, splint as found.
+~ A SAM splint weighs 100 g and molds to any limb. If you hike or ride far from roads, carry one.
+@see EM-04, EM-10
+
+@page EM-10 | HEAD & SPINE INJURY | 
+The skull is a box. Swelling inside a box has nowhere to go.
+
+!! LUCID INTERVAL A head injury can feel fine for an hour, then deteriorate fast as blood pools inside the skull. **“Walk it off” kills.** Anyone with a significant head knock gets watched, not dismissed.
+**1**. **Assume spine injury** with: high-energy mechanism (fall, crash), unconsciousness, neck/back pain, numbness or weakness in limbs.
+**2**. **Keep them still.** Hold the head in line with the body — no twisting, bending, or “testing” movement.
+**3**. **Helmet stays on** unless the airway is compromised. A helmet is a free cervical collar.
+**4**. **Concussion signs:** confusion, amnesia, headache, nausea, unequal pupils, worsening drowsiness, repeated vomiting, seizure —
+**evacuate all of these.**
+**5**. **Vomiting + unconscious + possible spine injury:** log-roll as a unit to the side. Airway beats spine.
+**6**. **Monitor and record:** consciousness level every 15 minutes. “Was answering, now isn't” is the sentence that saves them. Clear fluid from nose or ears after head trauma can be cerebrospinal fluid — don't plug it, evacuate.
+@see EM-05, EM-09
+
+@page EM-11 | BITES, STINGS & ANAPHYLAXIS | 
+Get away, keep still, don't improvise surgery.
+**1**. **Get away from the animal.** Second bites happen to people posing for photos of the first one.
+**2**. **Keep the bitten limb still, at heart level.** Remove rings, watches, tight clothing before swelling starts.
+**3**. **Don't:** cut, suck, tourniquet, ice, or apply alcohol. None of it helps; most of it harms.
+**4**. **Note the animal:** description, photo from a safe distance, time of bite. Medics need this.
+**5**. **Snakebite:** immobilize the whole limb, evacuate. Pressure- immobilization bandage is for neurotoxic elapids (Australia/ Oceania) — elsewhere, immobilize without a tight bandage.
+**6**. **Ticks:** fine tweezers, grip at the skin, pull straight out. Save the tick; watch for bullseye rash/fever for weeks.
+**7**. **Bee/wasp:** scrape the stinger out sideways (don't squeeze), cold compress. **Marine stings:** pick off tentacles, rinse with **seawater** — never fresh water. Vinegar is for tropical box jellyfish **only**: on bluebottle / Portuguese man-o-war stings it triggers more venom release. Immerse in hot water 40–45 °C for 20 minutes for pain.
+
+!! ANAPHYLAXIS Throat tightening, hives, wheeze, dizziness, collapse — minutes count. **Epinephrine auto-injector into the outer thigh first**, through clothing if needed. Call emergency. Second dose in 5–15 min if no improvement. Antihistamines are backup, not treatment.
+~ Rabies: any mammal bite that breaks skin in an endemic area = vaccine series. Start the series; you can stop it if the animal tests clean. (Small rodents and rabbits almost never carry rabies — but when in doubt in an endemic area, start the series anyway.)
+@see EM-07, EM-01
+
+@page EM-12 | HEAT ILLNESS | 
+Exhaustion warns. Stroke kills. Know which you're looking at. heat exhaustion heatstroke
+| 23 | skin
+| 47 | heavy sweat, cool/pale/
+| 146 | hot, red — dry OR sweaty
+| 47 | clammy
+| 23 | brain
+| 47 | headache, dizzy, nauseous
+| 146 | confused, aggressive,
+| 146 | collapsing
+| 23 | temp
+| 47 | < 40 °C
+| 146 | > 40 °C
+| 23 | actionshade, rest, sip
+| 146 | emergency + cool NOW
+**1**. **Exhaustion:** shade, lie down, cool skin with water/fanning, sip water with electrolytes. Improves in ~30 min or escalate.
+**2**. **Heatstroke:** call emergency. Cool **aggressively**: ice packs to neck/ armpits/groin, douse with water, fan hard. **Cooling first, transport**
+**second** — every minute above 40 °C cooks organs.
+**3**. **Don't force plain water** on someone who's been sweating for hours without salt — over-drinking dilutes blood sodium (hyponatremia): confusion, seizures. Electrolytes matter.
+**4**. **Prevention:** water before thirst, shade 11:00–15:00, hat, pace yourself. Acclimatize over ~2 weeks. Sweating does **not** rule out heatstroke — half of exertional cases still sweat. Brain status is the divider: confused = stroke.
+@see EM-13, EM-14
+
+@page EM-13 | COLD ILLNESS | 
+Shivering that stops is worse than shivering.
+**1**. **Mild hypothermia** (shivering, clumsy, confused-ish): shelter, dry clothes, warm sweet drinks, shared body heat in a sleeping bag. Handle normally.
+**2**. **Moderate/severe** (shivering **stops**, irrational, slurred, drowsy): handle **gently** — rough handling can trigger cardiac arrest in a cold heart. Insulate from the ground, warm the **core** (trunk) first, not the limbs.
+**3**. **No alcohol.** It dilates surface vessels — feels warm while accelerating heat loss. No rubbing limbs either.
+**4**. **Frostbite** (white, waxy, numb): rewarm **only if it cannot refreeze** — thaw then refreeze destroys tissue. Warm water ~37–40 °C, never dry heat. Blisters = evacuate.
+**5**. **Wet clothing steals heat ~25× faster than air.** Getting dry is the treatment; everything else is support.
+
+## THE AFTERDROP
+> Cold blood pooled in the limbs flows back to the core during rewarming and drops core temperature further — the patient can worsen before improving. Keep them still and keep warming.
+~ Wind is the multiplier: −5 °C in still air is pleasant; −5 °C in 50 km/h wind bites like −15 °C. Check wind chill, not temperature.
+@see EM-12, EM-16
+
+@page EM-14 | WATER: FIND & PURIFY | 
+Clear is not safe. Viruses and chemicals are invisible.
+**1**. **Find it:** morning dew (drag cloth over grass, wring it), transpiration bags tied over leafy branches, dig in the outside bend of dry riverbeds, rock crevices, follow bird/animal tracks **downhill**.
+**2**. **Best to worst:** rain > spring > flowing stream > lake > stagnant pool. Never: water near mines, industry, or heavy agriculture.
+**3**. **Boil:** rolling boil 1 minute (3 min above 2,000 m). Kills everything biological. Doesn't remove chemicals.
+**4**. **Filter** 0.2 µm, or **chemical:** chlorine dioxide / iodine per label — cold or cloudy water needs double the contact time.
+**5**. **UV pen** works in clear water only. **SODIS:** clear PET bottle, 6 hours full sun — or **2 full days** if more than half the sky is cloudy. Do not use during continuous rain.
+**6**. **Dehydration signs:** dark urine, headache, dizziness. Sip steadily — chugging a liter at once mostly becomes urine.
+
+## PURIFY IN ORDER
+> **1.** Boil · **2.** Filter · **3.** Chemical · **4.** UV · **5.** SODIS. Combine when unsure: filter then chemical covers nearly everything. No method makes chemical pollution safe — source selection is the real filter.
+~ A bandana pre-filter extends any filter's life tenfold. Sediment is what clogs cartridges, not germs.
+@see EM-15, EM-16
+
+@page EM-15 | FOOD & ENERGY | 
+Three weeks without food. Bad food decisions kill faster than hunger.
+
+!! MUSHROOMS — READ THIS TWICE There is **no universal field test** for mushrooms — not silver spoons, not peeling caps, not “animals eat it so it’s safe.” Deadly lookalikes grow on **every continent**, and the worst of them kill you **days** after the meal, when treatment comes too late. The edibility test below does **not** apply to fungi, ever. Unless you can key the exact species: don’t.
+**1**. **Ration movement, not just food.** Sit in shade; every calorie spent foraging must come back with interest.
+**2**. **Universal edibility test** (plants only, only if truly hungry): separate parts — test one part at a time. Smell it. Touch to lip 15 min. Touch to tongue. Chew a little, spit. Wait 8 hours. Eat a small amount. Wait 8 more hours. Any bad reaction at any stage: stop.
+**3**. **Skip:** milky sap, bitter taste, white or red berries (mostly), beans and bulbs (often toxic raw).
+**4**. **Insects and grubs:** most are safe **cooked** — avoid bright colors, hairs, and strong smells. 100 g of grubs ≈ a protein bar that wiggles.
+**5**. **Fish and traps beat foraging** for calories per effort. A hook and line weighs nothing. Cooking destroys most plant toxins and all parasites. Fire is a food-safety device — see EM-17.
+@see EM-14, EM-17
+
+@page EM-16 | SHELTER | 
+Shelter before water before food. The rule of 3s is a priority list.
+**1**. **Site selection is the shelter:** high and dry — never valley bottoms (cold air pools, water rises). Windbreak behind you. **Not** under dead trees or loose branches (widowmakers). **Not** in dry riverbeds (flash floods).
+**2**. **Debris hut:** ridgepole between two supports, ribs leaning on it, then **1 meter of leaves/debris** over everything. Door faces away from wind, small enough to crawl through.
+**3**. **Insulate from the ground first.** Earth steals heat fastest — 10+ cm of leaves, boughs, or packs under you matters more than what's over you.
+**4**. **Small is warm.** Body heat warms a coffin-sized space; it vanishes in a cathedral. Build tight.
+**5**. **In heat:** invert the logic — shade, airflow, elevation off hot ground. Siesta through midday.
+
+## THE 3s
+> 3 minutes without air · 3 hours without shelter (exposure) · 3 days without water · 3 weeks without food. Order your effort the same way — shelter before water, always.
+~ A bothy bag or bivy sack weighs ~300 g and replaces an hour of shelter building. Carry one if you go out alone.
+@see EM-17, EM-18
+
+@page EM-17 | FIRE | 
+Tinder catches, kindling builds, fuel sustains. Prepare 3× more than you think.
+**1**. **Platform first** on wet ground — bark or logs under the fire keep it out of the mud.
+**2**. **Teepee lay to start:** tinder bundle in the center, kindling teepee around it, light **upwind** so flame draws through.
+**3**. **Feed gradually.** Smothering kills young fires — add thumb-thick sticks only when flames take the last ones.
+**4**. **Log cabin lay** for cooking (flat top, even heat). **Long-log / star fire** for overnight — push logs in as they burn.
+**5**. **Tinder that works:** dry inner bark, char cloth, cotton ball + petroleum jelly (~5 min burn), fine steel wool with a battery.
+**6**. **Ignition order:** lighter > matches > ferro rod (shower sparks onto char or fine tinder) > friction (last resort, learn it at home first).
+**7**. **Bank coals overnight:** bury in ash — they'll hold till morning. **Leave**
+**no trace:** drown, stir, feel for heat with the back of your hand.
+
+!! NEVER Leave a fire unattended. Burn in high wind. Build against a tree trunk — roots smolder underground and surface hours later, elsewhere.
+~ Hotel habit from EM-01's cousin page: on check-in, find **two** exits. Count doors to the stairs. Smoke kills more than flame — stay low, never take the elevator.
+@see EM-18, EM-15
+
+@page EM-18 | SIGNALS & RESCUE | 
+Be findable. The rest is commentary.
+
+## DISTRESS = THREES
+> 3 whistle blasts · 3 fires in a triangle · 3 mirror flashes · 3 of anything. Pause, repeat. Three is the international “I need help.”
+**1**. **S.T.O.P.:** Stop, Think, Observe, Plan. Panic is the actual killer; the acronym is the antidote.
+**2**. **Whistle beats shouting** — 120 dB, no tired throat, works in the dark. Three blasts, pause, repeat.
+**3**. **Signal mirror:** flash toward aircraft or distant ridges — visible 15+ km. V-sight: sight through the V at the target, flash the reflection onto it.
+**4**. **Ground signals (ICAO set):** big **X** = need medical aid. **V** = need assistance. **Arrow** = walked this way. Full signal table on **EM-35**. Make them **3 m+** and contrasting — trampled snow, dark branches on sand.
+**5**. **Night:** three fires in a triangle, or one fire with green leaves for smoke by day. Strobe or headlamp flashes in threes.
+**6**. **Stay put** if someone knows your plan. **Move** only with daylight and a clear downhill-water-road logic — and leave a note saying where. A phone screen flashing white in a dark valley is visible for kilometers. Battery discipline: signal in bursts, not continuously.
+@see EM-01, EM-19
+
+@page EM-19 | NAVIGATION WITHOUT COMPASS | 
+The sun is a clock. Shadows are a compass.
+**1**. **Stick shadow (anywhere, daytime):** push a stick upright, mark the tip of its shadow. Wait 15+ minutes, mark the new tip. The line between marks runs **east–west** — the first mark is west.
+**2**. **Watch method (northern hemisphere, analog watch only):** point the hour hand at the sun; halfway between the hour hand and 12 is
+**south**. Southern hemisphere: point 12 at the sun, halfway between 12 and the hour hand is **north**. On daylight saving time, use **1** instead of 12.
+**3**. **Stars:** find the Big Dipper's pointer stars — they aim at **Polaris**, which sits ~1° from true north. Southern Cross: extend its long axis 4.5× to find south.
+**4**. **Rivers:** water flows downhill to people, mostly. Follow downstream — settlements cluster on water.
+**5**. **Moss on trees** is not a compass. It grows where it's damp, which is weather, not north.
+
+## DECLINATION
+> Magnetic north ≠ true north — the gap (declination) runs up to 20°+ in places. Sun and star methods give **true** directions, which is what maps use. If you ever do carry a compass, learn your local declination before you need it.
+~ Mark your trail: break twigs at eye height pointing your direction of travel, or stack small cairns. Finding your way back is half of navigation.
+@see EM-18
+
+@page EM-20 | FIVE KNOTS | 
+Dress and test every knot. An undressed knot is a rumor. knot does how (one line)
+| 23 | bowline
+| 58 | rescue loop that
+| 120 | “rabbit out of the hole, around the
+| 58 | won't jam
+| 120 | tree, back down the hole”
+| 23 | clove
+| 58 | fast tie to a
+| 120 | two wraps, second tuck under — back
+| 23 | hitch
+| 58 | post/rail
+| 120 | it up, it slips under shifting load
+| 23 | taut-lineadjustable
+| 120 | two wraps inside the loop, one
+| 58 | guyline
+| 120 | outside — slides to tension, grips
+| 120 | under load
+| 23 | figure-8
+| 58 | stopper, won't
+| 120 | trace an 8 with the working end,
+| 58 | pull through
+| 120 | thread back through — the climber's
+| 120 | full stop
+| 23 | sheet
+| 58 | joins two ropes
+| 120 | bight in the thicker rope, working
+| 23 | bend
+| 120 | end of the thinner: up, around, tuck
+| 120 | under itself
+
+## DRESS IT
+> Snug every part of the knot into place before loading — crossed or loose strands cut strength by half or more. Then pull it hard: **test at ground**
+> **level, not at height.**
+~ If you only learn one: the **bowline**. Rescue loops, hoisting packs, tying off boats — it holds under load and still unties afterward.
+@see EM-16, OU-03
+
+@page EM-21 | EARTHQUAKE & TSUNAMI | 
+Drop, cover, hold on. Then get high if the sea moves.
+**1**. **During shaking: DROP** to hands and knees, **COVER** head and neck under sturdy furniture, **HOLD ON** until it stops.
+**2**. **Doorways are a myth;** so is the “triangle of life.” Modern buildings: stay inside, away from glass.
+**3**. **After:** expect aftershocks. Check for gas smell — if you smell it, leave and don't touch switches.
+**4**. **Tsunami natural warnings:** strong or long shaking, the sea suddenly receding, a loud ocean roar. Any one of these = **go to high**
+**ground immediately**. Don't wait for a siren.
+**5**. **Never go to the shore** to watch. Tsunamis arrive in waves over hours — the first is rarely the largest. Japan's card (TR) says it plainly: note your hotel's evacuation point on arrival.
+@see EM-22, TR-01
+
+@page EM-22 | SEVERE WEATHER | 
+Water and sky: respect both, outrun neither.
+**1**. **Lightning — the 30-30 rule:** flash-to-bang under 30 seconds = shelter now. Wait **30 minutes** after the last thunder. No trees, no water, no open ridges; a hard-topped vehicle is good.
+**2**. **Flash flood:** 15 cm of moving water knocks you down; 60 cm floats a car. **Never** drive through flooded road — most flood deaths are in vehicles.
+**3**. **Heat:** water, shade, rest, in that order. Hot dry skin + confusion = heatstroke = emergency, cool them fast.
+**4**. **Cold:** shivering that stops is worse than shivering. Get dry first — wet clothing steals heat 25× faster than air.
+**5**. **Shelter logic:** lightning → low and enclosed; tornado → lowest floor, interior, no windows; flood → high ground, never the car.
+@see EM-12
+
+@page EM-23 | PASSPORT LOST OR STOLEN | 
+Breathe. Then paperwork, in this order.
+**1**. **Stop. Breathe.** Check every pocket, bag, and hotel safe once more — most “lost” passports are misplaced.
+**2**. **File a police report** where you are. You need the report number for everything that follows.
+**3**. **Call your embassy or consulate.** After hours, use the emergency line — a lost passport qualifies.
+**4**. **Bring:** police report, a second photo ID, passport photos if you have them, and your travel itinerary.
+**5**. **Emergency travel document** gets you home; a full replacement usually waits until you're back. (Varies by country — some posts can issue a full-validity passport abroad if you have weeks, not days.) Keep a phone photo of your passport data page and two spare passport photos in a separate bag. This page goes from disaster to errand.
+@see EM-24, TR-01
+
+@page EM-24 | EMBASSY & CONSULAR HELP | 
+What they can do, what they can't, how to ask. they CAN they CAN'T
+| 23 | issue emergency travel documents
+| 148 | get you out of jail / pay
+| 148 | bail
+| 23 | help in a crisis (evacuation
+| 148 | give legal advice
+| 23 | info)
+| 23 | notify family if you're
+| 148 | act as a bank / wire you
+| 23 | hospitalized
+| 148 | money*
+| 23 | report a death abroad
+| 148 | intervene in custody disputes
+**1**. **Call the embassy emergency line** — every post has an after-hours duty officer. This is what it's for.
+**2**. **For theft:** police report first (see EM-23), then the embassy.
+**3**. **Bring:** any ID, passport photos, itinerary, and the police report number. *Some posts can relay emergency funds from family via the State/Foreign ministry — slow, last resort, not a loan.
+@see EM-23, TR-01

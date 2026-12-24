@@ -1,0 +1,399 @@
+
+@page MA-01 | MENTAL ARITHMETIC | 
+Do arithmetic in your head faster than reaching for the phone.
+
+## THE CORE MOVE
+> Double one side, halve the other — the product cannot tell: a × b = (a ÷ 2) × (b × 2). Shift until a factor is round.
+| 34 | EX  16 × 25 → halve 16, double 25 → 8 × 50 → halve again → 4 × 100 =
+| 34 | 400.
+| 34 | EX  35 × 18 → double 35, halve 18 → 70 × 9 = 630. The ugly number
+> became a round one.
+
+## THE CHEAT CODES
+| 33 | ×5 = ×10 ÷ 2  (46 × 5 → 230)  ·  ×25 = ×100 ÷ 4
+| 103 | (13 × 25 → 325)
+| 35 | ×11: sandwich the digit sum between the digits
+| 105 | — 35 × 11 = 385
+divisible the test (decision procedure) by
+| 23 | 2
+| 59 | last digit is even
+| 23 | 3
+| 59 | sum of digits is a multiple of 3
+| 23 | 4
+| 59 | last two digits form a multiple of 4
+| 23 | 5
+| 59 | ends in 0 or 5
+| 23 | 6
+| 59 | passes the 2-test AND the 3-test
+| 23 | 9
+| 59 | sum of digits is a multiple of 9
+| 23 | 11
+| 59 | alternating digit sum (3−1+2…) is 0 or a multiple of
+| 59 | 11
+~ 8: last three digits divisible by 8. 10: ends in 0. The 3-test: 4,806 → 4+8+0+6 = 18 → divisible by 3 and 9.
+
+!! TRAP — THE ×11 CARRY Sandwiched sum hits 10? Carry left: 58 × 11 = 638, not 5138.
+@see MA-02, CV-01
+
+@page MA-02 | PERCENTAGES | 
+The sale price is lying to you. Here is how to catch it.
+
+## THE THREE MOVES
+| 58 | percent of:  p% of X = (p ÷ 100) × X
+| 49 | percent change:  (new − old) ÷ old × 100
+| 35 | reverse (find the original):  original = price
+| 103 | ÷ (1 − discount)
+| 34 | EX  15% tip on €48: take 10% (€4.80), halve it for 5% (€2.40), add →
+| 34 | €7.20. The 10%-then-half move handles any tip.
+| 34 | EX  Phone drops from $800 to $600: (600 − 800) ÷ 800 = −0.25 → 25%
+| 34 | off. Always divide by the OLD price — that is the mistake everyone makes.
+| 34 | EX  You paid $68 after 15% off. Original = 68 ÷ 0.85 = $80. Check: 80 ×
+> 0.85 = 68. The discount means you paid 85% of something. R U L E — P E R C E N TA G E P O I N T S v e r s u s P E R C E N T A rate going 40% → 50% rose **10 percentage points**, which is a **25%**
+> **relative increase**. "Points" means subtract; "percent" means divide by the starting value. Headlines mix these up for a living — now you will notice every time.
+
+!! TRAP — STACKED DISCOUNTS MULTIPLY 20% off, then 10% off, is 0.8 × 0.9 = 0.72 — a **28%** discount, not 30%. Percentages applied in sequence multiply; they never add.
+@see MA-03, CV-08
+
+@page MA-03 | RATIOS & PROPORTIONS | 
+Scale anything: recipes, maps, mixtures, money.
+
+## THE CROSS — PROPORTIONS
+| 62 | if  a/b = c/d  then  a × d = b × c
+| 35 | WHY it works: multiply both sides by b × d and
+| 35 | both denominators cancel. It is not magic — it
+| 89 | is clearing fractions.
+| 34 | EX  Recipe: 2 cups flour per 3 eggs. You have 7 eggs. 2/3 = x/7 → 3x = 14
+> → x = 4⅔ cups. The unknown goes where the question points.
+| 34 | EX  Map scale 1:25,000. You measure 4 cm. 1/25,000 = 4/x → x = 100,000
+> cm = 1 km on the ground. Keep both sides in the same units or the cross lies.
+
+## RULE — READING A RATIO
+> a:b means a/(a+b) of the mix is a. The colon hides a sum — always add the parts first. A 2:3 concrete mix is **2/5** cement: 10 kg of mix → 4 kg cement, 6 kg aggregate.
+| 34 | EX  Juice concentrate : water = 1:4. For 2 liters of drink: 1+4 = 5 parts →
+> each part 0.4 L → 0.4 L concentrate + 1.6 L water.
+
+!! TRAP — SCALE BOTH SIDES OR NEITHER Doubling one side of 2:3 gives 4:3 — a different mixture, not twice as much of the same one. A ratio is a relationship; change one side alone and you changed the relationship.
+@see MA-09, CV-08
+
+@page MA-04 | POWERS & ROOTS | 
+Exponents count multiplications. Roots undo them.
+
+## THE FIVE LAWS
+| 65 | aᵐ × aⁿ = aᵐ⁺ⁿ  ·  aᵐ ÷ aⁿ = aᵐ⁻ⁿ
+| 38 | (aᵐ)ⁿ = aᵐⁿ  ·  a⁻ⁿ = 1/aⁿ  ·  a⁰ = 1 (a ≠ 0)
+| 38 | roots: a^(1/n) = ⁿ√a — fractional exponent is
+| 112 | the nth root
+| 40 | WHY the first law holds: the exponent counts
+| 33 | multiplications — concatenating the counts adds
+| 128 | them.
+| 34 | EX  2³ × 2⁴ = 2⁷ = 128 — not 2¹². Add exponents when you multiply;
+> multiply them only for a power of a power.
+| 34 | EX  (10³)² = 10⁶ = 1,000,000. And 5⁻² = 1/25 — a negative exponent
+> means "move it across the fraction bar". n n² n n² n n²
+| 23 | 1
+| 56 | 1
+| 100 | 2
+| 133 | 4
+| 178 | 3
+| 210 | 9
+| 23 | 4
+| 56 | 16
+| 100 | 5
+| 133 | 25
+| 178 | 6
+| 210 | 36
+| 23 | 7
+| 56 | 49
+| 100 | 8
+| 133 | 64
+| 178 | 9
+| 210 | 81
+| 23 | 10
+| 56 | 100
+| 100 | 11
+| 133 | 121
+| 178 | 12
+| 210 | 144
+| 23 | 13
+| 56 | 169
+| 100 | 14
+| 133 | 196
+| 178 | 15
+| 210 | 225
+| 23 | 16
+| 56 | 256
+| 100 | 17
+| 133 | 289
+| 178 | 18
+| 210 | 324
+| 23 | 19
+| 56 | 361
+| 100 | 20
+| 133 | 400
+~ CUBES 1–20: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728, 2197, 2744, 3375, 4096, 4913, 5832, 6859, 8000.
+
+## RULE — GUESSING SQUARE ROOTS
+> Bracket between perfect squares, then interpolate: √50 is 1/15 of the way from 7 → **7.07** (true 7.071). √70 is 6/17 from 8 → **8.35**.
+
+!! TRAP — THE FRESHMAN DREAM (a + b)² = a² + 2ab + b², never a² + b².
+@see MA-05, MA-06
+
+@page MA-05 | LOGARITHMS | 
+A logarithm is a question: how many times must I multiply?
+
+## THE QUESTION
+| 65 | log_b(x) = y means exactly bʸ = x
+| 40 | log base b of x asks: "b to WHAT power gives
+| 132 | x?"
+| 40 | log₁₀(1000) = 3 because 10³ = 1000. ln means
+| 74 | log base e, with e ≈ 2.71828.
+| 34 | EX  log₂(32) = 5 because 2⁵ = 32. Ask it out loud: "2 to what gives 32?" —
+> five.
+| 34 | EX  log₁₀(0.01) = −2 because 10⁻² = 1/100. Logs of small numbers go
+> negative; the question still works.
+
+## THE THREE LAWS
+| 87 | log(xy) = log x + log y
+| 85 | log(x/y) = log x − log y
+| 96 | log(xⁿ) = n · log x
+| 40 | WHY: exponents add when powers multiply, and
+| 58 | the log just reads the exponent — so
+| 53 | multiplication becomes addition. Worth
+| 74 | memorizing: log₁₀(2) ≈ 0.301.
+| 34 | EX  log₁₀(2 × 10⁵) = 0.301 + 5 = 5.301 — the 10⁵ just donates its 5.
+
+## RULE — DECIBELS AND OCTAVES
+> Decibels are logarithms in disguise: **dB = 10 × log₁₀(power ratio)**. **+3 dB ≈**
+> **double** the power; **+10 dB = 10×**. An octave doubles frequency (2:1). Whisper to shout ≈ 1,000,000× power — only 60 dB. Logs compress monsters into kittens.
+
+!! TRAP — +3 dB DOUBLES POWER, NOT LOUDNESS Loudness doubles about every **+10 dB**, not +3. dB adds when ratios multiply: +3 dB twice = +6 dB (4×).
+@see MA-04, MA-13
+
+@page MA-06 | QUADRATICS | 
+x² + bx + c = 0. Three ways in; one formula always works.
+
+## THE FORMULA — NEVER FAILS
+| 35 | x = (−b ± √(b² − 4ac)) ÷ 2a   for   ax² + bx +
+| 128 | c = 0
+| 34 | EX  x² − 5x + 6 = 0: a=1, b=−5, c=6 → x = (5 ± √(25−24)) ÷ 2 = (5 ± 1) ÷ 2 →
+| 34 | x = 3 or x = 2. Check x=3: 9 − 15 + 6 = 0. Always plug back in.
+| 34 | EX  2x² + 4x − 6 = 0: a=2, b=4, c=−6 → x = (−4 ± √(16+48)) ÷ 4 = (−4 ± 8) ÷
+> 4 → x = 1 or x = −3. Check x=−3: 18 − 12 − 6 = 0.
+~ COMPLETING THE SQUARE — the WHY behind the formula: x² + bx = (x + b/2)² − (b/ 2)². You add the missing corner piece to make a perfect square, then subtract exactly what you added. The quadratic formula is just this move, done once and for all, with letters.
+> R U L E — T H E D I S C R I M I N A N T R E A D S T H E F U T U R E D = b² − 4ac. **D > 0**: two real roots (the curve crosses the x-axis twice). **D =**
+> **0**: one repeated root (it kisses the axis). **D < 0**: no real roots — never touches. In the first example D = 1 > 0, so two roots were guaranteed before any arithmetic.
+**1**. FACTOR FIRST: for x² + bx + c, find two numbers that multiply to c and add to b. x² + 7x + 12 → 3 and 4 → (x+3)(x+4), roots −3 and −4.
+**2**. If x² has a coefficient a: multiply a × c, find factors of that product which add to b, split the middle term.
+**3**. If factoring stalls after about 30 seconds, go to the formula. It never fails; factoring is just faster when it works.
+
+!! TRAP — THE ± AND THE DENOMINATOR The ± is not decoration: dropping it loses half the roots. And 2a divides the WHOLE numerator — (−b ± √D)/2a, never −b ± √D/2a.
+@see MA-04, MA-07
+
+@page MA-07 | LINEAR EQUATIONS & SYSTEMS | 
+One equation, one unknown: isolate. Two of each: pick your weapon.
+
+## ISOLATE x
+| 42 | Do the same operation to both sides until x
+| 110 | stands alone:
+| 71 | ax + b = c  →  x = (c − b) ÷ a
+| 34 | EX  3x + 7 = 22 → subtract 7 → 3x = 15 → x = 5. Undo the equation in
+> reverse order of operations.
+| 34 | EX  x/4 − 3 = 5 → add 3 → x/4 = 8 → x = 32. Whatever is done TO x, you
+> undo FROM x. R U L E — S U B S T I T U T I O N v e r s u s E L I M I N AT I O N
+> **SUBSTITUTION** wins when one variable is already isolated (or isolates in one step): solve for it, plug into the other equation. **ELIMINATION** wins when one variable's coefficients already match (or match after one multiplication): add or subtract the equations to delete that variable. Decision procedure: look at the coefficients first — matching pair means eliminate, lonely variable means substitute.
+| 34 | EX  Elimination — 2x + 3y = 12 and 2x − y = 4. The x-coefficients match:
+> subtract → 4y = 8 → y = 2 → x = 3.
+| 34 | EX  Substitution — y = 2x + 1 and 3x + y = 11. y is isolated: 3x + (2x + 1) =
+> 11 → 5x = 10 → x = 2, y = 5.
+
+!! TRAP — THE MISSING VARIABLE After finding x, GO BACK and find the other variable — x-only answers are half of all system errors. Substitute into the SIMPLEST equation, then check both.
+@see MA-06, MA-11
+
+@page MA-08 | TRIGONOMETRY | 
+Triangles are protractors with opinions. Here is how to read them.
+
+## SOHCAHTOA
+| 35 | HYPOTENUSE = longest (across from right angle)
+| 35 | · OPPOSITE = across from your angle · ADJACENT
+| 76 | = touches it, not hypotenuse
+| 38 | sin = OPP/HYP · cos = ADJ/HYP · tan = OPP/ADJ
+| 34 | EX  30°, hypotenuse 10 → opposite = 10 × sin30° = 5.
+| 34 | EX  Opposite 3, hyp 6 → sinθ = 0.5 → θ = 30° (sin⁻¹).
+~ UNIT CIRCLE: (cosθ, sinθ) at angle θ from the +x axis; sin²θ + cos²θ = 1.
+angle sin cos tan
+| 23 | 0°
+| 72 | 0
+| 117 | 1
+| 162 | 0
+| 23 | 30°
+| 72 | ½
+| 117 | √3⁄2
+| 162 | √3⁄3
+| 23 | 45°
+| 72 | √2⁄2
+| 117 | √2⁄2
+| 162 | 1
+| 23 | 60°
+| 72 | √3⁄2
+| 117 | ½
+| 162 | √3
+| 23 | 90°
+| 72 | 1
+| 117 | 0
+| 162 | undefined
+
+## SINE RULE / COSINE RULE
+| 51 | Sine: a/sinA = b/sinB = c/sinC (have an
+| 105 | opposite pair).
+| 40 | Cosine: c² = a² + b² − 2ab·cosC (two sides +
+| 67 | included angle, or three sides).
+| 35 | Opposite pair → sine; included angle → cosine.
+| 34 | EX  A=30°, a=5, B=45° → b = 5 × sin45°/sin30° ≈ 7.07.
+| 34 | EX  a=3, b=4, C=90° → c = 5. Pythagoras was the cosine rule all along.
+
+!! TRAP — DEGREE MODE Your calculator's degree/radian mode is probably wrong: 180° = π ≈ 3.14159. Insane answers? Check the mode first.
+@see MA-09, MA-11
+
+@page MA-09 | AREAS | 
+Every flat shape is a rectangle in disguise.
+
+## THE SET
+| 35 | rectangle: A = l × w  ·  triangle: A = ½ × b ×
+| 137 | h
+| 33 | parallelogram: A = b × h  ·  trapezoid: A = ½ ×
+| 114 | (a + b) × h
+| 35 | circle: A = πr²  ·  ellipse: A = π × a × b (a,
+| 89 | b are the half-widths)
+~ WHY the triangle is half: cut any rectangle on the diagonal — two identical triangles. A parallelogram is a sheared rectangle (base × vertical height, never the slanted edge). A trapezoid averages its two parallel bases, then acts like a rectangle of that average width. An ellipse is a stretched circle: stretch a circle's area πr² by two factors and you get πab.
+| 34 | EX  Triangle, base 8 m, height 5 m → ½ × 8 × 5 = 20 m². Half the 8-by-5
+> rectangle it was cut from.
+| 34 | EX  Circle, radius 3 m → π × 9 ≈ 28.3 m². Ellipse with half-widths 4 and 3
+> → π × 12 ≈ 37.7 m².
+
+## RULE — WHICH HEIGHT?
+> Height is always **perpendicular** to the base you chose — the vertical drop, never the slanted side. If the problem hands you the slant, you have the wrong number (or a trigonometry problem in disguise — see MA-08).
+
+!! TRAP — RADIUS versus DIAMETER A = πr² takes the RADIUS. Handed the diameter? Halve it first. Squaring the diameter instead quadruples your answer — the most expensive single letter in geometry.
+@see MA-10, MA-14
+
+@page MA-10 | VOLUMES & SURFACE AREA | 
+Prisms are easy. Pointy things divide by three.
+
+## VOLUMES
+| 44 | prism / cylinder: V = (base area) × height
+| 40 | pyramid / cone: V = ⅓ × (base area) × height
+| 98 | sphere: V = ⁴⁄₃πr³
+~ WHY the ÷3, in one line: a cube splits into three identical square pyramids meeting at one corner, so every pyramid is one third of its prism — and cones inherit it, because each horizontal slice of a cone shrinks exactly like the matching slice of a pyramid.
+
+## SURFACE AREAS
+| 40 | cylinder: S = 2πr² + 2πrh (two lids plus the
+| 103 | unwrapped label)
+| 42 | sphere: S = 4πr² (exactly four great-circle
+| 125 | areas)
+| 34 | EX  Cylinder, r = 2, h = 5 → V = π × 4 × 5 = 20π ≈ 62.8. Surface: 2π×4 +
+> 2π×2×5 = 28π ≈ 88.0.
+| 34 | EX  Cone, same base and height → V = 20π/3 ≈ 20.9. Sphere, r = 3 → V =
+> ⁴⁄₃π × 27 = 36π ≈ 113.1; surface = 4π × 9 = 36π — same number, different units. Coincidence at r = 3 only.
+
+## RULE — THE POINTY TEST
+> Same base, same height: cone = ⅓ of the cylinder. If the shape comes to a point, divide by three. If it does not, do not.
+
+!! TRAP — CUBED UNITS Volume units are cubed: 1 m³ = 1,000 liters, not 100. A factor of ten in length is a factor of a thousand in volume. Run every volume answer past MA-14 before trusting it.
+@see MA-09, MA-14
+
+@page MA-11 | VECTORS & COORDINATES | 
+A vector is an arrow: how far, which way. Coordinates pin it down.
+
+## THE BASICS
+| 40 | vector <x, y>  ·  magnitude |v| = √(x² + y²)
+| 80 | (Pythagoras wearing a hat)
+| 58 | distance: d = √((x₂−x₁)² + (y₂−y₁)²)
+| 33 | slope: m = (y₂−y₁)/(x₂−x₁) = rise/run  ·  line:
+| 40 | y = mx + b (b = where it crosses the y-axis)
+| 34 | EX  v = <3, 4> → |v| = √(9+16) = 5. The 3-4-5 triangle never retires.
+| 34 | EX  Points (1,2) and (4,6): d = √(9+16) = 5; slope = 4/3; line through (1,2):
+| 34 | y − 2 = ⁴⁄₃(x − 1).
+
+## DOT PRODUCT — "HOW ALIGNED ARE WE?"
+| 56 | a·b = a_x·b_x + a_y·b_y = |a||b|·cosθ
+| 33 | It measures how much of one vector points along
+| 49 | the other: 0 = perpendicular, positive =
+| 121 | aligned.
+| 34 | EX  <2, 3>·<4, −1> = 8 − 3 = 5 — mildly aligned, mostly sideways to each
+> other.
+| 34 | EX  Work = force · displacement: push 10 N at 60° to a 5 m shove → 10 × 5
+> × cos60° = 25 J. Only the along-the-way part of the force counts.
+
+## RULE
+> Add vectors tip-to-tail, chaining the arrows. The dot product asks "how aligned are we?" — use it for projections, work, and angles between vectors.
+
+!! TRAP — SLOPE ZERO versus SLOPE UNDEFINED Horizontal: slope 0. Vertical: slope undefined — x₂ − x₁ = 0 means you divided by zero. Different answers.
+@see MA-08, MA-07
+
+@page MA-12 | PROBABILITY | 
+“At least once” is the question the complement was born to answer.
+
+## AND / OR
+| 40 | independent events: P(A and B) = P(A) × P(B)
+| 33 | P(A or B) = P(A) + P(B) − P(A and B) — subtract
+| 65 | the overlap or you count it twice
+| 34 | EX  Two dice, both sixes: ⅙ × ⅙ = 1/36. "And" shrinks probability — both
+> things must happen.
+| 34 | EX  Draw a card: heart OR king → 13/52 + 4/52 − 1/52 = 16/52 = 4/13.
+> The king of hearts was counted twice; the subtraction un-counts it.
+
+## RULE — THE COMPLEMENT TRICK
+> **P(at least one) = 1 − P(none).** Listing every winning case is a trap; the losing case is usually one calculation. Whenever you see "at least once", reach for the complement first.
+| 34 | EX  Coin flipped 4 times, at least one heads: 1 − (½)⁴ = 1 − 1/16 = 15/16.
+> One losing case (all tails) versus fifteen winning ones.
+| 34 | EX  1% defect rate, batch of 50: P(at least one defective) = 1 − (0.99)⁵⁰ ≈ 1
+> − 0.605 ≈ 40%. A "tiny" 1% rate bites two batches out of five. Surprises everyone. E X P E C T E D VA L U E — T H E LO N G - R U N AV E R A G E
+| 74 | E = Σ (outcome × probability)
+| 34 | EX  Fair die: (1+2+3+4+5+6)/6 = 3.5. A $1 ticket with a 1/1000 shot at
+> $500: E = 500/1000 − 1 = −$0.50. That minus sign is the house edge, quantified.
+
+!! TRAP — INDEPENDENCE IS DOING HEAVY LIFTING P(A) × P(B) fails the moment events influence each other (drawing cards without replacing them). And the coin has no memory — "due for a heads" is not a strategy.
+@see MA-13, MA-02
+
+@page MA-13 | SEQUENCES | 
+Arithmetic adds the same; geometric multiplies the same.
+
+## ARITHMETIC — CONSTANT DIFFERENCE d
+| 78 | nth term: a_n = a₁ + (n−1)d
+| 78 | sum: S_n = n/2 × (a₁ + a_n)
+~ WHY the sum works (Gauss pairing): write 1+2+…+100 under 100+…+2+1. Each column sums to 101, there are 100 columns, so 2S = 100 × 101 → S = 5050. First- plus-last pairing always works because the gaps are uniform.
+| 34 | EX  5, 9, 13, … (d = 4): 20th term = 5 + 19 × 4 = 81. The (n−1): the 1st term
+> takes zero jumps of d.
+| 34 | EX  Sum of 3 + 6 + 9 + … + 99: 33 terms, S = 33/2 × (3 + 99) = 33 × 51 =
+| 34 | 1683.
+
+## GEOMETRIC — CONSTANT RATIO r
+| 76 | nth term: a_n = a₁ × r^(n−1)
+| 47 | sum: S_n = a₁ × (rⁿ − 1)/(r − 1)  (r ≠ 1)
+| 34 | EX  3, 6, 12, … (r = 2): 10th term = 3 × 29 = 1536; sum of the first 10 = 3 ×
+> (1024 − 1) = 3069. R U L E — N A M E I T, T H E N T H E F O R M U L A P I C K S I T S E L F Subtract neighbors — constant difference means arithmetic. Otherwise divide neighbors — constant ratio means geometric. Neither constant means it is not a simple sequence; stop forcing it. FIELD BONUS — the Rule of 72: years to double ≈ **72 ÷ annual percent**
+> **rate**. 6% growth doubles in about 12 years.
+
+!! TRAP — THE OFF-BY-ONE The nth term uses (n−1) jumps, not n: counting terms is counting jumps, and the first term has taken none. a₁₀ = a₁ + 9d, never + 10d.
+@see MA-04, MA-05
+
+@page MA-14 | DIMENSIONAL SANITY | 
+Units are a spell-checker for equations. Use it.
+
+## THE CHECK
+> Every term you ADD must carry the same units, and the answer's units must match the question. Area must come out in length², volume in length³, speed in length/time. If your "area" is in meters, you dropped a square somewhere — no arithmetic needed to know you are wrong.
+| 34 | EX  60 km/h × 2 h: the hours cancel like numbers → 120 km. Units
+> multiply and divide; treat them as algebraic symbols.
+| 34 | EX  A = πr² with r = 3 m → m². If you had written A = πr, the answer would
+> come out in meters — wrong dimension, caught before a single number was crunched.
+
+## UNIT CANCELLATION
+| 44 | (m/s) × s = m  ·  kg × (m/s²) = N (newton)
+| 49 | If the units do not simplify to what the
+| 42 | question asked for, the formula is wrong or
+| 33 | misapplied — fix the setup, not the arithmetic.
+| 34 | EX  Check v = d/t: km ÷ h = km/h ✓. Check density = mass ÷ volume: kg ÷
+> m³ = kg/m³ ✓. Ten seconds, zero calculators.
+
+!! TRAP — ADDING APPLES TO ORCHARDS You can multiply and divide mixed units freely, but you can only ADD identical units: 3 m + 20 cm = 3.2 m — convert first, then add. "Meters plus seconds" is not a quantity; it is a cry for help.
+@see CV-01, MA-10

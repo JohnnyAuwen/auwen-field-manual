@@ -1,0 +1,272 @@
+
+@page EM-25 | THE RULE OF 3s | 
+How long you last without the essentials. Rough, memorable, directionally true.
+
+## THE RULE
+| 40 | 3 MIN air  ·  3 HRS shelter  ·  3 DAYS water
+| 107 | ·  3 WKS food
+
+!! ROUGH NUMBERS These are mnemonics, not medical data — real survival times swing wildly with fitness, weather, and luck. They exist to set **priorities**, not to predict your death with precision.
+**1**. **3 minutes without air** — or in icy water. Brain damage starts here. Airway and breathing outrank everything else on this list combined.
+**2**. **3 hours without shelter** in harsh conditions — exposure kills faster than hunger ever will. Cold, heat, wind, driving rain: get under cover first.
+**3**. **3 days without water** — heat and exertion shorten this brutally. In a desert at noon, think hours, not days.
+**4**. **3 weeks without food** — you will be miserable long before you are in danger. Eat last, after air, shelter, and water are handled.
+
+## THE POINT
+> The order is the lesson: **air → shelter → water → food.** Beginners pack snacks before they pack a rain shell. The 3s tell you what to fix first when everything goes wrong at once.
+~ Variants float around (3 seconds without hope, 3 months without human contact). Morale is real — but it doesn't go on the triage card.
+@see EM-01, EM-16
+
+@page EM-26 | CPR — HAND PLACEMENT | 
+Heel of the hand, center of the chest. LOWER HALF OF STERNUM HEEL OF HAND CENTER OF CHEST 5–6 CM DEEP 100–120 / MIN LET THE CHEST RECOIL
+@see EM-05, EM-01
+
+@page EM-27 | RECOVERY POSITION | 
+Unresponsive but breathing: roll them. 1 2 3 4 1 ARM UP · 2 ARM ACROSS 3 KNEE UP · 4 ROLL TO YOU HEAD BACK = OPEN AIRWAY
+@see EM-10, EM-05
+
+@page EM-28 | TOURNIQUET PLACEMENT | 
+5–7 cm above the wound. Never over a joint. TQ 5–7 CM WOUND ABOVE NEVER OVER A JOINT TIGHTEN UNTIL BLEEDING STOPS WRITE THE TIME NEVER LOOSEN TO CHECK
+@see EM-03, EM-04
+
+@page EM-29 | CHOKING — ADULT | 
+Can they cough? Do nothing. Can't? Act. 1 5 BACK BLOWS BETWEEN THE SHOULDER BLADES 2 5 ABDOMINAL THRUSTS FIST ABOVE NAVEL, PULL UP 3 REPEAT + CALL FOR HELP SEND SOMEONE FOR HELP IF UNCONSCIOUS →START CPR
+@see EM-06, EM-05
+
+@page EM-30 | SPLINTING A FRACTURE | 
+Immobilize the joint above AND below. BREAK RIGID SPLINT TIE TIE ABOVE AND BELOW THE BREAK PAD BETWEEN LIMB AND SPLINT SPLINT BOTH JOINTS SLING TO FINISH WARM? PINK? FEELING?
+@see EM-09, EM-02
+
+@page EM-31 | BURN AREA — RULE OF NINES | 
+Estimate fast. Resuscitation runs on this. FRONT BACK 4.5 4.5 18 18 4.5 4.5 4.5 4.5 9 9 9 9 PERINEUM 1 ACH SIDE SHOWN — ADD FRONT + BAC SUM TO 100 CHILD: HEAD ≈18%, LEGS SMALLER
+@see EM-08, EM-04
+
+@page EM-32 | HYPOTHERMIA HANDLING | 
+Gentle. Insulate. Warm the core, not the limbs. WRAPPED FIGURE 1 ON INSULATING 2 BARRIER 1HANDLE GENTLY NO RUBBING 2INSULATE FROM GROUND 3WARM SWEET DRINKS ONLY IF FULLY CONSCIOUS 4NO ALCOHOL 5EVACUATE
+@see EM-13, EM-04
+
+@page EM-33 | FIVE KNOTS | 
+The five knots that cover the field. BOWLINE 1 2 3 rescue loop — won't jam or slip under load CLOVE HITCH 1 2 3 fast tie to a post — back it up, it slips TAUT-LINE 1 2 3 adjustable guyline — slides, then grips FIGURE-8 1 2 3 stopper knot — won't pull through SHEET BEND 1 2 3 joins two ropes, even different sizes SQUARE KNOT — NEVER FOR LIVES fine for packages — capsizes under load
+@see EM-20, EM-16
+
+@page EM-34 | COMPASS BEARINGS | 
+Sight it, read it, walk it. N 0°/360° 1 · SIGHT 2 · READ 3 · WALK 315° 45° W E 225° 135° 270° 90° SIGHT LINE S LANDMARK 180° BACK-BEARING = ± 180° MIND LOCAL DECLINATION
+@see EM-19, EM-18
+
+@page EM-35 | DISTRESS SIGNALS | 
+Three of anything means HELP. NEED MEDICAL AID NEED ASSISTANCE NO / NEGATIVE YES / AFFIRMATIVE PROCEED THIS WAY MIRROR FLASH AIM GLINTS AT RESCUERS 3 FIRES · 3 BLASTS 3 FLASHES
+@see EM-18, EM-01
+
+@page EM-36 | ALTITUDE ILLNESS | 
+The mountain doesn't care about your itinerary.
+
+## THE LINE
+> Altitude sickness starts above about **2,500 m / 8,000 ft** after fast ascent. Headache plus any of: nausea, unusual fatigue, dizziness, bad sleep. It is failed acclimatization — not weakness, not fitness.
+**1**. **Stop climbing** at the first symptoms. Rest at the same altitude; hydrate; no alcohol. Do not ascend while symptomatic — the summit keeps.
+**2**. **Getting worse** or not improving in a day: descend. Mild cases resolve with rest and time; stubborn ones don't.
+**3**. **HACE — brain swelling:** stumbling like drunk (ataxia), confusion, strange behavior, dropping consciousness. The killer that looks like tiredness.
+**4**. **HAPE — fluid in the lungs:** breathless at rest, persistent cough, crackly breathing, frothy or pink spit, can't keep up with the group.
+**5**. **HACE or HAPE = descend NOW.** Down is the drug — 500–1,000 m as fast as safely possible. Oxygen if you have it. Then evacuate to real care.
+
+!! DESCENT BEATS EVERYTHING No pill, no oxygen bottle, no toughness replaces going down. Acetazolamide can aid acclimatization but never replaces descent — and dosing belongs to a clinician, not this page.
+~ Climb high, sleep low. Above 3,000 m, gain no more than ~500 m of sleeping altitude per day, with a rest day every 3–4 days.
+@see EM-04, EM-01
+
+@page EM-37 | INFANT & CHILD CPR | 
+Smaller chest, same urgency. Technique changes; speed doesn't.
+
+!! NOT A SUBSTITUTE FOR TRAINING Pediatric resuscitation is a hands-on skill. This page is the reminder card for someone already trained — checked against AHA 2025 / ILCOR, not a replacement for a course.
+**1**. **Infant (under 1), one rescuer:** heel of one hand — or two thumbs — center of the chest, just below the nipple line. **~4 cm deep** (about one-third of chest depth), **100–120/min**.
+**2**. **Infant, two rescuers:** two thumbs on the sternum, hands encircling the chest. Same depth, same rate. Switch compressors before you tire.
+**3**. **Child (1 to puberty):** heel of one hand — two if the child is large — on the **lower half of the sternum**. **~5 cm deep** (one-third chest depth), **100–120/min**.
+**4**. **30 : 2** compressions to breaths, same as adults. Pediatric AED pads preferred; an adult AED beats no AED.
+**5**. **Don't stop** until responders take over or you cannot continue. Choking infant: 5 back blows + 5 chest thrusts — never abdominal thrusts on an infant. Choking child: 5 back blows + 5 abdominal thrusts. See EM-06.
+@see EM-05, EM-06
+
+@page EM-38 | ANAPHYLAXIS | 
+Airway closing is a minutes problem. The thigh is the answer.
+
+!! EPINEPHRINE FIRST Antihistamines are for hives. Anaphylaxis — trouble breathing, throat tightening, dizziness or fainting, widespread hives after a sting, bite, food, or drug — gets **epinephrine first**, everything else second.
+**1**. **Auto-injector into the mid-outer thigh** (anterolateral) — through clothing if you must. Hold per the device instructions.
+**2**. **Call emergency services.** Say anaphylaxis, and await or arrange professional transport — this is not a drive-yourself situation.
+**3**. **Lie them down,** legs up if breathing allows; recovery position if vomiting. Sit up only if breathing is easier that way — never stand them suddenly.
+**4**. **Repeat in 5–15 minutes** if symptoms don't improve or come back. Use the other thigh. **Write down every injection time** — responders need it.
+**5**. **Even if they recover,** go to emergency care. Biphasic reactions can return hours later. Two injectors is one dose plus its repeat — carry both whenever anaphylaxis is in your history. The second is the 5–15-minute repeat, not a spare.
+@see EM-11, EM-01
+
+@page EM-39 | CLOSE IT OR LEAVE IT? | 
+The field doesn't suture. It decides.
+
+## THE PRINCIPLE
+> Clean, minor, well-irrigated cuts can be closed in the field with strips or adhesive. Everything in the left column stays **open, irrigated, dressed,**
+> **and evaluated promptly** — closing the wrong wound seals infection inside. leave OPEN + get care why
+| 23 | human bites
+| 113 | mouth bacteria + crushed tissue —
+| 113 | infects almost always
+| 23 | cat bites / punctures
+| 113 | deep narrow track seals bacteria in
+| 23 | hand, foot, or joint
+| 113 | tendons and compartments at risk
+| 23 | wounds
+| 23 | old (>6–8 h), dirty, or
+| 113 | closure traps what's already there
+| 23 | infected
+| 23 | heavily contaminated
+| 113 | farm soil, sewage — irrigate, don't
+| 113 | seal
+may be CLOSED (by a clinician)
+| 23 | clean dog bite, well
+| 122 | lower infection risk than cat/human
+| 23 | irrigated
+| 23 | facial wounds
+| 122 | superb blood supply; cosmetic stakes
+| 122 | high
+| 23 | clean straight cut, <6–8 h
+| 122 | the classic closable wound
+| 23 | old
+**1**. **Irrigate everything:** clean water, pressure, volume. The flush prevents more infections than any ointment.
+**2**. **Bleeding controlled first** (EM-03). Then decide by the table above, not your optimism.
+**3**. **Animal bite?** rabies risk assessment is a clinician's job — get one. Wash the wound 15 minutes with soap and water regardless.
+**4**. **Tetanus:** dirty wound + last shot >5 years ago (or unknown) = booster. The year is on FM-02 — this is why that field exists.
+@see EM-03, EM-07
+
+@page EM-40 | WATER DISINFECTION | 
+Clear is not safe. Dose it, wait it out. method dose wait
+| 23 | boil
+| 75 | rolling boil 1 min (3 min above
+| 214 | drink when
+| 75 | ~2,000 m)
+| 214 | cool
+| 23 | iodine 2%
+| 75 | 5 drops/L clear · 10 if cloudy
+| 214 | 30+ min
+| 23 | tincture
+| 23 | chlorine
+| 75 | follow the product label — cold/
+| 214 | up to 4 h
+| 23 | dioxide
+| 75 | cloudy needs the long end
+| 23 | plain bleach
+| 75 | label-dependent; ~2 drops/L clear is
+| 214 | 30+ min
+| 23 | 5–9%
+| 75 | the old rule of thumb
+
+!! THE FINE PRINT Bleach strength varies (5–9% today) — check the label, unscented only. Iodine is for short trips, not pregnancy or thyroid disease. Chlorine dioxide handles Cryptosporidium; iodine and bleach don't, reliably. None of them remove chemicals or heavy metals.
+**1**. **Pre-filter** cloudy water through cloth — disinfection needs contact, and silt shields microbes.
+**2**. **Dose, then wait the full time.** Cold water needs longer. The timer is part of the dose.
+**3**. **Boiling wins** when you have fuel and a pot: kills everything heat can kill, no chemistry to get wrong. Stored treated water: keep it covered and cool, drink within a day or two. Recontamination undoes the chemistry.
+@see EM-14, EM-17
+
+@page EM-41 | NATO · MORSE · MAYDAY | 
+Say it so a stranger understands it the first time.
+| 23 | A Alfa
+| 125 | N November
+| 23 | B Bravo
+| 125 | O Oscar
+| 23 | C Charlie
+| 125 | P Papa
+| 23 | D Delta
+| 125 | Q Quebec
+| 23 | E Echo
+| 125 | R Romeo
+| 23 | F Foxtrot
+| 125 | S Sierra
+| 23 | G Golf
+| 125 | T Tango
+| 23 | H Hotel
+| 125 | U Uniform
+| 23 | I India
+| 125 | V Victor
+| 23 | J Juliett
+| 125 | W Whiskey
+| 23 | K Kilo
+| 125 | X X-ray
+| 23 | L Lima
+| 125 | Y Yankee
+| 23 | M Mike
+| 125 | Z Zulu
+
+## SOS — ··· −−− ···
+> Three dots, three dashes, three dots — continuous, no gaps between letters. Light, whistle, mirror, radio key: anything that pulses.
+**1**. **MAYDAY (life in danger):** “MAYDAY MAYDAY MAYDAY, this is [name] ×3, MAYDAY, [position], [nature of distress], [help needed], [souls aboard], over.” Repeat until answered.
+**2**. **PAN-PAN (urgent, not dying yet):** same format with “PAN-PAN ×3” — engine failing, medical concern, lost with fuel running out.
+**3**. **Then:** emergency frequency if you have one (121.5 MHz air, Ch 16 VHF marine), keep updating position, conserve battery. NATO words exist because letters die in noise — “mike” survives static that kills “em.” Numbers: say each digit separately (“niner” for 9).
+@see EM-01, EM-18
+
+@page OU-01 | LEAVE NO TRACE | 
+The next party should find it like you did.
+**1**. **Plan and prepare:** know the rules, the weather, and your group's limits before the trailhead.
+**2**. **Durable surfaces:** rock, gravel, dry grass, snow. Camp 60 m+ from lakes and streams.
+**3**. **Waste:** pack it in, pack it out — everything, including food scraps and hygiene products. Bury human waste 15–20 cm deep, 60 m+ from water.
+**4**. **Leave what you find:** rocks, plants, artifacts stay. Don't build cairns, trenches, or furniture.
+**5**. **Fire:** established rings or a stove. Burn wood to ash, scatter cool ashes, erase the ring.
+**6**. **Wildlife:** watch from distance, never feed. Fed animals become dead animals.
+**7**. **Be considerate:** yield the trail, keep noise down, take breaks off the path. The principles scale: a city park gets the same respect as a wilderness area. The ethic is portable.
+@see OU-03, EM-16
+
+@page OU-02 | BEAR COUNTRY | 
+You are visiting. Act like a guest.
+
+!! FOOD IS THE WHOLE GAME Bears come for food, stay for food, and die for food. Every rule below is about separating bears from calories — yours, your camp's, your car's.
+**1**. **Store it right:** bear canister, hang (4 m up, 2 m from the trunk), or the provided locker. Everything scented counts: food, toothpaste, sunscreen, trash.
+**2**. **Cook and eat 100 m from the tent.** Sleep in clean clothes — not the ones you cooked in.
+**3**. **Make noise** on blind trails and thick brush. Most charges are surprise charges; announced hikers rarely get charged.
+**4**. **See a bear:** stay calm, talk low, back away slowly. Don't run — running triggers pursuit, and you cannot outrun a bear.
+**5**. **Black bear attack (rare):** fight back — rocks, sticks, fists. **Grizzly/**
+**brown bear attack:** play dead, hands behind neck, legs spread. Know which bear lives where before you go.
+
+## SPRAY
+> Bear spray works — **if** it's reachable (hip or chest holster, not in the pack),
+> **if** you've practiced the safety clip, and **if** the wind isn't in your face. Check the expiry date; canisters lose pressure.
+~ A fed bear is a dead bear — managers kill habituated animals. Your sloppy camp signs someone else’s death warrant.
+@see OU-01, OU-03
+
+@page OU-03 | THE TEN ESSENTIALS + FIRST-AID KIT | 
+The ten systems that prevent a bad day, and the kit that treats one. # system
+| 23 | 1
+| 35 | navigation
+| 101 | map + compass/GPS — and the skill
+| 23 | 2
+| 35 | sun protection
+| 101 | sunglasses, sunscreen, hat
+| 23 | 3
+| 35 | insulation
+| 101 | more than the forecast says
+| 23 | 4
+| 35 | illumination
+| 101 | headlamp + spare batteries
+| 23 | 5
+| 35 | first-aid kit
+| 101 | below — and the training to use it
+| 23 | 6
+| 35 | fire
+| 101 | lighter + tinder that works wet
+| 23 | 7
+| 35 | repair + tools
+| 101 | knife, cord, tape
+| 23 | 8
+| 35 | nutrition
+| 101 | a day's extra food
+| 23 | 9
+| 35 | hydration
+| 101 | water + treatment
+| 23 | 10
+| 35 | shelter
+| 101 | bivy, tarp, or space blanket
+first-aid kit: 10
+| 23 | pressure bandage + gauze
+| 129 | tourniquet — trained hands only
+| 23 | roll
+| 23 | adhesive strips + medical
+| 129 | elastic wrap
+| 23 | tape
+| 23 | antiseptic wipes
+| 129 | tweezers
+| 23 | painkillers + antihistamine
+| 129 | your personal prescriptions
+| 23 | moleskin / blister care
+| 129 | nitrile gloves + emergency info
+| 129 | card
+~ The classic ten systems, updated. The kit is item 5 — but a kit you can’t use is luggage. Take the course; this card only reminds.
+@see EM-16, EM-20, EM-40

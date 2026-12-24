@@ -1,0 +1,44 @@
+# ---- Generated build and QA output ----
+**/pdf/*
+!**/pdf/.gitkeep
+**/qa/*
+!**/qa/.gitkeep
+!**/qa/card_heights.json
+**/src/book.html
+release-*/
+out-pdf/
+
+# ---- Python environments and caches ----
+.venv/
+venv/
+venv.log
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- Reference / scratch material (downloaded PDFs and scrapes, not needed to build) ----
+refs/
+
+# ---- Redundant archive (the extracted copy in vendor/factbook.json-master/ is what the tools read) ----
+volume-1/vendor/factbook.zip
+
+# ---- Backups, temp and OS files ----
+*.bak
+*.bak[0-9]
+*.orig
+*.rej
+*.tmp
+*~
+/tmp/
+.DS_Store
+Thumbs.db
+._*
+
+# ---- Secrets ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Internal build notes (not for publication) ----
+PROGRESS.md

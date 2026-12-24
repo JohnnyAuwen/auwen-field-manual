@@ -1,0 +1,58 @@
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../vendor/fonts/IBMPlexMono-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../vendor/fonts/IBMPlexSans-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../vendor/fonts/IBMPlexSansArabic-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../vendor/fonts/IBMPlexSansArabic-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Condensed"; src: url("../vendor/fonts/IBMPlexSansCondensed-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans Devanagari"; src: url("../vendor/fonts/IBMPlexSansDevanagari-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Devanagari"; src: url("../vendor/fonts/IBMPlexSansDevanagari-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Hebrew"; src: url("../vendor/fonts/IBMPlexSansHebrew-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Hebrew"; src: url("../vendor/fonts/IBMPlexSansHebrew-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Hebrew"; src: url("../vendor/fonts/IBMPlexSansHebrew-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Hebrew"; src: url("../vendor/fonts/IBMPlexSansHebrew-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans JP"; src: url("../vendor/fonts/IBMPlexSansJP-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans JP"; src: url("../vendor/fonts/IBMPlexSansJP-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans JP"; src: url("../vendor/fonts/IBMPlexSansJP-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans KR"; src: url("../vendor/fonts/IBMPlexSansKR-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans KR"; src: url("../vendor/fonts/IBMPlexSansKR-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Thai"; src: url("../vendor/fonts/IBMPlexSansThai-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Sans Thai"; src: url("../vendor/fonts/IBMPlexSansThai-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "IBM Plex Serif"; src: url("../vendor/fonts/IBMPlexSerif-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "Noto Sans"; src: url("../vendor/fonts/NotoSans-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Bengali"; src: url("../vendor/fonts/NotoSansBengali-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Coptic"; src: url("../vendor/fonts/NotoSansCoptic-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Noto Sans Khmer"; src: url("../vendor/fonts/NotoSansKhmer-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Math"; src: url("../vendor/fonts/NotoSansMath-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Noto Sans Symbols 2"; src: url("../vendor/fonts/NotoSansSymbols2-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Noto Sans Tamil"; src: url("../vendor/fonts/NotoSansTamil-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Ethiopic"; src: url("../vendor/fonts/NotoSansEthiopic-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Armenian"; src: url("../vendor/fonts/NotoSansArmenian-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Georgian"; src: url("../vendor/fonts/NotoSansGeorgian-VF.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Noto Sans Runic"; src: url("../vendor/fonts/NotoSansRunic-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Noto Sans Ogham"; src: url("../vendor/fonts/NotoSansOgham-Regular.ttf"); font-weight: 400; font-style: normal; }
