@@ -54,14 +54,14 @@ if __name__ == '__main__':
     doc.write_pdf(raw)
     bleed = 3 * 72 / 25.4
     pdf = pikepdf.open(raw)
-    pdf.docinfo['/Title'] = 'AUWEN Field Manual Vol. I v11.2'
+    pdf.docinfo['/Title'] = 'AUWEN Field Manual Vol. I v11.3'
     pdf.docinfo['/Author'] = 'Johnny Auwen'
     for p in pdf.pages:
         x0, y0, x1, y1 = [float(v) for v in p.MediaBox]
         p.BleedBox = pikepdf.Array([x0, y0, x1, y1])
         p.TrimBox = pikepdf.Array([x0 + bleed, y0 + bleed, x1 - bleed, y1 - bleed])
-    pdf.save(os.path.join(outdir, 'AUWEN-Field-Manual-Vol1-v11.2-print.pdf'))
+    pdf.save(os.path.join(outdir, 'AUWEN-Field-Manual-Vol1-v11.3-print.pdf'))
     for p in pdf.pages:
         p.MediaBox = p.TrimBox; p.CropBox = p.TrimBox
-    pdf.save(os.path.join(outdir, 'AUWEN-Field-Manual-Vol1-v11.2.pdf'))
+    pdf.save(os.path.join(outdir, 'AUWEN-Field-Manual-Vol1-v11.3.pdf'))
     os.remove(raw)

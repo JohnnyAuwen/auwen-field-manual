@@ -295,7 +295,9 @@ def pages(existing, Page):
         mp[p.code] = f'WD-{n:02d}'; p.code = mp[p.code]; n += 1
     for p in out + existing:
         p.see = [mp.get(x, x) for x in p.see]
-    return out + existing
+    import gen_az
+    az = gen_az.pages(Page, n)
+    return out + existing + az
 
 CITIES = [('Honolulu', 'Pacific/Honolulu'), ('Anchorage', 'America/Anchorage'), ('Los Angeles', 'America/Los_Angeles'), ('Denver', 'America/Denver'), ('Phoenix', 'America/Phoenix'),
           ('Chicago', 'America/Chicago'), ('Mexico City', 'America/Mexico_City'), ('New York', 'America/New_York'), ('Bogotá', 'America/Bogota'), ('Halifax', 'America/Halifax'),

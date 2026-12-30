@@ -373,17 +373,15 @@ No ambulance is coming, and nobody in the room knows more than you do. Everythin
 | pale, floppy, faint, collapse | {r:anaphylaxis} | {r:adrenaline now, lie flat}
 | vomiting, belly pain after an insect sting | {r:anaphylaxis} | {r:adrenaline now}
 ~ Symptoms can come back hours later: everyone given adrenaline goes to hospital.
-|# DOSES (adrenaline/epinephrine 1 mg/ml IM)
-|h | auto-injector
-| adult & > 30 kg | 0.3 mg
-| child 15–30 kg | 0.15 mg
-~ Marine stings: vinegar for box jellyfish (Indo-Pacific); hot water (as hot as tolerated, ~45 °C) for most fish spines and other jellyfish pain.
+~ **Epinephrine 1 mg/ml IM auto-injector:** adult & > 30 kg **0.3 mg** · child 15–30 kg **0.15 mg**.
+~ Marine: vinegar for box jellyfish; hot water (~45 °C) for fish spines & other jellyfish.
 |# OTHER BITES & STINGS
 |h what | do
 | dog, cat, human | soap + running water 15 min; cat and human bites need antibiotics; rabies EM-10
 | funnel-web (Aus.) | pressure bandage + splint, as for snakes
 | stingray, weever, stonefish | hot water 30–90 min, hospital for stonefish
 | any dirty bite | tetanus booster if > 5 years
+~ **Sonoran Desert (AZ):** **Rattlesnake** — immobilize neutral, mark swelling edge + time, evacuate (no tourniquet/ice/cut). **Bark scorpion** — cool compress, pain control; {r:children/elderly roving eyes, thrashing, or breathing trouble → antivenom/ER}. **Banner Poison / US Poison Control:** **1-800-222-1222**.
 @see EM-09, EM-01
 
 @page EM-15 | HEAT ILLNESS | Hot and confused is an emergency. Cool first, transport second.

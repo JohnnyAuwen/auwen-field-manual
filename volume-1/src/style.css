@@ -548,3 +548,12 @@ table.qh { width: 75mm; table-layout: fixed; border-collapse: collapse; margin-t
 table.qh th, table.qh td { font: 500 6pt/2.8mm "IBM Plex Sans Condensed"; padding: 0 .6mm; white-space: nowrap; overflow: hidden; height: 2.8mm; text-align: left; }
 table.qh th { font-weight: 700; color: #fff; background: var(--k); }
 table.qh td.en { font-style: italic; color: var(--k60); width: 13mm; }
+
+/* v11.3: fit 9 new TOC rows cleanly in 2 pp */
+table.toc2 { font: 400 6pt/2.08mm 'IBM Plex Sans Condensed' !important; }
+table.toc2 td { height: 2.08mm !important; line-height: 2.08mm !important; padding: 0 .35mm !important; }
+section[data-code='FA-03'] table td, section[data-code='FA-03'] table th { line-height: 2.75mm; padding-top: 0; padding-bottom: 0; }
+
+section[data-code='EM-14'] ol { margin: 0 0 1.2mm 0; }
+section[data-code='EM-14'] .note { margin: 1mm 0; line-height: 2.75mm; }
+section[data-code='EM-14'] table { margin: 1mm 0; }

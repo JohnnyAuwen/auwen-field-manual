@@ -7,8 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'src'))
 import fm, figs
 
-EDITION = 'v11.2'
-DATE = '2026-12-17'
+EDITION = 'v11.3'
+DATE = '2026-12-30'
 SECTIONS = [  # code, running-head name, tab glyph, title  (first-principles order)
     ('FM', 'Front matter', None, 'Front matter'),
     ('EM', 'Emergency', '救', 'Emergency medicine'),
